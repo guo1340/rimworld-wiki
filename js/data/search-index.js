@@ -191,10 +191,10 @@
       "tags": "Prisons are recruitment systems, not just rooms with locked doors. Recruitment Suppression Escape prevention Mood Security Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "Killbox Guide",
+      "title": "Build a 9 × 12 Starter Killbox",
       "sub": "Base Building",
       "href": "/base-building/killboxes",
-      "tags": "Killboxes control pathing, cover and line of fire when raids outgrow open-field bravery. Pathing Traps Turrets Anti-mech design Fallback doors Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Fit a bent entrance, four firing positions and a clear retreat into a short section of perimeter. Building the whole example from scratch takes 215 stone blocks. 9 tiles wide 12 rows deep 39 stone walls 4 barricades 215 stone blocks Choose the entrance first A plan you can count tile by tile Budget the stone before starting Know when to leave the line Walk it before a raid"
     },
     {
       "title": "Storage Systems",
@@ -227,10 +227,10 @@
       "tags": "Ranged combat rewards firing lanes, weapon range and clean retreats. Firing lines Sniper tactics Assault rifles Cover Focus fire Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "Raid Types",
+      "title": "Raid Types and Where to Defend",
       "sub": "Combat",
       "href": "/combat/raid-types",
-      "tags": "Raid type determines whether walls help, hurt or do nothing. Standard raids Sappers Breachers Drop pods Infestations Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Pause and check where the attackers landed, then read what they plan to do. A pod landing in the yard and a siege outside the walls need different rally points. Arrival and intent differ Sappers can tunnel Breachers break walls Sieges can turn into assaults Check every group Find the fight before drafting everyone Match the response to the raid letter Spot the difference between digging and breaching Check the center, the shoreline and the mortar camp Example with two groups and one gate"
     },
     {
       "title": "Mechanoids",
@@ -545,10 +545,10 @@
       "tags": "Wealth control is the advanced version of wealth management: deliberately choosing which value belongs in the colony and which value should be sold, spent, burned, gifted, or delayed. Useful wealth Vanity wealth Stockpile audits Trade timing Raid readiness Overview Why It Matters Practical Uses Strengths Weaknesses Community Opinions Common Mistakes Recommendations Related Articles"
     },
     {
-      "title": "Advanced Killbox Designs",
+      "title": "Advanced Killbox Design for Mixed Weapons and Breaches",
       "sub": "Guides",
       "href": "/guides/advanced-killbox-designs",
-      "tags": "Advanced killboxes handle sappers, breachers, mechs and fire better than simple corridors. Pathing Turret bait EMP Cover denial Fallback doors Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Find out why only part of your squad fires at the entrance. Compare three weapon ranges, then choose a second line for attacks through a side wall. Pump shotgun 15.9 tiles Heavy SMG 22.9 tiles Assault rifle 30.9 tiles Plan a second position Start with the first tile a raider can be seen Which weapons can reach the opening? Keep allies out of the lane Plan for a breach beside the workshop What to check after the fight"
     },
     {
       "title": "Why Your Freezer Won’t Stay Cold",

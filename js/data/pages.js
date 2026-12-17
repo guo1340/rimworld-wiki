@@ -1278,74 +1278,86 @@
     {
       "category": "base-building",
       "id": "killboxes",
-      "title": "Killbox Guide",
-      "summary": "Killboxes control pathing, cover and line of fire when raids outgrow open-field bravery.",
+      "title": "Build a 9 × 12 Starter Killbox",
+      "summary": "Fit a bent entrance, four firing positions and a clear retreat into a short section of perimeter. Building the whole example from scratch takes 215 stone blocks.",
       "facts": [
-        "Pathing",
-        "Traps",
-        "Turrets",
-        "Anti-mech design",
-        "Fallback doors"
+        "9 tiles wide",
+        "12 rows deep",
+        "39 stone walls",
+        "4 barricades",
+        "215 stone blocks"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Killboxes control pathing, cover and line of fire when raids outgrow open-field bravery.</p>"
+          "h": "Choose the entrance first",
+          "body": "<p>Pick a stretch of perimeter with space to move behind it. A killbox gives your shooters a prepared place to meet raiders who take an open approach. Some ordinary attackers will follow a route to a reachable colonist. Leave the approach open and watch where the group actually goes. If you shut the only entrance, attackers can spread out and start hitting walls.</p><p>Connect the two top corners below to the rest of your perimeter. Keep the bottom open to the colony. If you can walk in around either outside edge, an approaching group has another way in.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "A plan you can count tile by tile",
+          "body": "<p>North is outside. Each character represents one tile. <strong>#</strong> marks a stone wall, <strong>B</strong> a stone barricade and <strong>S</strong> a suggested shooter position on open ground. A dot is empty ground.</p><pre class=\"layout-plan\" aria-label=\"Nine by twelve starter killbox, north at top\">#.#######\n#....####\n####.####\n#.......#\n#.......#\n#.......#\n#.......#\n#.......#\n#.......#\n#.BB.BB.#\n#.SS.SS.#\n#.......#</pre><p>Enter at column two of the top row, turn east along the second row and head south through column five. The bend cuts off a straight view from outside. Rows four through nine leave six open rows inside the chamber. Haul away chunks before a raid so attackers have fewer places to take cover.</p><p>On row ten, place two barricades on each side of the central lane. Stand directly behind them on row eleven. Leave row twelve clear so defenders can move back into the colony. The central gap is open all the way through. An attacker can follow it right up to the shooters.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Pathing",
-            "Traps",
-            "Turrets",
-            "Anti-mech design",
-            "Fallback doors"
-          ]
+          "h": "Budget the stone before starting",
+          "body": "<table><thead><tr><th scope=\"col\">Part</th><th scope=\"col\">Tiles</th><th scope=\"col\">Stone blocks</th></tr></thead><tbody><tr><th scope=\"row\">Top three rows</th><td>8 + 5 + 8 = 21</td><td>105</td></tr><tr><th scope=\"row\">Two side walls below</th><td>9 × 2 = 18</td><td>90</td></tr><tr><th scope=\"row\">Barricades</th><td>4</td><td>20</td></tr><tr><th scope=\"row\">Total</th><td>43</td><td>215</td></tr></tbody></table><p>Each stone wall tile and stone barricade costs five blocks. Already have the eight wall tiles across the top in exactly those positions? Deduct 8 × 5 = 40 blocks, leaving <strong>175 blocks</strong>. Allow separately for the rest of the perimeter and any side doors.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
+          "h": "Know when to leave the line",
+          "body": "<p>A barricade has <strong>55% base cover effectiveness</strong>. The angle of the shot and how close the attacker gets both matter. A shooter behind a barricade can still get hit, especially from the side. Raiders can climb over barricades, and the cover does little for a pawn facing melee or an explosion.</p><p>These four positions sit close together. Against explosives, spread out or choose a different line. If enemies are closing through the middle, pull the shooters back while the exit is still clear. Keep retreating colonists out of allied fire.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Walk it before a raid",
+          "body": "<ol><li>Trace the route from outside through both bends, down the middle and into the colony. Check for a closed door or a break elsewhere in the perimeter.</li><li>Draft a shooter to each intended position in turn. Check sight and weapon reach to the opening in row three. For a mixed squad, use the <a href=\"/guides/advanced-killbox-designs\">weapon range comparison</a>.</li><li>Pick an indoor rally point in case <a href=\"/combat/raid-types\">pods, sappers or breachers</a> bypass this entrance. Make sure everyone can reach it without walking back into the chamber.</li></ol>"
         }
       ],
       "related": [
         {
-          "label": "Pathing",
-          "href": "/base-building"
+          "label": "Identify a raid",
+          "href": "/combat/raid-types"
         },
         {
-          "label": "Traps",
-          "href": "/base-building"
-        },
-        {
-          "label": "Turrets",
-          "href": "/base-building"
+          "label": "Check weapon reach and plan a fallback",
+          "href": "/guides/advanced-killbox-designs"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded base game. Illustrative layout for an open perimeter entrance.",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "RimWorld Wiki · Perimeter openings, cover and killbox entrances",
+          "url": "https://rimworldwiki.com/wiki/Defense_structures"
+        },
+        {
+          "label": "RimWorld Wiki · Wall cost per tile",
+          "url": "https://rimworldwiki.com/wiki/Wall"
+        },
+        {
+          "label": "RimWorld Wiki · Barricade cost and cover",
+          "url": "https://rimworldwiki.com/wiki/Barricade"
+        },
+        {
+          "label": "RimWorld Wiki · Cover angles, range and chunks",
+          "url": "https://rimworldwiki.com/wiki/Cover"
+        },
+        {
+          "label": "RimWorld Wiki · Doors, access and building costs",
+          "url": "https://rimworldwiki.com/wiki/Door"
+        },
+        {
+          "label": "RimWorld Wiki · Spacing, friendly fire and fallback tactics",
+          "url": "https://rimworldwiki.com/wiki/Defense_tactics"
+        },
+        {
+          "label": "RimWorld Wiki · Raid strategies and arrival modes",
+          "url": "https://rimworldwiki.com/wiki/Raider"
+        }
       ]
     },
     {
@@ -1716,74 +1728,90 @@
     {
       "category": "combat",
       "id": "raid-types",
-      "title": "Raid Types",
-      "summary": "Raid type determines whether walls help, hurt or do nothing.",
+      "title": "Raid Types and Where to Defend",
+      "summary": "Pause and check where the attackers landed, then read what they plan to do. A pod landing in the yard and a siege outside the walls need different rally points.",
       "facts": [
-        "Standard raids",
-        "Sappers",
-        "Breachers",
-        "Drop pods",
-        "Infestations"
+        "Arrival and intent differ",
+        "Sappers can tunnel",
+        "Breachers break walls",
+        "Sieges can turn into assaults",
+        "Check every group"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Raid type determines whether walls help, hurt or do nothing.</p>"
+          "h": "Find the fight before drafting everyone",
+          "body": "<p>Open the raid letter and locate the attackers. Look for a second group, check where your outdoor workers are, then follow the shortest open routes back to shelter. If enemies have already landed inside, send those workers to a safe building on their side of the map. The dining room may be exactly where the fight is starting.</p><p>The letter can describe both <strong>how the raid arrived</strong> and <strong>what the raiders intend to do</strong>. Use the first to choose a safe route for each colonist. Use the second to decide where to send the defenders.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Match the response to the raid letter",
+          "body": "<ul><li><strong>Immediate attack.</strong> Recall anyone still in the approach. If the group is following an open entrance, take cover facing it.</li><li><strong>Preparing nearby.</strong> Use the pause in their advance to bring workers home and position slower fighters. Watch for movement before sending anyone out again.</li><li><strong>Unusually clever tactics.</strong> Check the route that avoids your turrets. Some attacks try to stay outside their field of fire when an alternative exists.</li><li><strong>Sappers or breachers.</strong> Watch which wall or rock face the lead attackers approach. Move the nearest residents away from that section.</li><li><strong>Siege.</strong> Locate the mortar site. Move vulnerable colonists to shelter while you decide whether you can disrupt the camp.</li></ul><p>If the raid has several groups, check each one before releasing the defenders. One group can flee while another keeps attacking.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Standard raids",
-            "Sappers",
-            "Breachers",
-            "Drop pods",
-            "Infestations"
-          ]
+          "h": "Spot the difference between digging and breaching",
+          "body": "<p><strong>Sappers</strong> can dig or blast a route through obstacles. Look for a miner at a rock face beside the colony. If one digger falls, another can take over. Keep watching the tunnel.</p><p><strong>Breachers</strong> bring tools suited to breaking walls. Look for breach axes among tribals, grenades among pirates or a termite with a thump cannon among mechanoids. Give that section of wall room. A group packed against it risks several injuries from one blast.</p><p>Both can make a new entrance. If the work is happening behind your <a href=\"/base-building/killboxes\">main firing line</a>, choose <a href=\"/guides/advanced-killbox-designs\">a second position</a> with a view of the likely opening.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
+          "h": "Check the center, the shoreline and the mortar camp",
+          "body": "<p>Pods can land among the buildings or scatter across the map. Check separate rooms for trapped workers before treating the first landing as the entire raid. Some mechanoids can also emerge from water. A river inside your wall is another approach to inspect.</p><p>During a siege, a wall alone cannot stop shells. Tiles marked <strong>Overhead mountain</strong> provide protection against mortar shells. A constructed roof does not. If you have no protected space, consider spreading out and approaching the mortar camp from cover. Keep a route home. The attackers can abandon their mortars and advance on foot.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Example with two groups and one gate",
+          "body": "<p>Imagine two groups approaching on foot. One is entering the north gate while the other is passing a woodcutter west of the base. Before drafting everyone to the north, check which side of the second group the woodcutter is on. A direct order to go home might send them through the raiders.</p><p>If the western door is clear, bring the woodcutter through it and let it close. Otherwise, look for a separate shelter with a safe approach. Watch where the western group goes next. Even if the first attackers flee, the woodcutter may need to stay put.</p>"
         }
       ],
       "related": [
         {
-          "label": "Standard raids",
-          "href": "/combat"
+          "label": "Build a starter killbox",
+          "href": "/base-building/killboxes"
         },
         {
-          "label": "Sappers",
-          "href": "/combat"
+          "label": "When enemies bypass the entrance",
+          "href": "/guides/advanced-killbox-designs"
         },
         {
-          "label": "Breachers",
-          "href": "/combat"
+          "label": "Plan the first week",
+          "href": "/getting-started/first-week-survival"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded colony raids on the home map. Selected tactics, excluding quest-specific encounters.",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Ludeon Studios · How breach raids work",
+          "url": "https://ludeon.com/blog/2021/07/announcing-update-1-3-and-the-ideology-expansion/"
+        },
+        {
+          "label": "RimWorld Wiki · Raid strategies and arrival modes",
+          "url": "https://rimworldwiki.com/wiki/Raider"
+        },
+        {
+          "label": "RimWorld Wiki · Termites and the thump cannon",
+          "url": "https://rimworldwiki.com/wiki/Termite"
+        },
+        {
+          "label": "RimWorld Wiki · Mortar fire and overhead mountain",
+          "url": "https://rimworldwiki.com/wiki/Mortar"
+        },
+        {
+          "label": "RimWorld Wiki · Perimeter openings, cover and killbox entrances",
+          "url": "https://rimworldwiki.com/wiki/Defense_structures"
+        },
+        {
+          "label": "RimWorld Wiki · Spacing, friendly fire and fallback tactics",
+          "url": "https://rimworldwiki.com/wiki/Defense_tactics"
+        },
+        {
+          "label": "RimWorld Wiki · Doors, access and building costs",
+          "url": "https://rimworldwiki.com/wiki/Door"
+        }
       ]
     },
     {
@@ -5754,74 +5782,101 @@
     {
       "category": "guides",
       "id": "advanced-killbox-designs",
-      "title": "Advanced Killbox Designs",
-      "summary": "Advanced killboxes handle sappers, breachers, mechs and fire better than simple corridors.",
+      "title": "Advanced Killbox Design for Mixed Weapons and Breaches",
+      "summary": "Find out why only part of your squad fires at the entrance. Compare three weapon ranges, then choose a second line for attacks through a side wall.",
       "facts": [
-        "Pathing",
-        "Turret bait",
-        "EMP",
-        "Cover denial",
-        "Fallback doors"
+        "Pump shotgun 15.9 tiles",
+        "Heavy SMG 22.9 tiles",
+        "Assault rifle 30.9 tiles",
+        "Plan a second position"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Advanced killboxes handle sappers, breachers, mechs and fire better than simple corridors.</p>"
+          "h": "Start with the first tile a raider can be seen",
+          "body": "<p>Picture a long chamber with a bend at the far end. A rifle starts firing as soon as a raider rounds the corner. The other two shooters wait. Before widening the entrance, check the distance from each firing position to that first visible tile. A clear shot can still be out of range.</p><p>For this comparison, put the target in row one and try one shooter at a time in the same column on open ground. In row 25 the separation is <strong>25 − 1 = 24 tiles</strong>. Using the same column keeps diagonal distances out of the example.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Which weapons can reach the opening?",
+          "body": "<table><thead><tr><th scope=\"col\">Weapon and range</th><th scope=\"col\">24 tiles</th><th scope=\"col\">20 tiles</th><th scope=\"col\">14 tiles</th></tr></thead><tbody><tr><th scope=\"row\">Pump shotgun · 15.9</th><td>No</td><td>No</td><td>Yes</td></tr><tr><th scope=\"row\">Heavy SMG · 22.9</th><td>No</td><td>Yes</td><td>Yes</td></tr><tr><th scope=\"row\">Assault rifle · 30.9</th><td>Yes</td><td>Yes</td><td>Yes</td></tr></tbody></table><p>Suppose the heavy SMG should join the rifle on the opening shot. With everyone safely back at base between raids, mark a possible firing line at row 21. That leaves 20 tiles to row one. The shotgun can still cover close approaches. For all three weapons to reach in this example, try row 15, a 14-tile separation.</p><p>Moving the line forward gives up space before enemies reach the shooters. You can keep the longer chamber and let the shotgun wait for a closer target. Check actual positions from the sides, too. An off-center shooter may have a longer shot or a wall in the way. Range alone cannot predict a hit.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Pathing",
-            "Turret bait",
-            "EMP",
-            "Cover denial",
-            "Fallback doors"
-          ]
+          "h": "Keep allies out of the lane",
+          "body": "<p>When the shotgun is waiting, resist the temptation to send its wielder down the center. A colonist farther out can be hit by friendly fire. Check the line from each occupied position to likely targets, especially if a melee fighter is holding a doorway. If someone must cross, turn off <strong>Fire at will</strong> for the affected shooters and cancel any direct attack orders. Resume only after the path is clear.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
+          "h": "Plan for a breach beside the workshop",
+          "body": "<p>Imagine your main entrance faces north and a termite starts firing at the east workshop wall. No change to the length of the north chamber will bring that opening into view. Move workers away from the impact area. Look for cover across the yard facing the workshop, far enough back to avoid clustering beside the damaged wall.</p><p>For a peacetime retrofit, sketch an exit from the workshop and another door leading from the yard to a rear corridor. Offset them so withdrawing workers can stay to one side of the defenders. Place two pairs of stone barricades facing east with room between the pairs. Check that both pairs can see the expected approach.</p><p>On a plan with empty door sites, <strong>two manual wooden doors cost 2 × 25 = 50 wood</strong>. The four stone barricades cost <strong>4 × 5 = 20 stone blocks</strong>. Existing walls and corridors are assumed. Let the doors close after use. Enemies can break them, so keep an escape route beyond the corridor.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "What to check after the fight",
+          "body": "<ul><li>If a weapon never fired, compare its range to the first visible tile and check sight from the specific position.</li><li>If your own people crossed the firing line, walk their path from the workshop and choose an exit that stays behind cover.</li><li>If no enemies came through the entrance, review <a href=\"/combat/raid-types\">how they arrived</a>. For an ordinary assault, inspect the <a href=\"/base-building/killboxes\">open route through the chamber</a>. For a breach or a pod landing, review where the reserve could safely have assembled.</li></ul>"
         }
       ],
       "related": [
         {
-          "label": "Pathing",
-          "href": "/guides"
+          "label": "Build the compact starter layout",
+          "href": "/base-building/killboxes"
         },
         {
-          "label": "Turret bait",
-          "href": "/guides"
-        },
-        {
-          "label": "EMP",
-          "href": "/guides"
+          "label": "Read the raid letter",
+          "href": "/combat/raid-types"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded base weapons. Straight-line reach on open ground. Retrofit costs exclude walls and labor.",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "RimWorld Wiki · Pump shotgun range",
+          "url": "https://rimworldwiki.com/wiki/Pump_shotgun"
+        },
+        {
+          "label": "RimWorld Wiki · Heavy SMG range",
+          "url": "https://rimworldwiki.com/wiki/Heavy_SMG"
+        },
+        {
+          "label": "RimWorld Wiki · Assault rifle range",
+          "url": "https://rimworldwiki.com/wiki/Assault_rifle"
+        },
+        {
+          "label": "RimWorld Wiki · Perimeter openings, cover and killbox entrances",
+          "url": "https://rimworldwiki.com/wiki/Defense_structures"
+        },
+        {
+          "label": "RimWorld Wiki · Spacing, friendly fire and fallback tactics",
+          "url": "https://rimworldwiki.com/wiki/Defense_tactics"
+        },
+        {
+          "label": "RimWorld Wiki · Ranged combat and friendly fire",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        },
+        {
+          "label": "RimWorld Wiki · Raid strategies and arrival modes",
+          "url": "https://rimworldwiki.com/wiki/Raider"
+        },
+        {
+          "label": "Ludeon Studios · How breach raids work",
+          "url": "https://ludeon.com/blog/2021/07/announcing-update-1-3-and-the-ideology-expansion/"
+        },
+        {
+          "label": "RimWorld Wiki · Termites and the thump cannon",
+          "url": "https://rimworldwiki.com/wiki/Termite"
+        },
+        {
+          "label": "RimWorld Wiki · Doors, access and building costs",
+          "url": "https://rimworldwiki.com/wiki/Door"
+        },
+        {
+          "label": "RimWorld Wiki · Barricade cost and cover",
+          "url": "https://rimworldwiki.com/wiki/Barricade"
+        }
       ]
     },
     {

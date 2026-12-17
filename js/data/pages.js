@@ -111,74 +111,77 @@
     {
       "category": "getting-started",
       "id": "starting-scenarios",
-      "title": "Starting Scenarios",
-      "summary": "Scenarios decide starting pressure, tech level, pawn count and how quickly mistakes become fatal.",
+      "title": "Starting Scenarios Compared",
+      "summary": "Compare Crashlanded, Lost Tribe, The Rich Explorer and Naked Brutality by starting crew, food, research and backup workers.",
       "facts": [
-        "Crashlanded",
-        "Tribal",
-        "Rich Explorer",
-        "Naked Brutality",
-        "Custom scenario"
+        "Crashlanded · 3 people",
+        "Lost Tribe · 5 people",
+        "The Rich Explorer · 1 person",
+        "Naked Brutality · 1 person"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Scenarios decide starting pressure, tech level, pawn count and how quickly mistakes become fatal.</p>"
+          "h": "Which start fits a first colony?",
+          "body": "<p>Choose <strong>Crashlanded</strong> if you want to learn to divide work and build a freezer early. You pick three people from eight and start with Electricity and Air Conditioning researched. You still need to build the cooler and supply power.</p><p>Check the roster before landing. Who can cook while another person builds? If your only cook is also your only doctor, decide who will <a href=\"/getting-started/beginner-mistakes/\">keep meals coming</a> during an injury.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "What changes with Lost Tribe?",
+          "body": "<p><strong>Lost Tribe</strong> gives you five workers to divide among jobs and starts you with pemmican. The tradeoff is research. The tribe starts at the Neolithic tech level without Electricity or Air Conditioning. Leave room for a <a href=\"/base-building/freezer-design/\">future freezer</a> but plan the first meals without it.</p><p>For an Industrial project with a hypothetical base cost of 500 research points, New Arrivals pay 500 and New Tribe pays 1,000. Use that twofold cost when deciding which Industrial project to tackle first.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Crashlanded",
-            "Tribal",
-            "Rich Explorer",
-            "Naked Brutality",
-            "Custom scenario"
-          ]
+          "h": "How different are the solo starts?",
+          "body": "<p><strong>The Rich Explorer</strong> starts alone with a charge rifle and 40 packaged survival meals. Pick this if you want to practice deciding which job to do next while you have food in reserve.</p><p><strong>Naked Brutality</strong> also starts with one person, who arrives naked and without supplies. Choose it if you want to solve the food problem immediately. Both solo starts use the New Arrivals tech level.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Try removing one name from the roster",
+          "body": "<p>Imagine one person cannot work. That leaves four potential workers in Lost Tribe, two in Crashlanded and zero in either solo start. Now check what those people can actually do. Some colonists are incapable of certain work types.</p><p>Write down a primary and backup for cooking, construction and doctoring wherever the roster allows it. Use those names to <a href=\"/getting-started/first-week-survival/\">plan your first week</a>. When comparing the value of your starting supplies, remember that <a href=\"/getting-started/wealth-management/\">raid calculations also count your colonists</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Crashlanded",
-          "href": "/getting-started"
+          "label": "Plan the first week",
+          "href": "/getting-started/first-week-survival/"
         },
         {
-          "label": "Tribal",
-          "href": "/getting-started"
+          "label": "Troubleshoot a stalled kitchen",
+          "href": "/getting-started/beginner-mistakes/"
         },
         {
-          "label": "Rich Explorer",
-          "href": "/getting-started"
+          "label": "Freezer design",
+          "href": "/base-building/freezer-design/"
+        },
+        {
+          "label": "Calculate storyteller wealth",
+          "href": "/getting-started/wealth-management/"
+        },
+        {
+          "label": "Beginner Guide",
+          "href": "/getting-started/beginner-guide/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld PC 1.7 · Four unedited base game scenarios. The research cost is an example.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · Base scenarios, supplies and research costs",
+          "url": "https://rimworldwiki.com/wiki/Scenario"
+        },
+        {
+          "label": "RimWorld Wiki · Work assignments and incapabilities",
+          "url": "https://rimworldwiki.com/wiki/Work"
+        },
+        {
+          "label": "RimWorld Wiki · Cooler research and power",
+          "url": "https://rimworldwiki.com/wiki/Cooler"
+        },
+        {
+          "label": "Ludeon Studios · PC 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     },
     {
@@ -285,94 +288,52 @@
     {
       "category": "getting-started",
       "id": "wealth-management",
-      "title": "Wealth Management",
-      "summary": "Wealth management is the habit of making sure raid strength does not grow faster than food, armor, weapons, hospital quality, and defensive layout.",
+      "title": "Wealth Management and Raid Points",
+      "summary": "Calculate storyteller wealth from items, creatures and buildings. See why the 14,000 threshold does not tell you how many raiders will arrive.",
       "facts": [
-        "Storyteller wealth",
-        "Raid pressure",
-        "Stockpile discipline",
-        "Useful vs vanity wealth",
-        "Defense timing"
+        "Check History and Statistics",
+        "Count items and creatures",
+        "Halve placed building value",
+        "Include pawn points separately"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Wealth management is one of RimWorld's most important hidden lessons. Extra silver, unused weapons, decorative floors, huge animal herds, expensive bedrooms, and stockpiles of goods all tell the storyteller that your colony can handle more pressure. That is fine when the value improves survival. It is dangerous when value just sits in storage.</p><p>The goal is not to live in a dirt cave forever. The goal is to spend wealth on things that make the colony more able to survive the raids that wealth creates.</p>"
+          "h": "Which wealth number should you use?",
+          "body": "<p>Open <strong>History</strong> and select <strong>Statistics</strong>. For a single colony map, take the wealth of items, creatures and buildings separately. Under standard wealth scaling the storyteller counts placed buildings at half their value.</p><p><strong>Storyteller wealth = items + creatures + (buildings × 0.5).</strong> Check your custom difficulty settings first. Wealth-independent progress mode uses a time-based curve in place of wealth.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>New players often think wealth is always good because most games reward hoarding. RimWorld punishes unconverted wealth. A pile of silver does not shoot raiders. A legendary sculpture does not stop a centipede. A warehouse full of parkas does not save a doctor bleeding on the floor.</p><p>Good wealth management keeps the colony honest. If you add wealth, ask what defensive, medical, food, or pawn-quality improvement came with it. If the answer is nothing, that wealth is risk.</p>"
+          "h": "Work through a colony worth 18,000",
+          "body": "<p>Imagine the map has 8,000 in items, 4,000 in creatures and 6,000 in placed buildings. The three figures add to 18,000. Halving the building figure gives 3,000, so the storyteller uses <strong>8,000 + 4,000 + 3,000 = 15,000</strong>.</p><ul><li>Raise only the item total by 2,000 and storyteller wealth reaches 17,000.</li><li>Raise only the placed building total by 2,000 from the same starting point and it reaches 16,000.</li></ul><p>These are separate examples. For a real construction project, check both columns again after you spend materials.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>In practice, wealth management means selling or destroying excess stockpiles, avoiding unnecessary beauty projects early, keeping animal herds purposeful, and turning resources into defense before turning them into luxury. The best early wealth is functional: weapons, armor, medicine, sterile hospital improvements, food security, stone walls, and power reliability.</p><p>A useful habit is the seasonal audit. Before winter or before pushing into a new tech tier, inspect stockpiles and ask what is actually needed. Convert spare textiles, poor weapons, excess leather, drugs, and unused valuables into trade goods you spend quickly on components, medicine, skill trainers, weapons, or armor.</p>"
+          "h": "Does staying below 14,000 prevent raids?",
+          "body": "<p><strong>No.</strong> At 14,000 storyteller wealth or less the wealth points component is zero. Pawns can still contribute pawn points even though their market value already counts under creatures. That matters when <a href=\"/getting-started/starting-scenarios/\">comparing a solo start with a larger crew</a>.</p><p>Threat scale and adaptation also affect the raid budget. Each raider costs points based on combat power, so a given budget can buy different numbers of enemies. Review <a href=\"/combat/raid-types/\">raid types</a> before deciding how to defend the map.</p>"
         },
         {
-          "h": "Strengths",
-          "list": [
-            "Keeps raid size closer to actual combat capability.",
-            "Makes trade decisions more deliberate and less wasteful.",
-            "Encourages compact, efficient bases instead of sprawling vanity colonies.",
-            "Pairs naturally with better defense, hospital design, and research planning."
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "list": [
-            "Can feel unintuitive because hoarding is useful in many other games.",
-            "Too much austerity can harm mood, beauty, and roleplaying goals.",
-            "Players on lower difficulties may not notice the problem until they raise settings.",
-            "Modded economies can change which items become dangerous wealth traps."
-          ]
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community discussions often describe wealth as raid difficulty wearing a nicer hat. Veterans tend to warn beginners against stockpile bloat, overdecorating early, and keeping every looted weapon. The debate is usually not whether wealth matters, but how strict you should be.</p><p>Some players enjoy ruthless wealth control: modest rooms, lean inventories, and immediate spending on defense. Others prefer story colonies with beautiful rooms and accept harder raids. Both approaches work if you understand the tradeoff. Problems start when a player builds a rich colony while still defending like a poor one.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Keeping huge piles of silver instead of spending them on medicine, components, armor, or defense.",
-            "Installing expensive floors and art before weapons, hospital beds, and fire safety are handled.",
-            "Letting animal populations grow because slaughtering or selling them feels wasteful.",
-            "Mass-producing goods without a trade plan.",
-            "Recruiting more pawns while bedrooms, food production, and weapons are still behind.",
-            "Equipping poor weapons while storing valuable unused gear."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>Spend early wealth on survival first: reliable food, good weapons, basic armor, medicine, and defensible construction. Upgrade bedrooms and beauty gradually, not all at once. Keep stockpiles lean, especially textiles, drugs, poor apparel, corpses, and low-quality weapons.</p><p>For most players, the best rule is not to avoid wealth, but to make wealth pull its weight. A hospital is wealth that saves pawns. A sculpture in the dining room may be worth it if mood is unstable. A golden bedroom while your defenders still wear cloth dusters is probably a mistake.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Read <a href=\"/guides/wealth-control-guide\">Wealth Control Guide</a> for the deeper strategy version, then connect it to <a href=\"/combat/raid-types\">Raid Types</a>, <a href=\"/base-building/killboxes\">Killboxes</a>, <a href=\"/base-building/hospital-design\">Hospital Design</a>, and <a href=\"/research/best-research-order\">Best Research Order</a>.</p>"
+          "h": "Which supplies are worth keeping?",
+          "body": "<p>Before cutting a stockpile, set aside what you expect to use. For food, start with the <a href=\"/farming/winter-food-calculator/\">winter food calculator</a>. If you have grain but no meals, <a href=\"/getting-started/beginner-mistakes/\">check the cooking bills</a> before disposing of ingredients.</p><p>Next, identify stores you cannot name a use for. Compare those with a specific need, such as replacing a damaged weapon. If you trade, check the new item value afterward and include the goods you received.</p>"
         }
       ],
       "related": [
         {
-          "label": "Wealth Control Guide",
-          "href": "/guides/wealth-control-guide"
+          "label": "Identify raid types",
+          "href": "/combat/raid-types/"
         },
         {
-          "label": "Raid Types",
-          "href": "/combat/raid-types"
+          "label": "Compare starting scenarios",
+          "href": "/getting-started/starting-scenarios/"
         },
         {
-          "label": "Killboxes",
-          "href": "/base-building/killboxes"
+          "label": "Winter food calculator",
+          "href": "/farming/winter-food-calculator/"
         },
         {
-          "label": "Hospital Design",
-          "href": "/base-building/hospital-design"
+          "label": "Troubleshoot a stalled kitchen",
+          "href": "/getting-started/beginner-mistakes/"
         },
         {
-          "label": "Best Research Order",
-          "href": "/research/best-research-order"
-        },
-        {
-          "label": "Beginner Mistakes",
-          "href": "/getting-started/beginner-mistakes"
+          "label": "Beginner Guide",
+          "href": "/getting-started/beginner-guide/"
         }
       ],
       "sources": [
@@ -380,100 +341,77 @@
         "officialSite",
         "steam",
         "ludeonForum"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld PC 1.7 · One unmodded colony map with wealth scaling. The examples compare wealth only.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · Colony statistics and building value",
+          "url": "https://rimworldwiki.com/wiki/Wealth"
+        },
+        {
+          "label": "RimWorld Wiki · Wealth points, pawns and raid budgets",
+          "url": "https://rimworldwiki.com/wiki/Raid_points"
+        },
+        {
+          "label": "RimWorld Wiki · Wealth-independent progress mode",
+          "url": "https://rimworldwiki.com/wiki/AI_Storytellers"
+        },
+        {
+          "label": "Ludeon Studios · PC 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     },
     {
       "category": "getting-started",
       "id": "beginner-mistakes",
-      "title": "Beginner Mistakes",
-      "summary": "Most RimWorld beginner colonies die because they build comfort, wealth, or complexity before food, defense, medicine, and mood are stable.",
+      "title": "Beginner Mistakes That Stop Cooking",
+      "summary": "Cook idle with rice in storage? Check work priorities, active bills, the four-meal recipe and ingredient radius before building a second stove.",
       "facts": [
-        "Wealth before defense",
-        "Bad food systems",
-        "Wooden critical rooms",
-        "Mood neglect",
-        "No answer to unusual raids"
+        "Check Cook assignments",
+        "Read the bill order",
+        "Count eligible rice",
+        "Check ingredient radius"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>RimWorld usually does not kill a new colony with one mysterious mechanic. It kills the colony with several unfinished basics: a big wooden base, a freezer with no redundancy, colonists sleeping in ugly rooms, a doctor working in a dirty corner, and a stockpile full of items that make raids stronger without helping the defense.</p><p>The best beginner habit is to build the smallest colony that can survive the next season and the next raid. You can always add marble bedrooms later. You cannot negotiate with food rot, infection, a mental break during combat, or fire spreading through the only workshop.</p>"
+          "h": "Is anyone assigned to Cook?",
+          "body": "<p>For a working stove with no meals coming out, start in the <strong>Work</strong> tab. Find a colonist capable of cooking and check their Cook column. In manual priorities a blank means they skip that work. Priority 1 comes first and 4 comes last. Ties go left to right.</p><p>If Haul is 1 and Cook is 2, a long hauling queue can keep that colonist away from the stove. Try moving cooking ahead of hauling for that worker. On a <a href=\"/getting-started/starting-scenarios/\">solo start</a>, the same person has to fit both jobs into the day.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Beginner mistakes matter because the storyteller pressures the colony you actually built, not the colony you planned. A settlement that looks impressive can be weaker than a compact starter base if the impressive version added wealth without food security, weapons, medicine, and mood stability.</p><p>Experienced players often repeat the same advice: stabilize first, beautify second. If a new room, animal herd, art project, or research rush does not solve a survival problem soon, it may be a luxury pretending to be progress.</p>"
+          "h": "Can this worker take the bill?",
+          "body": "<p>Open the stove’s <strong>Bills</strong> list. Colonists try active recipes from the top down and can skip a recipe they cannot do. An empty list gives them no order to cook.</p><ol><li>Check that the simple meal bill exists and is active.</li><li>Check whether a named worker or skill restriction excludes your cook.</li><li>For a test, move a single simple meal bill above other recipes and allow rice.</li></ol>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Use this page as a pre-flight checklist before unpausing after the first few days. Ask whether the colony has meals, refrigerated storage, a clean medical bed, a defensible firing position, non-flammable critical buildings, and at least one plan for mood problems.</p><p>Finish one survival system at a time. A half-built freezer, half-walled base, half-powered workshop, and half-stocked hospital are not four upgrades. They are four failure points waiting for a raid, heat wave, cold snap, or disease event.</p>"
+          "h": "Is there enough for one batch?",
+          "body": "<p>A <strong>single simple meal</strong> needs 0.5 nutrition from raw ingredients. With rice alone that is 10 rice. The four-meal recipe takes 2 nutrition, or 40 rice, in one job.</p><p>Suppose you have 34 eligible rice and no other ingredients. You are six rice short of the four-meal bill. Three single jobs use 30 rice and leave four. If dinner is urgent, keep a single-meal bill below the batch recipe as a fallback.</p>"
         },
         {
-          "h": "Strengths",
-          "list": [
-            "Compact early colonies are easier to defend, clean, heat, cool, and repair.",
-            "Slow wealth growth keeps raid strength closer to actual combat readiness.",
-            "Simple food and medical systems prevent sudden colony-ending cascades.",
-            "A short priority list makes RimWorld much less overwhelming for new players."
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "list": [
-            "Cautious play can feel slower than rushing impressive rooms and advanced tech.",
-            "Some mistakes only become obvious after a raid, cold snap, disease, or power failure.",
-            "Overcorrecting into extreme wealth control can make the colony joyless.",
-            "DLC and mods add tempting distractions before the base game fundamentals are learned."
-          ]
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community advice is very consistent on the big beginner traps: do not hoard wealth, do not ignore food, do not build everything from wood, and do not trust a single killbox to solve every raid. Players disagree on how optimized a first colony should be, but most veterans recommend learning fundamentals before adding a heavy mod list or complicated DLC systems.</p><p>There is also a split between efficiency players and story players. Efficiency players often push tight wealth control and defensive planning. Story-focused players accept more chaos, but even they usually agree that a freezer, hospital, and fire-safe core keep the story from ending too early.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building a huge base before the colony can clean, defend, heat, and power it.",
-            "Keeping every weapon, textile, poor sculpture, spare item, and silver stack until wealth gets out of hand.",
-            "Using wood for bedrooms, freezers, workshops, battery rooms, and outer walls long after stonecutting is available.",
-            "Researching luxury projects while batteries, defense, medicine, or food production are fragile.",
-            "Treating killboxes as universal protection and having no plan for breachers, drop pods, infestations, or mech clusters.",
-            "Recruiting every prisoner even when the colony cannot feed, arm, or house more pawns.",
-            "Ignoring recreation and beauty until mental breaks start chaining together."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>For a first stable colony, prioritize a roofed barracks, rice or corn depending on growing season, a freezer with redundancy, stone walls around critical rooms, a basic hospital, and a defensible entrance. After that, improve bedrooms and dining, then push research that removes your current bottleneck.</p><p>If you are unsure what to do next, look for the weakest survival system rather than the flashiest upgrade. Low food means farming and freezer work. Frequent injuries mean hospital and armor. Big raids mean wealth control and defense. Mood breaks mean bedrooms, recreation, beauty, and schedule cleanup.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Start with the <a href=\"/getting-started/beginner-guide\">Beginner Guide</a>, then move into <a href=\"/getting-started/first-week-survival\">First Week Survival</a> and <a href=\"/getting-started/wealth-management\">Wealth Management</a>. For the biggest colony killers, read <a href=\"/base-building/freezer-design\">Freezer Design</a>, <a href=\"/base-building/fire-safety\">Fire Safety</a>, <a href=\"/medical/disease-guide\">Disease Guide</a>, and <a href=\"/combat/raid-types\">Raid Types</a>.</p>"
+          "h": "Can the bill reach the rice?",
+          "body": "<p>Check the ingredient radius on the bill. Even a full store can be too far away. Widen the radius temporarily. If that gets the stove working, try a small rice stockpile within the original radius.</p><p>Allow rice, leave free space and give that zone higher storage priority than the distant one. Haulers can then move rice there. Recheck the bill once it arrives. After meals resume, use the <a href=\"/farming/winter-food-calculator/\">winter food calculator</a> to set a reserve and <a href=\"/getting-started/wealth-management/\">review how supplies count toward wealth</a> before expanding storage.</p>"
         }
       ],
       "related": [
         {
+          "label": "Compare food types",
+          "href": "/farming/food-types/"
+        },
+        {
+          "label": "Winter food calculator",
+          "href": "/farming/winter-food-calculator/"
+        },
+        {
+          "label": "Compare starting scenarios",
+          "href": "/getting-started/starting-scenarios/"
+        },
+        {
+          "label": "Calculate storyteller wealth",
+          "href": "/getting-started/wealth-management/"
+        },
+        {
           "label": "Beginner Guide",
-          "href": "/getting-started/beginner-guide"
-        },
-        {
-          "label": "First Week Survival",
-          "href": "/getting-started/first-week-survival"
-        },
-        {
-          "label": "Wealth Management",
-          "href": "/getting-started/wealth-management"
-        },
-        {
-          "label": "Freezer Design",
-          "href": "/base-building/freezer-design"
-        },
-        {
-          "label": "Fire Safety",
-          "href": "/base-building/fire-safety"
-        },
-        {
-          "label": "Raid Types",
-          "href": "/combat/raid-types"
+          "href": "/getting-started/beginner-guide/"
         }
       ],
       "sources": [
@@ -481,6 +419,30 @@
         "officialSite",
         "steam",
         "ludeonForum"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld PC 1.7 · Base game stove and default recipes. The example uses rice as the only eligible ingredient.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · Manual work priorities",
+          "url": "https://rimworldwiki.com/wiki/Work"
+        },
+        {
+          "label": "RimWorld Wiki · Bill order, restrictions and radius",
+          "url": "https://rimworldwiki.com/wiki/Bill"
+        },
+        {
+          "label": "RimWorld Wiki · Single and four-meal ingredients",
+          "url": "https://rimworldwiki.com/wiki/Simple_meal"
+        },
+        {
+          "label": "RimWorld Wiki · Storage filters and priority",
+          "url": "https://rimworldwiki.com/wiki/Stockpile_zone"
+        },
+        {
+          "label": "Ludeon Studios · PC 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     },
     {

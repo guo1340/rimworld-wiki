@@ -101,10 +101,10 @@
       "tags": "On a mild Crashlanded start, spend your first 140 wood on one room with a door. Then check what remains before committing to three beds. Three starting colonists 5 × 5 interior 140 wood for the shell 45 wood per bed Pause after the pods open Lay out one roofed shelter Choose how many beds to build Troubleshoot the first haul"
     },
     {
-      "title": "Starting Scenarios",
+      "title": "Starting Scenarios Compared",
       "sub": "Getting Started",
       "href": "/getting-started/starting-scenarios",
-      "tags": "Scenarios decide starting pressure, tech level, pawn count and how quickly mistakes become fatal. Crashlanded Tribal Rich Explorer Naked Brutality Custom scenario Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Compare Crashlanded, Lost Tribe, The Rich Explorer and Naked Brutality by starting crew, food, research and backup workers. Crashlanded · 3 people Lost Tribe · 5 people The Rich Explorer · 1 person Naked Brutality · 1 person Which start fits a first colony? What changes with Lost Tribe? How different are the solo starts? Try removing one name from the roster"
     },
     {
       "title": "Crashlanded Survival Guide for the First Seven Days",
@@ -113,16 +113,16 @@
       "tags": "Give three survivors jobs, ration the starting meals and get the first rice harvest into storage. Includes a fallback if the crop will arrive late. 3 survivors Temperate forest 50 meals at landing 8×8 first field 12-meal cooking target Pause at the landing site Day 1 · Assign three jobs Days 2–3 · Work out the food deadline Days 4–5 · Rehearse the first meal Days 6–7 · Let the harvest decide what comes next"
     },
     {
-      "title": "Wealth Management",
+      "title": "Wealth Management and Raid Points",
       "sub": "Getting Started",
       "href": "/getting-started/wealth-management",
-      "tags": "Wealth management is the habit of making sure raid strength does not grow faster than food, armor, weapons, hospital quality, and defensive layout. Storyteller wealth Raid pressure Stockpile discipline Useful vs vanity wealth Defense timing Overview Why It Matters Practical Uses Strengths Weaknesses Community Opinions Common Mistakes Recommendations Related Articles"
+      "tags": "Calculate storyteller wealth from items, creatures and buildings. See why the 14,000 threshold does not tell you how many raiders will arrive. Check History and Statistics Count items and creatures Halve placed building value Include pawn points separately Which wealth number should you use? Work through a colony worth 18,000 Does staying below 14,000 prevent raids? Which supplies are worth keeping?"
     },
     {
-      "title": "Beginner Mistakes",
+      "title": "Beginner Mistakes That Stop Cooking",
       "sub": "Getting Started",
       "href": "/getting-started/beginner-mistakes",
-      "tags": "Most RimWorld beginner colonies die because they build comfort, wealth, or complexity before food, defense, medicine, and mood are stable. Wealth before defense Bad food systems Wooden critical rooms Mood neglect No answer to unusual raids Overview Why It Matters Practical Uses Strengths Weaknesses Community Opinions Common Mistakes Recommendations Related Articles"
+      "tags": "Cook idle with rice in storage? Check work priorities, active bills, the four-meal recipe and ingredient radius before building a second stove. Check Cook assignments Read the bill order Count eligible rice Check ingredient radius Is anyone assigned to Cook? Can this worker take the bill? Is there enough for one batch? Can the bill reach the rice?"
     },
     {
       "title": "Skills",

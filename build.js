@@ -62,12 +62,8 @@ function escAttr(s) {
 function escText(s) {
   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
-function renderMain(route, memoRoute = route) {
+function renderMain(route) {
   CURRENT = route;
-  // Preserve existing memos across editorial rebuilds. New routes use a stable hash.
-  const file = memoRoute === '/404' ? path.join(ROOT, '404.html') : outPath(memoRoute);
-  const prior = fs.existsSync(file) && fs.readFileSync(file, 'utf8').match(/<div class="storyteller-note"><span>Storyteller Memo<\/span><p>([^<]*)<\/p>/);
-  window.__savedTip = prior && D.tips.find(t => escText(t) === prior[1]);
   delete require.cache[APP];
   els.main._html = '';
   els.leftNav._html = '';
@@ -165,7 +161,7 @@ function run() {
     fs.writeFileSync(file, buildPage(template, route), 'utf8');
   });
   const notFoundTemplate = fs.readFileSync(path.join(TEMPLATE_DIR, '404.html'), 'utf8');
-  fs.writeFileSync(path.join(ROOT, '404.html'), buildStaticTemplate(notFoundTemplate, renderMain('/', '/404')), 'utf8');
+  fs.writeFileSync(path.join(ROOT, '404.html'), buildStaticTemplate(notFoundTemplate, renderMain('/')), 'utf8');
   writeSitemap(allRoutes);
   console.log('Static prerender complete: ' + allRoutes.length + ' HTML files generated.');
 }

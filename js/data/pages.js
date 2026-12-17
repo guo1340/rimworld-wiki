@@ -158,7 +158,7 @@
       "facts": [
         "3 survivors",
         "Temperate forest",
-        "50 starting meals",
+        "50 meals at landing",
         "8×8 first field",
         "12-meal cooking target"
       ],
@@ -173,11 +173,11 @@
         },
         {
           "h": "Days 2–3 · Work out the food deadline",
-          "body": "<p>The standard start includes 50 packaged meals. Three adults eating about two each per day would use 42 in a week. That leaves eight before pets, guests or unusual hunger. Count the meals in storage and divide by six to estimate how many days remain. Check what your starting animal can eat and arrange a separate food source for it.</p><p>At full yield, 64 rice plants give 384 rice, enough for 38 simple meals with four rice left. On ordinary soil the ideal grow time is about 5.54 days, measured from sowing. A patch planted late on day 2 can mature close to day 8. Difficulty, temperature and harvesting skill can all reduce how much arrives on time.</p>"
+          "body": "<p>Budget from the 50 packaged survival meals in the standard Crashlanded landing supplies. Seven more are scattered across the map. Count those only after bringing them back safely. Three adults eating about two each per day would use 42 in a week. That leaves eight of the original 50 before pets, guests or unusual hunger. Count the meals in storage and divide by six to estimate how many days remain. Check what your starting animal can eat and arrange a separate food source for it.</p><p>At full yield, 64 rice plants give 384 rice, enough for 38 simple meals with four rice left. On ordinary soil the ideal grow time is about 5.54 days, measured from sowing. A patch planted late on day 2 can mature close to day 8. Difficulty, temperature and harvesting skill can all reduce how much arrives on time.</p>"
         },
         {
           "h": "Days 4–5 · Rehearse the first meal",
-          "body": "<p>Build a fueled stove in a clean room. Put the butcher table elsewhere so a hunting delivery does not dirty the cooking area. Add a Cook simple meal bill and choose <strong>Do until you have 12</strong>. This targets about two days of cooked food for three adults. Leave the remainder as raw rice, which keeps longer than cooked meals.</p><p>If the cook ignores available food, check the bill’s allowed ingredients, ingredient radius and assigned worker. A meal dropped outside a stockpile can also make the bill count too low. Watch one job from ingredient pickup to storage.</p><p>Choose cover near the shelter before anyone has to defend it. When a raid arrives, bring distant workers home, draft the defenders and keep a clear retreat to the door. Check for bleeding and tend injuries before sending people back to the field.</p>"
+          "body": "<p>Build a fueled stove in a clean room. Put the butcher table elsewhere. The table reduces room cleanliness and butchering can leave filth on the floor. Add a Cook simple meal bill and choose <strong>Do until you have 12</strong>. This targets about two days of cooked food for three adults. Leave the remainder as raw rice, which keeps longer than cooked meals.</p><p>If the cook ignores available food, check the bill’s allowed ingredients, ingredient radius and assigned worker. A meal dropped outside a stockpile can also make the bill count too low. Watch one job from ingredient pickup to storage.</p><p>Choose cover near the shelter before anyone has to defend it. When a raid arrives, bring distant workers home, draft the defenders and keep a clear retreat to the door. Check for bleeding and tend injuries before sending people back to the field.</p>"
         },
         {
           "h": "Days 6–7 · Let the harvest decide what comes next",
@@ -244,6 +244,10 @@
         {
           "label": "Cleanliness effects · RimWorld Wiki",
           "url": "https://rimworldwiki.com/wiki/Butcher_table"
+        },
+        {
+          "label": "Cooking with a fueled stove · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Fueled_stove"
         }
       ]
     },
@@ -1059,7 +1063,7 @@
         },
         {
           "h": "Make the nearest food the easiest to reach",
-          "body": "<p>Set up three stockpiles using the letters in the plan. Open Storage, clear the defaults and allow just the indicated foods. Give these zones higher priority than the general warehouse. Keep packaged survival meals in dry storage so they leave cold space for foods that rot.</p><p>The floor starts with 16 storage positions. If raw meat fills its eight tiles, replace one adjacent pair with a two-tile shelf set to meat. Six eligible stacks now fit where two did, adding four positions without enlarging the room. Shelves protect items from deterioration. The room still has to keep them cold.</p>"
+          "body": "<p>Draw six separate stockpiles. On each side of the aisle, use one 2×2 block for meat, one 2×1 strip for vegetables and another for meals. A single zone cannot span an empty aisle. Open Storage, clear the defaults and allow just the indicated foods. Give these zones higher priority than the general warehouse. Keep packaged survival meals in dry storage so they leave cold space for foods that rot.</p><p>The floor starts with 16 storage positions. If raw meat fills its eight tiles, replace one adjacent pair with a two-tile shelf set to meat. Six eligible stacks now fit where two did, adding four positions without enlarging the room. Shelves protect items from deterioration. The room still has to keep them cold.</p>"
         },
         {
           "h": "Check the room before moving the harvest",
@@ -1118,6 +1122,10 @@
         {
           "label": "Packaged survival meal · RimWorld Wiki",
           "url": "https://rimworldwiki.com/wiki/Packaged_survival_meal"
+        },
+        {
+          "label": "Stockpile boundaries and contiguous zones · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Zone"
         }
       ]
     },
@@ -2699,7 +2707,7 @@
         },
         {
           "h": "Can one battery bridge ten hours?",
-          "body": "<p>In unmodded RimWorld 1.7, suppose two freezers draw 200 W apiece and the rest of your essential equipment draws 350 W. With generation at zero, the deficit is 750 W. For a conservative first estimate, assume both coolers run all night.</p><table><thead><tr><th scope=\"col\">Ten-hour estimate</th><th scope=\"col\">Energy</th></tr></thead><tbody><tr><th scope=\"row\">Equipment</th><td>750 × 10 ÷ 24 = 312.5 Wd</td></tr><tr><th scope=\"row\">One battery’s own loss</th><td>5 × 10 ÷ 24 ≈ 2.1 Wd</td></tr><tr><th scope=\"row\">Needed at sunset</th><td>About 315 Wd</td></tr></tbody></table><p>A full 600 Wd battery would finish with about 285 Wd. A battery starting at 250 Wd would last <strong>about eight hours</strong> at that load. You can repeat the calculation using your measured deficit. If the load changes, calculate each interval separately and add them.</p>"
+          "body": "<p>In unmodded RimWorld 1.7, suppose two active coolers draw 200 W apiece and the rest of your essential equipment draws 350 W. With generation at zero, the deficit is 750 W. For a conservative first estimate, assume both coolers run all night.</p><table><thead><tr><th scope=\"col\">Ten-hour estimate</th><th scope=\"col\">Energy</th></tr></thead><tbody><tr><th scope=\"row\">Equipment</th><td>750 × 10 ÷ 24 = 312.5 Wd</td></tr><tr><th scope=\"row\">One battery’s own loss</th><td>5 × 10 ÷ 24 ≈ 2.1 Wd</td></tr><tr><th scope=\"row\">Needed at sunset</th><td>About 315 Wd</td></tr></tbody></table><p>A full 600 Wd battery would finish with about 285 Wd. A battery starting at 250 Wd would last <strong>about eight hours</strong> at that load. You can repeat the calculation using your measured deficit. If the load changes, calculate each interval separately and add them.</p>"
         },
         {
           "h": "Check whether tomorrow can refill it",
@@ -2883,7 +2891,7 @@
       "sections": [
         {
           "h": "Draw the zone around the soil",
-          "body": "<p>Hover over a tile and read its fertility in the cell information. Follow the edge of a rich patch and draw a growing zone just over those tiles. Put adjacent stony ground in a separate zone. That gives you two crop choices and two sowing controls, even if the fields look like one rectangle.</p><p>In unmodded RimWorld 1.7, check two different plant stats. <strong>Minimum fertility</strong> determines whether the crop can grow on the tile. <strong>Fertility sensitivity</strong> determines how much that tile speeds or slows growth. Rice, corn and potatoes all need at least 70% fertility. Potatoes tolerate stony soil well, but they still cannot grow on ordinary sand at 10%.</p>"
+          "body": "<p>Deselect any object, then hover over a tile and read its fertility in the lower-left cell information. Follow the edge of a rich patch and draw a growing zone just over those tiles. Put adjacent stony ground in a separate zone. That gives you two crop choices and two sowing controls, even if the fields look like one rectangle.</p><p>In unmodded RimWorld 1.7, check two different plant stats. <strong>Minimum fertility</strong> determines whether the crop can grow on the tile. <strong>Fertility sensitivity</strong> determines how much that tile speeds or slows growth. Rice, corn and potatoes all need at least 70% fertility. Potatoes tolerate stony soil well, but they still cannot grow on ordinary sand at 10%.</p>"
         },
         {
           "h": "Why 140% soil helps rice more",
@@ -2891,11 +2899,11 @@
         },
         {
           "h": "A 48-tile field with 14 good days left",
-          "body": "<p>Suppose you have 24 rich tiles and 24 stony tiles. Assume your grower can return for one replanting on the rich patch. What can you expect before the season closes?</p><ul><li><strong>Rich patch.</strong> Two full rice crops give 24 × 6 × 2 = 288 rice. Even though a third cycle might fit on paper, leave that out of the food budget until the second harvest is in.</li><li><strong>Stony patch.</strong> One potato crop gives 24 × 11 = 264 potatoes. It needs about 12.17 days, so sow this patch promptly. If an early cold spell is likely, rice gives you a smaller but earlier harvest.</li></ul><p>At full yield that is 552 food units, enough for 55 simple meals with two units left over. A single corn harvest on the rich patch would give 528 units by itself, but it needs about 14.9 days. With a 14-day deadline, exclude it from the <a href=\"/farming/winter-food-calculator\">winter reserve</a>.</p>"
+          "body": "<p>Suppose you have 24 rich tiles and 24 stony tiles. Assume your grower can return for one replanting on the rich patch. What can you expect before the season closes?</p><ul><li><strong>Rich patch.</strong> Two full rice crops give 24 × 6 × 2 = 288 rice. Even though a third cycle might fit on paper, leave that out of the food budget until the second harvest is in.</li><li><strong>Stony patch.</strong> One potato crop gives 24 × 11 = 264 potatoes. It needs about 12.17 days, so sow this patch promptly. If an early cold spell is likely, rice gives you a smaller but earlier harvest.</li></ul><p>At full yield that is 552 food units. If the bill allows both crops and you lose none, that covers 55 simple meals with two units left over. A single corn harvest on the rich patch would give 528 units by itself, but it needs about 14.9 days. With a 14-day deadline, exclude it from the <a href=\"/farming/winter-food-calculator\">winter reserve</a>.</p>"
         },
         {
           "h": "When a rich field still grows slowly",
-          "body": "<p>Select a plant during the day. Check the light level and temperature before moving the zone. A roof can leave a strip of crops in shadow, and most ordinary lamps provide only 50% light. Rice needs at least 51% to grow. A heated room with rich soil and a sun lamp can work without hydroponics.</p><p>If you install basins, rice can mature in about two days at 280% fertility. Corn cannot grow there. Make sure your <a href=\"/power/power-grid-design\">power supply</a> can support both the light and the basins, and that somebody can handle the additional harvests.</p>"
+          "body": "<p>Select a plant during the day. Check the light level and temperature before moving the zone. A roof can leave a strip of crops in shadow, and a standing lamp provides at most 50% light. Rice needs at least 51% to grow. A heated room with rich soil and a sun lamp can work without hydroponics.</p><p>If you install basins, rice can mature in about two days at 280% fertility. Corn cannot grow there. Make sure your <a href=\"/power/power-grid-design\">power supply</a> can support both the light and the basins, and that somebody can handle the additional harvests.</p>"
         }
       ],
       "related": [
@@ -2950,6 +2958,10 @@
         {
           "label": "Simple meal · RimWorld Wiki",
           "url": "https://rimworldwiki.com/wiki/Simple_meal"
+        },
+        {
+          "label": "Lamp illumination and crop light requirements · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Standing_lamp"
         }
       ]
     },
@@ -2971,7 +2983,7 @@
         },
         {
           "h": "Read the pen before buying another animal",
-          "body": "<p>Open the pen marker’s <strong>Food</strong> panel. Compare the daily nutrition from grazing with the animals’ total consumption. These numbers are useful for the current growing conditions. A summer surplus tells you little about a snow-covered pasture.</p><p>Imagine a pen growing 1.2 nutrition per day. Two adult cows at the listed 0.86 each need roughly 1.72. The difference is 0.52 nutrition a day. With hay worth 0.05 per unit, budget at least 11 hay a day to cover that gap while grazing stays steady. For a mixed herd, use the total shown on your marker instead of counting every animal as a cow.</p>"
+          "body": "<p>Open the pen marker’s <strong>Food</strong> panel. Compare the daily nutrition from grazing with the animals’ total consumption. These numbers are useful for the current growing conditions. A summer surplus tells you little about a snow-covered pasture.</p><p>Imagine a pen growing 1.2 nutrition per day. At the rounded rate of 0.86 nutrition per adult cow per day, two cows need about 1.72 daily. The difference is 0.52 nutrition a day. With hay worth 0.05 per unit, budget at least 11 hay a day to cover that gap while grazing stays steady. For a mixed herd, use the total shown on your marker instead of counting every animal as a cow.</p>"
         },
         {
           "h": "Feed two adult cows through 15 days without grazing",
@@ -2979,7 +2991,7 @@
         },
         {
           "h": "How much milk will reach the kitchen?",
-          "body": "<p>In vanilla 1.7 an adult female can produce up to 14 milk per day. You need a handler to collect it and the amount depends on their animal gathering yield. At five milk plus five rice per standard fine meal, 14 milk can supply the animal portion of two meals with four milk left. Plan around the milk that reaches the kitchen.</p><p>If the herd keeps growing, separate males and females using the sex filters on two separate pen markers. Count existing pregnancies and young animals when you revisit feed estimates. Keep the hay budget separate from your <a href=\"/farming/winter-food-calculator\">colonists’ winter food plan</a>. If the animals eat part of the rice harvest, subtract that amount from the kitchen supply.</p>"
+          "body": "<p>In vanilla 1.7 a well-fed adult female cow can produce up to 14 milk per day. You need a handler to collect it and the amount depends on their animal gathering yield. At five milk plus five rice per standard fine meal, 14 milk can supply the animal portion of two meals with four milk left. Plan around the milk that reaches the kitchen.</p><p>If the herd keeps growing, separate males and females using the sex filters on two separate pen markers. Count existing pregnancies and young animals when you revisit feed estimates. Keep the hay budget separate from your <a href=\"/farming/winter-food-calculator\">colonists’ winter food plan</a>. If the animals eat part of the rice harvest, subtract that amount from the kitchen supply.</p>"
         }
       ],
       "related": [
@@ -3059,7 +3071,7 @@
         },
         {
           "h": "Turn 90 rice and 30 meat into 12 meals",
-          "body": "<p>Start with the scarce ingredient. Thirty meat supplies the animal portion of six fine meals. Pair it with 30 rice. Now cook the remaining 60 rice into six simple meals. You have 12 meals, six of which can give the usual +5 fine-meal mood benefit. Spending everything on simple meals would also give 12.</p><p>For three ordinary adults at around two meals each per day, that is about two days of food either way. If the cook can manage the work, spend the meat on fine meals first. If the cook is injured or lacks Cooking 6, simple meals let a substitute keep the kitchen running.</p>"
+          "body": "<p>Start with the scarce ingredient. Thirty meat supplies the animal portion of six fine meals. Pair it with 30 rice. Now cook the remaining 60 rice into six simple meals. You have 12 meals, six of which can give the usual +5 fine-meal mood benefit. Eating multiple fine meals does not stack that bonus. Spending everything on simple meals would also give 12.</p><p>For three ordinary adults at around two meals each per day, that is about two days of food either way. If the cook can manage the work, spend the meat on fine meals first. If the cook is injured or lacks Cooking 6, simple meals let a substitute keep the kitchen running.</p>"
         },
         {
           "h": "Set up the two bills without overcooking",
@@ -3067,7 +3079,7 @@
         },
         {
           "h": "When switching to paste buys time",
-          "body": "<p>A working dispenser could turn those same 120 ordinary food units into 20 servings. That gives the colony eight more servings during a failed harvest. Paste also avoids food poisoning and frees the cook to haul or harvest. Most colonists take a −4 mood penalty from it, although traits and beliefs can change that.</p><p>Before relying on paste, check power, hopper contents and the path to the interaction spot. Keep some <a href=\"/farming/food-preservation\">emergency rations</a> accessible during outages. Use the <a href=\"/farming/winter-food-calculator\">winter food calculator</a> for a simple-meal baseline. For paste, subtract the ready meals from the target, then multiply the remaining servings by six to find the total raw units needed.</p>"
+          "body": "<p>A working dispenser could turn those same 120 ordinary food units into 20 servings. That gives the colony eight more servings during a failed harvest. Paste also avoids food poisoning and frees the cook to haul or harvest. Most colonists take a −4 mood penalty from it, although traits and beliefs can change that.</p><p>Before relying on paste, check power, hopper contents and the path to the interaction spot. Keep some <a href=\"/farming/food-preservation\">emergency rations</a> accessible during outages. Use the <a href=\"/farming/winter-food-calculator\">winter food calculator</a> for a simple-meal baseline. For paste, count how many servings you still need after using ready meals. If you have enough, no extra ingredients are needed. Otherwise multiply the missing servings by six, then subtract the usable 0.05-nutrition ingredients already in stock. Stop at zero.</p><p>For example, a target of 180 meals with 40 ready leaves 140 servings. Paste takes 840 units. If you have 800 rice, you need 40 more. If you have 200 meals ready, the same target needs no paste.</p>"
         }
       ],
       "related": [
@@ -3218,6 +3230,10 @@
         {
           "label": "Packaged survival meal · RimWorld Wiki",
           "url": "https://rimworldwiki.com/wiki/Packaged_survival_meal"
+        },
+        {
+          "label": "How cooking affects shelf life · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Raw_food"
         }
       ]
     },
@@ -3967,6 +3983,10 @@
         {
           "label": "Heating loads · RimWorld Wiki",
           "url": "https://rimworldwiki.com/wiki/Heater"
+        },
+        {
+          "label": "Working with different types of hide · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Patchleather"
         }
       ]
     },
@@ -5818,7 +5838,7 @@
       "sections": [
         {
           "h": "Start with the food that is going bad",
-          "body": "<p>Pause when the warning appears and click the affected stack. Check whether its spoilage timer is running or its hit points are dropping. Food can freeze outdoors and still deteriorate from exposure. Move exposed stacks indoors or onto a shelf. More cooling will do nothing for lost hit points.</p><p>If the stack is rotting, hover over its tile to read the room temperature. At 5°C, rot advances at half the normal rate. Six hours there use up about three hours of ordinary shelf life. At 0°C or below, the timer stops. Freezing preserves the time remaining, so use the oldest stack first.</p>"
+          "body": "<p>Pause when you notice a thaw or damage and click the affected stack. Check whether its spoilage timer is running or its hit points are dropping. Food can freeze outdoors and still deteriorate from exposure. Move exposed stacks indoors or onto a shelf. More cooling will do nothing for lost hit points.</p><p>If the stack is rotting, hover over its tile to read the room temperature. At 5°C, rot advances at half the normal rate. Six hours there use up about three hours of ordinary shelf life. At 0°C or below, the timer stops. Freezing preserves the time remaining, so use the oldest stack first.</p>"
         },
         {
           "h": "Match the symptom to the first repair",
@@ -5826,7 +5846,7 @@
         },
         {
           "h": "Separate traffic from inadequate cooling",
-          "body": "<p>For a short check, pause bulk hauling into the room after the current deliveries finish. Keep meals accessible and let the doors close. Watch the temperature trend with the cooler active. If it drops again, remove shortcuts through the room, turn off Hold open and check for a dropped item in the doorway. Add a second door with one walkable tile between them if traffic is unavoidable.</p><p>If the temperature still stalls above freezing, inspect the hot side again. A new roof over a previously open exhaust shaft can turn it into a tiny oven. Once the exhaust is clear, add a second wall layer along the warmest exposed sides. Leave the exhaust open. A third wall layer brings no further insulation benefit.</p>"
+          "body": "<p>For a short check, pause bulk hauling into the room after the current deliveries finish. Keep meals accessible and let the doors close. Watch the temperature trend with the cooler active. If it drops again, remove shortcuts through the room and check for a dropped item in the doorway. If the door is set to stay open, turn that setting off. Let a colonist walk through and watch it close before repeating the test. Add a second door with one walkable tile between them if traffic is unavoidable.</p><p>If the temperature still stalls above freezing, inspect the hot side again. A new roof over a previously open exhaust shaft can turn it into a tiny oven. Once the exhaust is clear, add a second wall layer along the warmest exposed sides. Leave the exhaust open. A third wall layer brings no further insulation benefit.</p>"
         },
         {
           "h": "Pay for a second cooler only when it helps",

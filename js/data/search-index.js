@@ -110,7 +110,7 @@
       "title": "Crashlanded Survival Guide for the First Seven Days",
       "sub": "Getting Started",
       "href": "/getting-started/first-week-survival",
-      "tags": "Give three survivors jobs, ration the starting meals and get the first rice harvest into storage. Includes a fallback if the crop will arrive late. 3 survivors Temperate forest 50 starting meals 8×8 first field 12-meal cooking target Pause at the landing site Day 1 · Assign three jobs Days 2–3 · Work out the food deadline Days 4–5 · Rehearse the first meal Days 6–7 · Let the harvest decide what comes next"
+      "tags": "Give three survivors jobs, ration the starting meals and get the first rice harvest into storage. Includes a fallback if the crop will arrive late. 3 survivors Temperate forest 50 meals at landing 8×8 first field 12-meal cooking target Pause at the landing site Day 1 · Assign three jobs Days 2–3 · Work out the food deadline Days 4–5 · Rehearse the first meal Days 6–7 · Let the harvest decide what comes next"
     },
     {
       "title": "Wealth Management",

@@ -128,15 +128,6 @@
       "summary": "Patch notes, DLC updates, mod compatibility notes and site refreshes."
     }
   ],
-  "tips": [
-    "A freezer without backup power is just a delayed rot box.",
-    "Wealth is raid difficulty wearing a nicer hat.",
-    "Every colony needs a doctor before it needs marble floors.",
-    "Stone walls are cheaper than rebuilding after a wooden base burns.",
-    "Do not research luxury faster than you build defenses.",
-    "A good killbox still needs a plan for breachers and drop pods.",
-    "Mood breaks are logistics failures with feelings."
-  ],
   "infoPages": {
     "about": {
       "title": "About RimWorld Wiki",

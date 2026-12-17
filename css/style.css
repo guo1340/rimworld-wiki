@@ -105,19 +105,22 @@ nav.top a.network-link:hover { color: var(--orange); background: rgba(201,123,43
 .menu-toggle { display: none; background: var(--panel); border: 1px solid var(--line2); color: var(--text); padding: 8px 10px; font-weight: 800; }
 .status-bar {
   display: flex;
-  overflow: hidden;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
   background: #111;
   border-bottom: 1px solid rgba(201,123,43,.26);
 }
-.status-bar span {
-  flex: 0 0 auto;
+.status-bar a {
+  padding: 8px 0;
   color: var(--yellow);
-  font: 800 11px var(--font-body);
-  letter-spacing: 1px;
-  padding: 5px 70px 5px 0;
-  animation: crawl 48s linear infinite;
+  font: 700 13px var(--font-body);
 }
-@keyframes crawl { to { transform: translateX(-100%); } }
+.status-bar a:hover { text-decoration: underline; }
+@media (max-width: 420px) {
+  .status-bar { gap: 0 12px; }
+  .status-bar a { font-size: 12px; }
+}
 .layout {
   max-width: 1500px;
   margin: 0 auto;
@@ -238,7 +241,7 @@ aside.right a {
   color: var(--text);
   border-bottom: 1px solid rgba(183,155,104,.12);
 }
-.alert-card {
+aside.right .alert-card {
   padding: 10px;
   margin: 8px 0;
   background: rgba(0,0,0,.18);

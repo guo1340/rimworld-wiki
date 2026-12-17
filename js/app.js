@@ -125,13 +125,21 @@
     });
   }
   function renderRightNav() {
-    const seed = Array.from(route()).reduce((n, ch) => (31 * n + ch.charCodeAt(0)) >>> 0, 0);
-    const tip = window.__savedTip || D.tips[seed % D.tips.length];
-    rightNav.innerHTML = `<div class="panel-title">Alerts</div><div class="alert-card red">Major threat: raid scaling follows colony wealth.</div><div class="alert-card orange">Low food: freezer planning recommended.</div><div class="alert-card blue">Medical: sterile hospital improves outcomes.</div><div class="panel-title compact">Popular Orders</div><a href="/getting-started/beginner-guide/">Beginner Guide</a><a href="/base-building/freezer-design/">Freezer Design</a><a href="/base-building/killboxes/">Killbox Guide</a><a href="/getting-started/wealth-management/">Wealth Management</a><a href="/dlc/best-dlc-purchase-order/">Best DLC Order</a><div class="storyteller-note"><span>Storyteller Memo</span><p>${esc(tip)}</p></div>`;
+    rightNav.innerHTML = `<div class="panel-title">Colony planning</div>
+      <a class="alert-card red" href="/getting-started/first-week-survival/">Plan the first seven days</a>
+      <a class="alert-card orange" href="/farming/winter-food-calculator/">Check winter food supplies</a>
+      <a class="alert-card blue" href="/guides/efficient-freezer-setups/">Diagnose a warming freezer</a>
+      <div class="panel-title compact">Guide shortcuts</div>
+      <a href="/farming/crop-guide/">Compare crops</a>
+      <a href="/farming/animal-farming/">Estimate a pen's feed needs</a>
+      <a href="/base-building/freezer-design/">Build a freezer</a>
+      <a href="/power/power-grid-design/">Calculate battery runtime</a>
+      <a href="/biomes/tundra/">Plan for the tundra</a>
+      <div class="storyteller-note"><span>Check your setup</span><p>Compare the guide's assumptions with your difficulty, mods and game version.</p><a href="/contact/">Report a correction</a></div>`;
   }
   function pawnStrip() {
     const pawns = ['Cook', 'Builder', 'Doctor', 'Shooter', 'Grower', 'Crafter'];
-    return `<div class="pawn-strip">${pawns.map((p, i) => `<div class="pawn"><span>${p.slice(0, 2).toUpperCase()}</span><b>${esc(p)}</b><small>${['OK', 'Tired', 'Armed', 'Idle', 'Growing', 'Craft'][i]}</small></div>`).join('')}</div>`;
+    return `<div class="pawn-strip" aria-label="Example colony roles">${pawns.map((p, i) => `<div class="pawn"><span>${p.slice(0, 2).toUpperCase()}</span><b>${esc(p)}</b><small>${['Meals', 'Shelter', 'Care', 'Defense', 'Fields', 'Gear'][i]}</small></div>`).join('')}</div>`;
   }
   function renderHome() {
     const featured = ['beginner-guide', 'winter-food-calculator', 'first-week-survival', 'freezer-design', 'killboxes', 'wealth-management', 'best-dlc-purchase-order', 'best-mods'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);

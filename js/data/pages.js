@@ -449,146 +449,179 @@
       "category": "colonists",
       "id": "skills",
       "title": "Skills",
-      "summary": "Skills decide what a pawn can do well, what they ruin slowly and who deserves the good tools.",
+      "summary": "Find out why a grower skips healroot, which colonist can sow it now and how to train a second grower without holding up the medicine supply.",
       "facts": [
-        "Shooting",
-        "Melee",
-        "Construction",
-        "Crafting",
-        "Medicine"
+        "Bio shows skill levels",
+        "Grow uses Plants",
+        "Healroot needs Plants 8 to sow",
+        "Strawberries need Plants 5"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Skills decide what a pawn can do well, what they ruin slowly and who deserves the good tools.</p>"
+          "h": "Who should sow the medicine crop?",
+          "body": "<p>Give the healroot plot to the colonist with Plants 8, even if another has Plants 7 and two flames. The number in <strong>Bio</strong> tells you their current skill. The flames show <a href=\"/colonists/passions/\">how fast they can learn</a>. They don’t count toward the sowing requirement.</p><p>Healroot yields herbal medicine. It takes Plants 8 to sow, but that minimum doesn’t apply to harvesting it. A colonist capable of plant cutting can harvest the mature crop. Seeing a worker bring in medicine doesn’t mean they can replant the field.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Check the job in the Work tab",
+          "body": "<ol><li>Find the grower’s row and hover over <strong>Grow</strong>. It uses Plants for sowing and harvesting domestic crops. <strong>Plant cut</strong> covers jobs such as cutting marked plants. Enabling that column alone won’t get seeds into the ground.</li><li>Check whether the colonist can do the work. A backstory or trait can rule out a task. For an eligible pawn, a blank Grow cell leaves the job unassigned.</li><li>With manual priorities, 1 comes first and 4 last. If Haul is 1 and Grow is 2, a long hauling queue can keep the grower busy. Try Grow at 2 and Haul at 3. For equal numbers, the column farther left takes priority.</li></ol>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Shooting",
-            "Melee",
-            "Construction",
-            "Crafting",
-            "Medicine"
-          ]
+          "h": "If the qualified grower still skips the plot",
+          "body": "<p>Select the zone, check that healroot is the chosen crop and make sure sowing is allowed. Inspect the terrain fertility for the empty cells. Healroot needs at least 70% fertility. Raising a work priority won’t fix a 60% tile.</p><p>Use the <a href=\"/farming/soil-fertility/\">soil fertility guide</a> to pick another patch. If you change a planted zone with both cutting and sowing enabled, growers can clear the old crop. Use an empty plot for the test.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Train a backup on a separate patch",
+          "body": "<p>On suitable ground, give the Plants 7 colonist a small strawberry plot. Strawberries require Plants 5 to sow, so this worker can already plant them. Sowing and harvesting train Plants. Check Bio again when you need another grower. Once they reach 8, they meet the healroot skill requirement too.</p>"
         }
       ],
       "related": [
         {
-          "label": "Shooting",
-          "href": "/colonists"
+          "href": "/colonists/passions",
+          "label": "Compare training rates"
         },
         {
-          "label": "Melee",
-          "href": "/colonists"
+          "href": "/farming/soil-fertility",
+          "label": "Check the soil under a field"
         },
         {
-          "label": "Construction",
-          "href": "/colonists"
+          "href": "/farming/crop-guide",
+          "label": "Choose another crop"
+        },
+        {
+          "href": "/base-building/hospital-design",
+          "label": "Plan the hospital"
+        },
+        {
+          "href": "/colonists/traits",
+          "label": "Compare workers at the same skill"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "RimWorld 1.7 on PC, unmodded Core. Adult colonists and outdoor growing zones during the growing season.",
+      "references": [
+        {
+          "label": "RimWorld Wiki on Bio, job restrictions and Plants requirements",
+          "url": "https://rimworldwiki.com/wiki/Skills"
+        },
+        {
+          "label": "Grow, Plant cut and manual priority order",
+          "url": "https://rimworldwiki.com/wiki/Work"
+        },
+        {
+          "label": "Sowing minimum, fertility and who can harvest healroot",
+          "url": "https://rimworldwiki.com/wiki/Healroot"
+        },
+        {
+          "label": "Crop selection and the sowing and cutting controls",
+          "url": "https://rimworldwiki.com/wiki/Growing_zone"
+        },
+        {
+          "label": "Plants requirement for strawberry crops",
+          "url": "https://rimworldwiki.com/wiki/Strawberry_plant"
+        },
+        {
+          "label": "Tasks that train Plants",
+          "url": "https://rimworldwiki.com/wiki/Training"
+        },
+        {
+          "label": "Ludeon Studios on the 1.7 engine update and gameplay continuity",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     },
     {
       "category": "colonists",
       "id": "traits",
       "title": "Traits",
-      "summary": "Traits are powerful because they shape mood, work, combat and social problems at the same time.",
+      "summary": "Hard worker and Neurotic both boost work speed. Compare their break thresholds at 40% mood before choosing who gets a long shift at the research bench.",
       "facts": [
-        "Mood effects",
-        "Skill modifiers",
-        "Work priorities",
-        "Dangerous combos",
-        "Best use cases"
+        "Base work speed 100%",
+        "Base break threshold 35%",
+        "Compare current mood in Needs"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Traits are powerful because they shape mood, work, combat and social problems at the same time.</p>"
+          "h": "Two researchers with the same speed bonus",
+          "body": "<p>If both researchers have the same Intellectual skill and sit at 40% mood, give the bench to the <strong>Hard worker</strong>. The colonist with <strong>Neurotic</strong> gets the same speed bonus but is already below their minor break threshold.</p><p>Compare <a href=\"/colonists/skills/\">current skill</a> first. Global Work Speed affects research, but Intellectual also contributes to Research Speed. The comparison below assumes the same bench, working conditions and skill level.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Read the two stats separately",
+          "body": "<p>Start at 100% Global Work Speed and a 35% mental break threshold. The percentages these traits add are offsets. Add them to the starting value as percentage points.</p><ul><li><strong>Hard worker</strong> adds 20 points to work speed, reaching 120%. The threshold stays at 35%.</li><li><strong>Neurotic</strong> also reaches 120% work speed. Its extra 8 points on the threshold raise it to 43%.</li></ul><p>At 40% mood, the first researcher sits 5 points above their threshold. The second sits 3 points below theirs. Being below the line puts a pawn at risk of a break. It doesn’t tell you when one will happen.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Mood effects",
-            "Skill modifiers",
-            "Work priorities",
-            "Dangerous combos",
-            "Best use cases"
-          ]
+          "h": "What if one pawn has both Industrious and Very neurotic?",
+          "body": "<p>These two traits can occur together. Industrious adds 35 points to Global Work Speed and Very neurotic adds 40. With no other modifiers, that gives 100 + 35 + 40 = 175% Global Work Speed.</p><p>Very neurotic also adds 14 points to the break threshold. The resulting 49% threshold is 9 points above the example mood. Address the pawn’s mood before counting on a long shift.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Check the next shift",
+          "body": "<p>Open <strong>Needs</strong> and compare current mood with the target marked by the white triangle. Read the negative thoughts. If a colonist needs recreation, make room for a break and check the mood bar again before sending them back to the bench.</p><p>For a trainee, compare <a href=\"/colonists/passions/\">passion and learning bonuses</a> separately. A 20-point work speed bonus tells you nothing on its own about XP per task.</p>"
         }
       ],
       "related": [
         {
-          "label": "Mood effects",
-          "href": "/colonists"
+          "href": "/colonists/passions",
+          "label": "Calculate XP from a practice task"
         },
         {
-          "label": "Skill modifiers",
-          "href": "/colonists"
+          "href": "/colonists/skills",
+          "label": "Check a job requirement"
         },
         {
-          "label": "Work priorities",
-          "href": "/colonists"
+          "href": "/base-building/bedrooms",
+          "label": "Plan quiet bedrooms"
+        },
+        {
+          "href": "/base-building/base-layout-guide",
+          "label": "Plan a compact workplace"
+        },
+        {
+          "href": "/getting-started/beginner-mistakes",
+          "label": "Check competing colony needs"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "RimWorld 1.7 on PC, unmodded Core. Adult colonists with equal skill. Examples isolate named traits and assume no other stat changes.",
+      "references": [
+        {
+          "label": "RimWorld Wiki on Hard worker, Neurotic, Industrious and Very neurotic",
+          "url": "https://rimworldwiki.com/wiki/Traits"
+        },
+        {
+          "label": "Base speed, additive bonuses and compatible traits",
+          "url": "https://rimworldwiki.com/wiki/Global_Work_Speed"
+        },
+        {
+          "label": "How skill and work speed affect research",
+          "url": "https://rimworldwiki.com/wiki/Research_Speed"
+        },
+        {
+          "label": "Base threshold and trait modifiers",
+          "url": "https://rimworldwiki.com/wiki/Mental_Break_Threshold"
+        },
+        {
+          "label": "What it means to be at risk of a break",
+          "url": "https://rimworldwiki.com/wiki/Mental_break"
+        },
+        {
+          "label": "Current mood, target, thoughts and recreation",
+          "url": "https://rimworldwiki.com/wiki/Mood"
+        },
+        {
+          "label": "The separate learning stat used to calculate skill XP",
+          "url": "https://rimworldwiki.com/wiki/Global_Learning_Factor"
+        },
+        {
+          "label": "Ludeon Studios on the 1.7 engine update and gameplay continuity",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     },
     {
@@ -814,73 +847,88 @@
       "category": "colonists",
       "id": "passions",
       "title": "Passions",
-      "summary": "Passions are the hidden engine behind efficient skill growth.",
+      "summary": "Compare the XP from zero, one or two flames. See when a keen apprentice outlearns a Fast learner and why cutting stone leaves Crafting unchanged.",
       "facts": [
-        "Learning multipliers",
-        "Work assignment",
-        "Burning passion",
-        "Skill planning",
-        "Long-term roles"
+        "No flames ×0.35",
+        "One flame ×1",
+        "Two flames ×1.5",
+        "Check Global Learning Factor"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Passions are the hidden engine behind efficient skill growth.</p>"
+          "h": "Give the apprentice the right job",
+          "body": "<p>Two flames beside Crafting won’t help a colonist learn from cutting stone blocks. Stonecutting sits under <strong>Craft</strong> in the Work tab but gives no skill XP. To train Crafting, enable <strong>Tailor</strong> and have the apprentice make clothes at a tailoring bench.</p><p>Open the clothing bill and check its worker and skill limits. If the apprentice falls outside the allowed range, use a separate bill for practice. Keep your <a href=\"/colonists/skills/\">more skilled worker</a> on the orders where quality matters.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Compare the same block of practice",
+          "body": "<p>Check the flames beside the skill in <strong>Bio</strong>. Multiply the base XP from the work by the passion multiplier and the pawn’s Global Learning Factor. For the same 400 base XP, assume a 100% learning factor and no daily slowdown.</p><ul><li><strong>No flames</strong> gives 35% of 400, or 140 XP.</li><li><strong>One flame</strong> gives 100%, or 400 XP.</li><li><strong>Two flames</strong> gives 150%, or 600 XP.</li></ul><p>The second flame adds 200 XP here. The 400 is an example total for comparison. It doesn’t specify the XP from making one garment.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Learning multipliers",
-            "Work assignment",
-            "Burning passion",
-            "Skill planning",
-            "Long-term roles"
-          ]
+          "h": "Can Fast learner make up for no passion?",
+          "body": "<p>With no other modifiers, <a href=\"/colonists/traits/\">Fast learner</a> raises Global Learning Factor from 100% to 175%. For a skill with no flames, multiply the 140 XP above by 1.75 to get 245 XP. A colonist with one flame and the ordinary learning factor still gains 155 more XP from the same practice.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "When progress slows during a long shift",
+          "body": "<p>Hover over Crafting in Bio to check for a slowdown. Each skill has a daily soft cap of 4,000 net XP. Once the slowdown is active, ordinary practice gives 20% of its usual XP. If the entire two-flame example happens after that point, it gives 120 XP instead of 600.</p><p>If you need the clothes, keep the bill running. If practice was the goal, let another colonist take a turn or move the trainee to a different skill.</p>"
         }
       ],
       "related": [
         {
-          "label": "Learning multipliers",
-          "href": "/colonists"
+          "href": "/colonists/skills",
+          "label": "Check the current skill level"
         },
         {
-          "label": "Work assignment",
-          "href": "/colonists"
+          "href": "/colonists/traits",
+          "label": "Compare trait bonuses"
         },
         {
-          "label": "Burning passion",
-          "href": "/colonists"
+          "href": "/base-building/storage-systems",
+          "label": "Plan workshop storage"
+        },
+        {
+          "href": "/getting-started/first-week-survival",
+          "label": "Divide the first week’s work"
+        },
+        {
+          "href": "/getting-started/beginner-guide",
+          "label": "Choose a starting crew"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "RimWorld 1.7 on PC, unmodded Core. Ordinary skill training for adults. XP examples exclude skilltrainers, decay and unlisted modifiers.",
+      "references": [
+        {
+          "label": "RimWorld Wiki on Bio flames, XP multipliers and the daily slowdown",
+          "url": "https://rimworldwiki.com/wiki/Skills"
+        },
+        {
+          "label": "How the learning factor and passion multiply",
+          "url": "https://rimworldwiki.com/wiki/Global_Learning_Factor"
+        },
+        {
+          "label": "Tailoring practice, stonecutting and reduced daily XP",
+          "url": "https://rimworldwiki.com/wiki/Training"
+        },
+        {
+          "label": "Tailor and Craft work assignments",
+          "url": "https://rimworldwiki.com/wiki/Work"
+        },
+        {
+          "label": "Worker restrictions and skill ranges",
+          "url": "https://rimworldwiki.com/wiki/Bill"
+        },
+        {
+          "label": "Fast learner and its Global Learning Factor bonus",
+          "url": "https://rimworldwiki.com/wiki/Traits"
+        },
+        {
+          "label": "Ludeon Studios on the 1.7 engine update and gameplay continuity",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     },
     {

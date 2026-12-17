@@ -128,13 +128,13 @@
       "title": "Skills",
       "sub": "Colonists",
       "href": "/colonists/skills",
-      "tags": "Skills decide what a pawn can do well, what they ruin slowly and who deserves the good tools. Shooting Melee Construction Crafting Medicine Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Find out why a grower skips healroot, which colonist can sow it now and how to train a second grower without holding up the medicine supply. Bio shows skill levels Grow uses Plants Healroot needs Plants 8 to sow Strawberries need Plants 5 Who should sow the medicine crop? Check the job in the Work tab If the qualified grower still skips the plot Train a backup on a separate patch"
     },
     {
       "title": "Traits",
       "sub": "Colonists",
       "href": "/colonists/traits",
-      "tags": "Traits are powerful because they shape mood, work, combat and social problems at the same time. Mood effects Skill modifiers Work priorities Dangerous combos Best use cases Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Hard worker and Neurotic both boost work speed. Compare their break thresholds at 40% mood before choosing who gets a long shift at the research bench. Base work speed 100% Base break threshold 35% Compare current mood in Needs Two researchers with the same speed bonus Read the two stats separately What if one pawn has both Industrious and Very neurotic? Check the next shift"
     },
     {
       "title": "Health System",
@@ -158,7 +158,7 @@
       "title": "Passions",
       "sub": "Colonists",
       "href": "/colonists/passions",
-      "tags": "Passions are the hidden engine behind efficient skill growth. Learning multipliers Work assignment Burning passion Skill planning Long-term roles Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Compare the XP from zero, one or two flames. See when a keen apprentice outlearns a Fast learner and why cutting stone leaves Crafting unchanged. No flames ×0.35 One flame ×1 Two flames ×1.5 Check Global Learning Factor Give the apprentice the right job Compare the same block of practice Can Fast learner make up for no passion? When progress slows during a long shift"
     },
     {
       "title": "Base Layout Guide",

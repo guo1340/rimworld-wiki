@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rimworld.gamewikihub.com/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://rimworld.gamewikihub.com/</loc><lastmod>2026-12-18</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/about/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/privacy-policy/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/contact/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/getting-started/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/colonists/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rimworld.gamewikihub.com/base-building/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rimworld.gamewikihub.com/base-building/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/combat/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/research/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/power/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -36,7 +36,7 @@
   <url><loc>https://rimworld.gamewikihub.com/base-building/hospital-design/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/base-building/prison-design/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/base-building/killboxes/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimworld.gamewikihub.com/base-building/storage-systems/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimworld.gamewikihub.com/base-building/storage-systems/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/base-building/fire-safety/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/combat/combat-basics/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/combat/melee-combat/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>

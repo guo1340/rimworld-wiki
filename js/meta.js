@@ -36,13 +36,13 @@
   function seoFor(route) {
     const info = routeInfo(route);
     const canonical = S.baseUrl + (info.route.endsWith('/') || info.route.endsWith('.html') ? info.route : info.route + '/');
-    let title = S.shortName + ' - Colony Survival Archive';
+    let title = S.shortName + ' - Colony Guides and Winter Food Calculator';
     let description = S.defaultDescription;
     let keywords = ['RimWorld wiki', 'RimWorld guide'];
     let ogType = 'website';
     if (info.kind === 'category') {
       title = info.category.title + ' | ' + S.titleSuffix;
-      description = clip(info.category.summary + ' Practical RimWorld guides with strategy tips, mistakes, FAQ and related links.');
+      description = info.category.id === 'base-building' ? info.category.summary : clip(info.category.summary + ' Practical RimWorld guides with strategy tips, mistakes, FAQ and related links.');
       keywords = ['RimWorld ' + info.category.title.toLowerCase(), 'RimWorld wiki', 'RimWorld guide'];
     } else if (info.kind === 'detail') {
       title = info.page.title + ' | ' + S.titleSuffix;

@@ -137,17 +137,110 @@
       <a href="/biomes/tundra/">Plan for the tundra</a>
       <div class="storyteller-note"><span>Check your setup</span><p>Compare the guide's assumptions with your difficulty, mods and game version.</p><a href="/contact/">Report a correction</a></div>`;
   }
-  function pawnStrip() {
-    const pawns = ['Cook', 'Builder', 'Doctor', 'Shooter', 'Grower', 'Crafter'];
-    return `<div class="pawn-strip" aria-label="Example colony roles">${pawns.map((p, i) => `<div class="pawn"><span>${p.slice(0, 2).toUpperCase()}</span><b>${esc(p)}</b><small>${['Meals', 'Shelter', 'Care', 'Defense', 'Fields', 'Gear'][i]}</small></div>`).join('')}</div>`;
-  }
   function renderHome() {
-    const featured = ['beginner-guide', 'winter-food-calculator', 'first-week-survival', 'freezer-design', 'killboxes', 'wealth-management', 'best-dlc-purchase-order', 'best-mods'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
-    main.innerHTML = `<section class="colony-hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Top-down RimWorld colony command map with rooms, farms, power and raid markers" /><div class="colony-overlay">${pawnStrip()}<div class="hero-terminal"><span class="kicker">Crashlanded command archive</span><h1>The Ultimate RimWorld Colony Survival Wiki</h1><p>Colonists, raids, research, power grids, biomes, DLC systems, mods and survival strategies for a colony where every bad decision becomes a story.</p><div class="hero-actions"><a href="/getting-started/beginner-guide/">Start Learning</a><a href="/base-building/freezer-design/">Freezer Design</a><a href="/combat/raid-types/">Raid Types</a><a href="/farming/winter-food-calculator/">Food calculator</a></div></div></div></section><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="rimworld" href="https://gamewikihub.com/news/#rimworld">RimWorld news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>${adSlot('banner')}<a class="planner-link" href="/farming/winter-food-calculator/"><b>Winter food calculator</b><span>Check how long your supplies will last and how many tiles to plant.</span><strong>Plan supplies &rarr;</strong></a><section class="colony-layout"><div class="blueprint-grid">${D.categories.map((c, i) => `<a class="blueprint-card" href="${esc(categoryHref(c.id))}"><span class="room-code">${String.fromCharCode(65 + (i % 26))}-${String(i + 1).padStart(2, '0')}</span><h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p><small>${i % 3 === 0 ? 'Critical' : i % 3 === 1 ? 'Useful' : 'Expansion'}</small></a>`).join('')}</div><aside class="quick-panel"><div class="panel-title">Beginner Essentials</div>${featured.map((p) => `<a class="order-link" href="${esc(routeHref(p.category, p.id))}"><b>${esc(p.title)}</b><span>${esc(p.summary)}</span></a>`).join('')}</aside></section>${adSlot('in-article')}`;
+    const topics = {
+      'getting-started': 'Choose a scenario, plan the first week and check your colony’s wealth.',
+      colonists: 'Look up skills, passions, traits, mood and relationships.',
+      'base-building': 'Compare room layouts, storage capacity and building costs.',
+      combat: 'Identify a raid and review cover, weapons and armor.',
+      research: 'Find the research tree and compare benches.',
+      power: 'Plan battery capacity and compare electricity sources.',
+      farming: 'Choose crops for your soil and count meals for winter.',
+      medical: 'Find guides to disease, injuries and surgery.',
+      biomes: 'Plan for the tundra, desert, ice sheet or temperate forest.',
+      factions: 'Look up pirates, outlanders and the Empire.',
+      'storyteller-ai': 'Compare Cassandra Classic, Phoebe Chillax and Randy Random.',
+      dlc: 'Browse Royalty, Ideology, Biotech and Anomaly.',
+      mods: 'Check RimHUD and Hospitality (Continued) before installing.',
+      guides: 'Troubleshoot a freezer or rethink a defensive layout.',
+      updates: 'Read patch notes and check mod compatibility.'
+    };
+    const tasks = [
+      ['first-week-survival', 'Just landed?', 'Assign jobs and plan for a late first harvest.'],
+      ['storage-systems', 'Rice still outside?', 'Check shelf space and hauling priorities.'],
+      ['efficient-freezer-setups', 'Freezer warming up?', 'Trace the cooler exhaust and door traffic.'],
+      ['hospital-design', 'Wounded after a raid?', 'Set up a ward and leave space for a monitor.'],
+      ['power-grid-design', 'Short on power?', 'Estimate how long the batteries can cover the gap.'],
+      ['best-mods', 'Picking your first mod?', 'Compare injury warnings with guest management.']
+    ];
+    main.innerHTML = `<section class="colony-hero task-hero">
+        <img src="/assets/images/hero/homepage-hero.svg" alt="" />
+        <div class="colony-overlay">
+          <div class="hero-terminal">
+            <span class="kicker">RimWorld 1.7 on PC</span>
+            <h1>RimWorld colony guides</h1>
+            <p>Start with the next decision in your save. Plan your first shelter, keep food cold or check where a raid might break through.</p>
+            <div class="hero-actions">
+              <a href="/getting-started/beginner-guide/">First shelter</a>
+              <a href="/base-building/freezer-design/">Build a freezer</a>
+              <a href="/combat/raid-types/">Identify a raid</a>
+              <a href="/farming/winter-food-calculator/">Plan winter food</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="rimworld" href="https://gamewikihub.com/news/#rimworld">RimWorld news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>
+      ${adSlot('banner')}
+      <a class="planner-link" href="/farming/winter-food-calculator/"><b>Winter food calculator</b><span>Enter your meals, raw food and days until harvest. Estimate the shortage and how many tiles to plant.</span><strong>Plan supplies &rarr;</strong></a>
+      <section class="home-tasks" aria-labelledby="task-heading">
+        <h2 id="task-heading" class="panel-title">What needs attention?</h2>
+        <div class="blueprint-grid">
+          ${tasks.map(([id, question, advice]) => {
+            const p = D.pages.find(entry => entry.id === id);
+            return `<a class="blueprint-card" href="${esc(routeHref(p.category, p.id))}"><span class="room-code">${esc(category(p.category).title)}</span><h3>${esc(question)}</h3><p>${esc(advice)}</p><small>Open guide &rarr;</small></a>`;
+          }).join('')}
+        </div>
+      </section>
+      <section class="home-topics" aria-labelledby="topic-heading">
+        <h2 id="topic-heading" class="panel-title">Browse by topic</h2>
+        <div class="blueprint-grid">
+          ${D.categories.map(c => `<a class="blueprint-card" href="${esc(categoryHref(c.id))}"><h3>${esc(c.title)}</h3><p>${esc(topics[c.id] || c.summary)}</p><small>${pagesIn(c.id).length} pages &rarr;</small></a>`).join('')}
+        </div>
+      </section>
+      ${adSlot('in-article')}`;
+  }
+
+  function renderBuildingPlans(c) {
+    const groups = [
+      ['Shelter and sleep', [
+        ['base-layout-guide', 'Compare the wood saved by sharing a wall with the extra walking between two rooms.'],
+        ['bedrooms', 'Compare a shared barracks with three private rooms on the same plot.']
+      ]],
+      ['Food and supplies', [
+        ['freezer-design', 'Leave room for the cooler exhaust and keep an empty tile between the doors.'],
+        ['storage-systems', 'Give the kitchen shelf first choice of the rice and let the overflow go elsewhere.']
+      ]],
+      ['Care and capture', [
+        ['hospital-design', 'Start with a medical bed, then fit a monitor between two hospital beds.'],
+        ['prison-design', 'Check for a free prisoner sleeping spot and a door that closes.']
+      ]],
+      ['Defense and fire', [
+        ['killboxes', 'Trace the approach to four firing positions and check the retreat route.'],
+        ['fire-safety', 'Measure a field firebreak and compare the trigger and spray distances of a firefoam popper.']
+      ]]
+    ];
+    main.innerHTML = `${adSlot('banner')}
+      <section class="category-command">
+        <span class="kicker">RimWorld 1.7 on PC</span>
+        <h1>${esc(c.title)}</h1>
+        <p>Before drawing walls, mark the route that gets the most traffic. For a kitchen, start at the stove and trace the trip to the food shelf. Leave the aisle clear and put the freezer entrance close to the cook.</p>
+        <p>Already have a cold room? If the food is warm, <a href="/guides/efficient-freezer-setups/">check the cooler</a>. If supplies run out before the next harvest, <a href="/farming/winter-food-calculator/">estimate the shortfall</a>.</p>
+      </section>
+      ${groups.map(([heading, cards]) => `<section class="building-group">
+          <h2 class="panel-title">${esc(heading)}</h2>
+          <div class="blueprint-grid">
+            ${cards.map(([id, advice]) => {
+              const p = page(c.id, id);
+              return `<a class="blueprint-card" href="${esc(routeHref(c.id, id))}"><h3>${esc(p.title)}</h3><p>${esc(advice)}</p><small>${esc(p.facts.slice(0, 2).join(' / '))}</small></a>`;
+            }).join('')}
+          </div>
+        </section>`).join('\n      ')}
+      ${adSlot('in-article')}`;
   }
   function renderCategory(id) {
     const c = category(id);
     if (!c) return render404(id);
+    if (id === 'base-building') return renderBuildingPlans(c);
     main.innerHTML = `${adSlot('banner')}<section class="category-command"><span class="kicker">Architect tab</span><h1>${esc(c.title)}</h1><p>${esc(c.summary)}</p></section><section class="blueprint-grid wide">${pagesIn(id).map((p, i) => `<a class="blueprint-card" href="${esc(routeHref(p.category, p.id))}"><span class="room-code">${esc(c.title.slice(0, 2).toUpperCase())}-${String(i + 1).padStart(2, '0')}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><small>${esc(p.facts.slice(0, 2).join(' / '))}</small></a>`).join('')}</section>${adSlot('in-article')}`;
   }
   function renderDetail(cat, id) {
@@ -202,8 +295,22 @@
     searchResults.innerHTML = matches.length ? matches.map((m) => `<a href="${esc(hrefFor(m.href))}">${esc(m.title)}<span>${esc(m.sub)}</span></a>`).join('') : '<div class="empty">No colony records match.</div>';
     searchResults.classList.add('open');
   }
+  if (!window.__GW_PRERENDER__ && route() === '/') {
+    const query = new URLSearchParams(location.search).get('q')?.trim();
+    if (query) {
+      searchInput.value = query;
+      runSearch(query);
+    }
+  }
   searchInput.addEventListener('input', () => runSearch(searchInput.value.trim()));
-  searchInput.addEventListener('focus', () => runSearch(searchInput.value.trim()));
+  function setMenu(open) {
+    leftNav.classList.toggle('open', open);
+    menuToggle.setAttribute('aria-expanded', String(open));
+  }
+  searchInput.addEventListener('focus', () => {
+    if (menuToggle) setMenu(false);
+    runSearch(searchInput.value.trim());
+  });
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href]');
     if (!a) {
@@ -229,10 +336,20 @@
       e.preventDefault();
       searchInput.focus();
     }
-    if (e.key === 'Escape') searchResults.classList.remove('open');
+    if (e.key === 'Escape') {
+      searchResults.classList.remove('open');
+      if (menuToggle && leftNav.classList.contains('open')) {
+        setMenu(false);
+        menuToggle.focus();
+      }
+    }
   });
   window.addEventListener('popstate', () => { if (window.__GW_PRERENDER__) navigate(); });
-  if (menuToggle) menuToggle.onclick = () => leftNav.classList.toggle('open');
+  if (menuToggle && !window.__GW_PRERENDER__) {
+    menuToggle.setAttribute('aria-controls', 'leftNav');
+    setMenu(false);
+    menuToggle.onclick = () => setMenu(!leftNav.classList.contains('open'));
+  }
   if (window.__GW_PRERENDER__) {
     navigate();
   } else {

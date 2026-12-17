@@ -479,7 +479,6 @@ code { background: #111; border: 1px solid var(--line); color: var(--orange); pa
 @media (max-width: 1160px) {
   header.site { grid-template-columns: auto 1fr auto; }
   nav.top { display: none; }
-  .menu-toggle { display: block; }
   .layout { grid-template-columns: 220px minmax(0, 1fr); }
   aside.right { display: none; }
   .colony-layout, .article-layout { grid-template-columns: 1fr; }
@@ -487,15 +486,22 @@ code { background: #111; border: 1px solid var(--line); color: var(--orange); pa
 }
 @media (max-width: 780px) {
   header.site { grid-template-columns: 1fr auto; }
+  .menu-toggle { display: block; grid-area: 1 / 2; }
   .search { grid-column: 1 / -1; }
   .layout { display: block; padding: 12px; }
-  aside.left { display: none; position: fixed; left: 10px; right: 10px; top: 104px; z-index: 90; }
+  aside.left { display: none; position: fixed; inset: 116px 10px 10px; max-height: none; z-index: 60; }
   aside.left.open { display: block; }
   .pawn-strip, .resource-bar, .page-command, .article-layout { grid-template-columns: 1fr; }
   .colony-hero, .colony-overlay { min-height: 600px; }
   .hero-terminal { padding: 32px 20px; }
   .article-rail { position: static; }
   .ad-half-page { display: none; }
+}
+@media (max-width: 355px) {
+  .logo-text small { display: none; }
+}
+@media (scripting: none) {
+  .menu-toggle, .search { display: none; }
 }
 
 /* Let the news headline wrap independently of the patch guide. */
@@ -543,4 +549,35 @@ code { background: #111; border: 1px solid var(--line); color: var(--orange); pa
   .colony-section h3 { font-size: 23px; }
   .colony-section th, .colony-section td { padding: 6px; }
   .colony-section table { font-size: 13px; }
+}
+
+.task-hero, .task-hero .colony-overlay { min-height: 0; }
+.task-hero .colony-overlay { display: block; }
+.task-hero .hero-terminal { padding: clamp(18px, 3vw, 38px); }
+.task-hero .hero-terminal h1 { font-size: clamp(32px, 4vw, 62px); line-height: 1.03; }
+.task-hero .hero-terminal p { max-width: 54ch; color: var(--text); }
+.task-hero::after { background: linear-gradient(90deg, #10110ff5, #10110fba 58%, #10110f4d); }
+.task-hero .hero-actions a { font-size: 14px; padding: 9px 12px; }
+.task-hero .hero-actions a:hover, .task-hero .hero-actions a:focus-visible { background: #56391f; }
+.home-tasks, .home-topics, .building-group { margin-top: 24px; }
+.home-tasks .blueprint-grid, .home-topics .blueprint-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 222px), 1fr));
+}
+.home-topics .blueprint-card, .building-group .blueprint-card { grid-template-rows: auto 1fr auto; }
+.home-topics .blueprint-card { min-height: 0; border-top-width: 1px; }
+.home-topics .blueprint-card h3 { font-size: 19px; }
+.home-tasks .blueprint-card p, .home-topics .blueprint-card p, .building-group .blueprint-card p {
+  font-size: 15px;
+}
+.building-group .blueprint-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.building-group .blueprint-card h3, .home-tasks .blueprint-card h3 {
+  font-size: 21px;
+  line-height: 1.18;
+  text-transform: none;
+}
+.category-command a { text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 780px) {
+  .building-group .blueprint-grid { grid-template-columns: 1fr; }
+  .task-hero .hero-actions { display: grid; grid-template-columns: repeat(2, 1fr); }
+  .task-hero .hero-actions a { padding: 10px; font-size: 13px; }
 }

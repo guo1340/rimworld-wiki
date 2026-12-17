@@ -8,10 +8,10 @@
     "shortName": "RimWorld Wiki",
     "baseUrl": "https://rimworld.gamewikihub.com",
     "titleSuffix": "RimWorld Wiki",
-    "defaultDescription": "A practical RimWorld wiki for colonists, combat, research, raids, power grids, mods, biomes, DLC systems and advanced survival strategies.",
+    "defaultDescription": "Plan your first RimWorld colony, estimate winter food, lay out a freezer and identify raids. Find room plans and practical guides for RimWorld 1.7 on PC.",
     "defaultOgImage": "/assets/images/hero/homepage-hero.svg",
     "lastUpdated": "2026-05-24",
-    "homeUpdated": "2026-12-17",
+    "homeUpdated": "2026-12-18",
     "buildStatus": "Core + DLC strategy guidance; verify exact values against your installed version and mod list."
   },
   "sourceRegistry": {
@@ -53,7 +53,7 @@
       "id": "base-building",
       "title": "Base Building",
       "icon": "base",
-      "summary": "Starter bases, bedrooms, freezers, hospitals, prisons, killboxes, storage and fire safety."
+      "summary": "Plan a RimWorld base around the routes your colonists use. Compare bedrooms, freezer storage, hospitals, prison cells, defense and firebreaks."
     },
     {
       "id": "combat",

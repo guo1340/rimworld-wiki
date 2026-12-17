@@ -20,7 +20,7 @@
       "title": "Base Building",
       "sub": "Category",
       "href": "/base-building",
-      "tags": "Starter bases, bedrooms, freezers, hospitals, prisons, killboxes, storage and fire safety."
+      "tags": "Plan a RimWorld base around the routes your colonists use. Compare bedrooms, freezer storage, hospitals, prison cells, defense and firebreaks."
     },
     {
       "title": "Combat",
@@ -197,10 +197,10 @@
       "tags": "Fit a bent entrance, four firing positions and a clear retreat into a short section of perimeter. Building the whole example from scratch takes 215 stone blocks. 9 tiles wide 12 rows deep 39 stone walls 4 barricades 215 stone blocks Choose the entrance first A plan you can count tile by tile Budget the stone before starting Know when to leave the line Walk it before a raid"
     },
     {
-      "title": "Storage Systems",
+      "title": "How to Set Up Shelves and Stockpiles",
       "sub": "Base Building",
       "href": "/base-building/storage-systems",
-      "tags": "Storage controls work speed, fire risk and whether pawns waste half a day walking. Shelves Warehouse layout Critical stockpiles Fire prevention Work zones Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Keep rice close to the stove and send overflow to a second store. Size the shelves, set hauling priorities and check why a cook cannot use stored food. Shelf · 6 stacks Small shelf · 3 stacks Rice · 75 per stack Complex furniture research Set a destination for the next harvest Will 451 rice fit on one shelf? Why is a shelf empty? Why is the cook still waiting?"
     },
     {
       "title": "Fire Safety for Fields and Storerooms",

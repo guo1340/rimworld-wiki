@@ -1424,74 +1424,97 @@
     {
       "category": "base-building",
       "id": "storage-systems",
-      "title": "Storage Systems",
-      "summary": "Storage controls work speed, fire risk and whether pawns waste half a day walking.",
+      "title": "How to Set Up Shelves and Stockpiles",
+      "summary": "Keep rice close to the stove and send overflow to a second store. Size the shelves, set hauling priorities and check why a cook cannot use stored food.",
       "facts": [
-        "Shelves",
-        "Warehouse layout",
-        "Critical stockpiles",
-        "Fire prevention",
-        "Work zones"
+        "Shelf · 6 stacks",
+        "Small shelf · 3 stacks",
+        "Rice · 75 per stack",
+        "Complex furniture research"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Storage controls work speed, fire risk and whether pawns waste half a day walking.</p>"
+          "h": "Set a destination for the next harvest",
+          "body": "<p>Put a shelf inside the <a href=\"/base-building/freezer-design/\">freezer</a> near the kitchen entrance. Allow only rice and set its storage priority to <strong>Important</strong>. In a larger overflow stockpile, allow rice at <strong>Normal</strong> priority. Keep the aisle clear because walking over a shelf slows pawns down.</p><p>Colonists assigned to hauling can move rice from the overflow pile to the shelf when it has room. If you have yet to research Complex furniture, draw a stockpile zone near the kitchen instead and use the same priorities.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Will 451 rice fit on one shelf?",
+          "body": "<p>Rice stacks up to 75 units. A standard shelf covers two tiles and holds six stacks. A small shelf uses one tile and holds three. Assume empty shelves reserved for rice and combine partial stacks where possible.</p><ul><li><strong>225 rice</strong> fills three stacks on a small shelf.</li><li><strong>450 rice</strong> fills all six stacks on a standard shelf.</li><li><strong>451 rice</strong> needs a seventh stack. The last unit can go to your overflow pile. If you want all of it on shelves, add one small shelf.</li></ul><p>That pair of shelves holds nine stacks, or 675 rice. After storing 451 you have room for another 224. For a small surplus, decide whether you need to spend another tile on shelving.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Shelves",
-            "Warehouse layout",
-            "Critical stockpiles",
-            "Fire prevention",
-            "Work zones"
-          ]
+          "h": "Why is a shelf empty?",
+          "body": "<ol><li>Check that the shelf accepts the item. Shelves cannot hold stone chunks, so give them a separate dumping stockpile.</li><li>Check the priority of each destination. Two new shelves both start at Preferred. Raise the one you want filled first to Important.</li><li>If changing one shelf changes the other, check whether their settings are linked. Keep separate settings for destinations with different priorities.</li><li>Check that a colonist has hauling enabled and time to move the goods.</li></ol>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Why is the cook still waiting?",
+          "body": "<p>If the shelf is full but the stove is idle, inspect the cooking bill. Check which ingredients it accepts and whether the shelf falls inside the ingredient radius. A shelf can be the hauler’s first choice and still sit beyond the cook’s search limit.</p><p>If the problem is food going bad, check temperature. Shelves protect items from deterioration, but rice can still rot in a warm room. Freezing stops spoilage. <a href=\"/guides/efficient-freezer-setups/\">Check the cooler and door layout</a> before adding another shelf.</p>"
         }
       ],
       "related": [
         {
-          "label": "Shelves",
-          "href": "/base-building"
+          "label": "Build a freezer",
+          "href": "/base-building/freezer-design/"
         },
         {
-          "label": "Warehouse layout",
-          "href": "/base-building"
+          "label": "Keep food during an outage",
+          "href": "/farming/food-preservation/"
         },
         {
-          "label": "Critical stockpiles",
-          "href": "/base-building"
+          "label": "Estimate winter supplies",
+          "href": "/farming/winter-food-calculator/"
+        },
+        {
+          "label": "Plan around fire",
+          "href": "/base-building/fire-safety/"
+        },
+        {
+          "label": "Check the kitchen route",
+          "href": "/base-building/base-layout-guide/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "RimWorld 1.7 on PC, standard storage rules. The rice example assumes empty shelves, no stack size mods and no spoilage during hauling.",
+      "references": [
+        {
+          "label": "Ludeon Studios on the release of RimWorld 1.7",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Stockpile filters, priorities and hauling",
+          "url": "https://rimworldwiki.com/wiki/Stockpile_zone"
+        },
+        {
+          "label": "Shelf capacity, exclusions and linked settings",
+          "url": "https://rimworldwiki.com/wiki/Shelf"
+        },
+        {
+          "label": "Moving stone chunks to a dumping stockpile",
+          "url": "https://rimworldwiki.com/wiki/Dumping_stockpile_zone"
+        },
+        {
+          "label": "Small shelf capacity and research",
+          "url": "https://rimworldwiki.com/wiki/Small_shelf"
+        },
+        {
+          "label": "Rice stack limit and spoilage",
+          "url": "https://rimworldwiki.com/wiki/Rice"
+        },
+        {
+          "label": "Checks for a skipped production bill",
+          "url": "https://rimworldwiki.com/wiki/Bill"
+        },
+        {
+          "label": "How storage affects item hit points",
+          "url": "https://rimworldwiki.com/wiki/Deterioration"
+        },
+        {
+          "label": "How cold affects food spoilage",
+          "url": "https://rimworldwiki.com/wiki/Temperature"
+        }
       ]
     },
     {

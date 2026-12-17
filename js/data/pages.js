@@ -1159,147 +1159,181 @@
     {
       "category": "base-building",
       "id": "hospital-design",
-      "title": "Hospital Design",
-      "summary": "Hospitals turn disasters into recoveries when cleanliness and medicine are ready.",
+      "title": "A Two-Bed Hospital in a 5 × 5 Room",
+      "summary": "Fit two hospital beds around one powered vitals monitor. Budget 290 steel and 13 components for the equipment, then price the sterile floor separately.",
       "facts": [
-        "Sterile tiles",
-        "Vitals monitor",
-        "Medicine storage",
-        "Bed quality",
-        "Doctor access"
+        "Interior · 5 × 5 tiles",
+        "Two steel hospital beds",
+        "One vitals monitor · 80 W",
+        "Optional floor · 25 sterile tiles"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Hospitals turn disasters into recoveries when cleanliness and medicine are ready.</p>"
+          "h": "Set up a ward before you have hospital beds",
+          "body": "<p>Select an ordinary bed and mark it Medical. This frees it from its usual owner and gives rescuers somewhere to take patients. Check that someone has Doctor work enabled. Keep a spare sleeping place for the colonist who gave up the bed.</p><p>Use a separate room for <a href=\"/base-building/prison-design/\">prisoner beds</a>. Changing a bed to prisoner use changes the other beds in that room too.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Place one monitor between two beds",
+          "body": "<p>Count five clear interior tiles across and five down. Put the entrance in the south wall. Read the middle row from west to east as <strong>bed, bed, monitor, bed, bed</strong>. Each pair represents one horizontal hospital bed. This leaves two rows clear on each side of the equipment.</p><p>If the monitor seems ineffective, check its power and the furniture type. It draws 80 W and works only with actual hospital beds. Either end can touch the monitor, even diagonally. An ordinary bed marked Medical gets no benefit, and adding a second monitor to the same bed gives no extra bonus.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Sterile tiles",
-            "Vitals monitor",
-            "Medicine storage",
-            "Bed quality",
-            "Doctor access"
-          ]
+          "h": "Price the equipment and floor separately",
+          "body": "<ul><li><strong>Two beds.</strong> Choose steel for each bed’s 40 units of material. Add the fixed 80 steel and five components per bed. Together the beds take 240 steel and ten components.</li><li><strong>One monitor.</strong> Add 50 steel and three components. Set aside 290 steel and 13 components for the equipment.</li><li><strong>Optional sterile floor.</strong> At three steel and 12 silver per tile, 25 tiles add 75 steel and 300 silver. With the floor, the total is 365 steel, 13 components and 300 silver.</li></ul><p>These figures assume the room and power supply already exist. Leave room in your <a href=\"/power/power-grid-design/\">power budget</a> for the monitor.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Keep the floor clean after a raid",
+          "body": "<p>Include the whole ward in the <a href=\"/base-building/fire-safety/\">Home area</a> and enable Clean work. Blood and dirt reduce room cleanliness, which affects infection risk and surgery success. Sterile flooring still needs cleaning.</p><p>For a nearby medicine supply, set a small indoor stockpile to accept only the medicine you want here. Give it higher priority than general storage so haulers move eligible supplies into it. After several patients arrive, check the stockpile and who is available to tend them.</p>"
         }
       ],
       "related": [
         {
-          "label": "Sterile tiles",
-          "href": "/base-building"
+          "label": "Check Home coverage",
+          "href": "/base-building/fire-safety/"
         },
         {
-          "label": "Vitals monitor",
-          "href": "/base-building"
+          "label": "Keep prison beds separate",
+          "href": "/base-building/prison-design/"
         },
         {
-          "label": "Medicine storage",
-          "href": "/base-building"
+          "label": "Budget overnight power",
+          "href": "/power/power-grid-design/"
+        },
+        {
+          "label": "Replace a bedroom bed",
+          "href": "/base-building/bedrooms/"
+        },
+        {
+          "label": "Arrange nearby rooms",
+          "href": "/base-building/base-layout-guide/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld PC 1.7 · Unmodded base game. Example layout after equipment research. Costs exclude construction failures, the room shell, wiring and medicine.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · medical beds, ownership and prisoner rooms",
+          "url": "https://rimworldwiki.com/wiki/Sleep_furniture"
+        },
+        {
+          "label": "RimWorld Wiki · footprint, materials and components",
+          "url": "https://rimworldwiki.com/wiki/Hospital_bed"
+        },
+        {
+          "label": "RimWorld Wiki · power, placement and eligible beds",
+          "url": "https://rimworldwiki.com/wiki/Vitals_monitor"
+        },
+        {
+          "label": "RimWorld Wiki · steel and silver per tile",
+          "url": "https://rimworldwiki.com/wiki/Sterile_tile"
+        },
+        {
+          "label": "RimWorld Wiki · infection risk, surgery and the cleaning boundary",
+          "url": "https://rimworldwiki.com/wiki/Filth"
+        },
+        {
+          "label": "RimWorld Wiki · Doctor and Clean assignments",
+          "url": "https://rimworldwiki.com/wiki/Work"
+        },
+        {
+          "label": "RimWorld Wiki · filters and hauling priorities",
+          "url": "https://rimworldwiki.com/wiki/Stockpile_zone"
+        },
+        {
+          "label": "Ludeon Studios · PC 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     },
     {
       "category": "base-building",
       "id": "prison-design",
-      "title": "Prison Design",
-      "summary": "Prisons are recruitment systems, not just rooms with locked doors.",
+      "title": "How to Set Up a Prison Cell After a Raid",
+      "summary": "Turn a spare room into a prison with a sleeping spot. Check why capture fails, keep colonist beds separate and assign a warden for food and recruitment.",
       "facts": [
-        "Recruitment",
-        "Suppression",
-        "Escape prevention",
-        "Mood",
-        "Security"
+        "Enclosed room",
+        "One free spot per arrival",
+        "Orange prisoner beds",
+        "Warden work for recruitment"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Prisons are recruitment systems, not just rooms with locked doors.</p>"
+          "h": "Get a cell ready for a downed raider",
+          "body": "<ol><li>Choose an empty enclosed room with a working door. Close gaps in the walls.</li><li>Place a sleeping spot inside. Select it and choose For Prisoners. Look for the orange designation.</li><li>Check that a prisoner sleeping place is free. Select a colonist, right-click the downed raider and choose Capture.</li></ol><p>A sleeping spot gives you immediate capacity. Keep it out of the <a href=\"/base-building/hospital-design/\">colonist ward</a>. Setting even one bed to prisoner use reserves the other beds in that room for prisoners as well.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Why a second capture can fail",
+          "body": "<p>Count free sleeping places. Suppose two single prisoner beds are in the room and one already has an occupant. You have space for one arrival. To take two more prisoners, add one sleeping spot in that cell or prepare a second enclosed room with its own prisoner spot.</p><p>One bed gives you a cell. Several beds make a prison barracks. A shared room saves setup time, but a prison break involves the other prisoners in the starting room. People in nearby rooms can also join.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Recruitment",
-            "Suppression",
-            "Escape prevention",
-            "Mood",
-            "Security"
-          ]
+          "h": "Watch the door after the first delivery",
+          "body": "<p>Check that Hold open is off, the doorway is clear of dropped items and the door actually closes. A mobile prisoner can walk through a gap without waiting for a prison break. During a break, prisoners can open doors themselves.</p><p>Keep the room at a suitable temperature and arrange food deliveries. If you change the walls or extend the cell, recheck the <a href=\"/base-building/fire-safety/\">Home area</a> for cleaning and firefighting.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Separate food delivery from recruitment",
+          "body": "<p>Enable Warden work for a colonist and check which foods the prisoner is allowed. Wardens can deliver meals. Doctors can also feed prisoners on medical rest. Check the prisoner’s Health tab if you need to adjust medical care.</p><p>To invite a recruitable prisoner to join, select Recruit in the Prisoner tab. The warden will work on resistance first. Reduce resistance alone stops short of recruitment. If the prisoner is unwaveringly loyal, ordinary warden conversations cannot recruit them.</p>"
         }
       ],
       "related": [
         {
-          "label": "Recruitment",
-          "href": "/base-building"
+          "label": "Set up a colonist ward",
+          "href": "/base-building/hospital-design/"
         },
         {
-          "label": "Suppression",
-          "href": "/base-building"
+          "label": "Check the Home area",
+          "href": "/base-building/fire-safety/"
         },
         {
-          "label": "Escape prevention",
-          "href": "/base-building"
+          "label": "Choose a spare room",
+          "href": "/base-building/bedrooms/"
+        },
+        {
+          "label": "Review room placement",
+          "href": "/base-building/base-layout-guide/"
+        },
+        {
+          "label": "Check the food supply",
+          "href": "/farming/winter-food-calculator/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld PC 1.7 · Unmodded base game. Downed raiders at an ordinary surface colony. Capacity examples use single beds and sleeping spots.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · capture, room rules, food, recruitment and prison breaks",
+          "url": "https://rimworldwiki.com/wiki/Prisoner"
+        },
+        {
+          "label": "RimWorld Wiki · immediate prisoner capacity",
+          "url": "https://rimworldwiki.com/wiki/Sleeping_spot"
+        },
+        {
+          "label": "RimWorld Wiki · room-wide bed designation and colors",
+          "url": "https://rimworldwiki.com/wiki/Sleep_furniture"
+        },
+        {
+          "label": "RimWorld Wiki · Hold open and prison breaks",
+          "url": "https://rimworldwiki.com/wiki/Door"
+        },
+        {
+          "label": "RimWorld Wiki · warden and doctor assignments",
+          "url": "https://rimworldwiki.com/wiki/Work"
+        },
+        {
+          "label": "RimWorld Wiki · cleaning and firefighting boundaries",
+          "url": "https://rimworldwiki.com/wiki/Home_area"
+        },
+        {
+          "label": "Ludeon Studios · PC 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     },
     {
@@ -1463,74 +1497,97 @@
     {
       "category": "base-building",
       "id": "fire-safety",
-      "title": "Fire Safety",
-      "summary": "Fire safety is boring until one wooden hallway becomes colony history.",
+      "title": "Fire Safety for Fields and Storerooms",
+      "summary": "Check the Home area first if nobody fights a fire. Plan a two-tile firebreak around crops and place firefoam poppers where they can detect a spark.",
       "facts": [
-        "Stone walls",
-        "Firefoam poppers",
-        "Wiring safety",
-        "Home zone",
-        "Safe breaks"
+        "Firebreak width · 2 tiles",
+        "Concrete · 1 steel per tile",
+        "Popper trigger radius · 3 tiles",
+        "Foam burst radius · 10 tiles"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Fire safety is boring until one wooden hallway becomes colony history.</p>"
+          "h": "Why is everyone ignoring a burning field?",
+          "body": "<p>Open the Home area overlay and check the burning tiles themselves. A barn can be inside Home while the crops next to it are outside. Use Expand home area to mark the patch you want defended, then check that an available colonist can do Firefight work and has it enabled.</p><p>You can mark a separate patch around a distant field. Leave the intervening ground out if you want to limit where workers clean and fight fires. Check the <a href=\"/base-building/hospital-design/\">hospital floor</a> before clearing Home tiles indoors, because cleaning uses the same boundary.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Measure a firebreak around an 8 × 6 field",
+          "body": "<p>Embers can cross a single gap. For a two-tile strip of concrete on all four sides, mark a 12 × 10 rectangle and leave the central 8 × 6 plot unpaved. Subtract the 48 crop tiles from the 120 tiles in the rectangle. The border takes <strong>72 concrete tiles and 72 steel</strong>, including the corners.</p><p>Concrete requires Stonecutting research. Keep wood and other flammable supplies off the strip. The clear strip blocks embers crossing from outside, but lightning can start a fire inside the plot.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Stone walls",
-            "Firefoam poppers",
-            "Wiring safety",
-            "Home zone",
-            "Safe breaks"
-          ]
+          "h": "Put the trigger close to the stockpile",
+          "body": "<p>A firefoam popper responds to fire within three tiles. The foam can reach ten tiles after a short delay, and walls block its spread. A fire five tiles away in an open room can be within reach of the spray and still be too far away to trigger the device. You can trigger it manually.</p><p>For two storerooms divided by a solid wall, plan a popper beside the vulnerable stock in each room. After Firefoam research, two cost 150 steel and two components in total. Each device works once. Check for a replacement after a burst.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Check for a second hazard indoors",
+          "body": "<p>Stone walls resist fire, but a burning room can still get hot enough to incapacitate a firefighter. Check the temperature before sending anyone inside. After you repair a fire-damaged <a href=\"/base-building/prison-design/\">prison cell</a>, check for wall gaps and a door that no longer closes before moving prisoners back in.</p><p>For a critical power run, consider <a href=\"/power/power-grid-design/\">hidden conduits</a>. They cost two steel per tile and cannot short circuit. Check the rest of the run for ordinary conduit sections that still can.</p>"
         }
       ],
       "related": [
         {
-          "label": "Stone walls",
-          "href": "/base-building"
+          "label": "Plan a clean ward",
+          "href": "/base-building/hospital-design/"
         },
         {
-          "label": "Firefoam poppers",
-          "href": "/base-building"
+          "label": "Check a cell door",
+          "href": "/base-building/prison-design/"
         },
         {
-          "label": "Wiring safety",
-          "href": "/base-building"
+          "label": "Plan overnight power",
+          "href": "/power/power-grid-design/"
+        },
+        {
+          "label": "Protect cold storage",
+          "href": "/base-building/freezer-design/"
+        },
+        {
+          "label": "Plan the next field",
+          "href": "/farming/crop-guide/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld PC 1.7 · Unmodded base game. The field dimensions and two-room layout are worked examples.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · embers, firebreaks, lightning and indoor heat",
+          "url": "https://rimworldwiki.com/wiki/Fire"
+        },
+        {
+          "label": "RimWorld Wiki · boundaries for firefighting and cleaning",
+          "url": "https://rimworldwiki.com/wiki/Home_area"
+        },
+        {
+          "label": "RimWorld Wiki · Firefight assignment",
+          "url": "https://rimworldwiki.com/wiki/Work"
+        },
+        {
+          "label": "RimWorld Wiki · research, steel and flammability",
+          "url": "https://rimworldwiki.com/wiki/Concrete"
+        },
+        {
+          "label": "RimWorld Wiki · trigger, foam reach, obstructions and cost",
+          "url": "https://rimworldwiki.com/wiki/Firefoam_popper"
+        },
+        {
+          "label": "RimWorld Wiki · steel cost and circuit protection",
+          "url": "https://rimworldwiki.com/wiki/Hidden_conduit"
+        },
+        {
+          "label": "RimWorld Wiki · held-open doors",
+          "url": "https://rimworldwiki.com/wiki/Door"
+        },
+        {
+          "label": "RimWorld Wiki · cell enclosures",
+          "url": "https://rimworldwiki.com/wiki/Prisoner"
+        },
+        {
+          "label": "Ludeon Studios · PC 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     },
     {

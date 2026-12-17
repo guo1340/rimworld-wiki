@@ -179,16 +179,16 @@
       "tags": "Fit a cold room, sixteen food storage tiles and a two-door entrance into a 7×9 footprint. Use the plan to count materials and leave room for an upgrade. 5×5 cold room 7×9 footprint 26 wall tiles 2 doors 1 cooler to start Choose the kitchen wall first A plan you can count tile by tile Gather materials and seal the room Make the nearest food the easiest to reach Check the room before moving the harvest"
     },
     {
-      "title": "Hospital Design",
+      "title": "A Two-Bed Hospital in a 5 × 5 Room",
       "sub": "Base Building",
       "href": "/base-building/hospital-design",
-      "tags": "Hospitals turn disasters into recoveries when cleanliness and medicine are ready. Sterile tiles Vitals monitor Medicine storage Bed quality Doctor access Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Fit two hospital beds around one powered vitals monitor. Budget 290 steel and 13 components for the equipment, then price the sterile floor separately. Interior · 5 × 5 tiles Two steel hospital beds One vitals monitor · 80 W Optional floor · 25 sterile tiles Set up a ward before you have hospital beds Place one monitor between two beds Price the equipment and floor separately Keep the floor clean after a raid"
     },
     {
-      "title": "Prison Design",
+      "title": "How to Set Up a Prison Cell After a Raid",
       "sub": "Base Building",
       "href": "/base-building/prison-design",
-      "tags": "Prisons are recruitment systems, not just rooms with locked doors. Recruitment Suppression Escape prevention Mood Security Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Turn a spare room into a prison with a sleeping spot. Check why capture fails, keep colonist beds separate and assign a warden for food and recruitment. Enclosed room One free spot per arrival Orange prisoner beds Warden work for recruitment Get a cell ready for a downed raider Why a second capture can fail Watch the door after the first delivery Separate food delivery from recruitment"
     },
     {
       "title": "Build a 9 × 12 Starter Killbox",
@@ -203,10 +203,10 @@
       "tags": "Storage controls work speed, fire risk and whether pawns waste half a day walking. Shelves Warehouse layout Critical stockpiles Fire prevention Work zones Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "Fire Safety",
+      "title": "Fire Safety for Fields and Storerooms",
       "sub": "Base Building",
       "href": "/base-building/fire-safety",
-      "tags": "Fire safety is boring until one wooden hallway becomes colony history. Stone walls Firefoam poppers Wiring safety Home zone Safe breaks Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Check the Home area first if nobody fights a fire. Plan a two-tile firebreak around crops and place firefoam poppers where they can detect a spark. Firebreak width · 2 tiles Concrete · 1 steel per tile Popper trigger radius · 3 tiles Foam burst radius · 10 tiles Why is everyone ignoring a burning field? Measure a firebreak around an 8 × 6 field Put the trigger close to the stockpile Check for a second hazard indoors"
     },
     {
       "title": "Combat Basics",

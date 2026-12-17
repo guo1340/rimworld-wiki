@@ -23,7 +23,7 @@
   const normalizeBodyLinks = (html) => String(html || '').replace(/href="(\/[^"#?.]*[^"#?\/])"/g, (m, href) => `href="${hrefFor(href)}"`);
 
   function adSlot(kind) {
-    if (D.infoPages[route().split('/')[1]]) return '';
+    if (route() === '/farming/winter-food-calculator' || D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
@@ -83,6 +83,10 @@
   }
 
   function sourceNotes(entity) {
+    if (entity?.references?.length) {
+      const links = entity.references.map(s => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('');
+      return `<aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>${esc(entity.scope)}</span><span>Updated <time datetime="${esc(entity.lastUpdated)}">${esc(entity.lastUpdated)}</time></span></div><ul>${links}</ul><a href="/contact/">Report a correction</a></aside>`;
+    }
     if (entity?.releaseSources) {
       const links = entity.releaseSources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('');
       return `<aside class="source-notes"><b>Developer sources</b><div class="src-meta">Guide updated <time datetime="${esc(entity.lastUpdated)}">${esc(entity.lastUpdated)}</time></div><ul>${links}</ul><a href="https://gamewikihub.com/news/#rimworld">More RimWorld news on GameWikiHub</a></aside>`;
@@ -106,8 +110,9 @@
       .map((r) => ({ label: r.label, href: r.href }));
     const seen = new Set();
     return [...explicit, ...sameCategory].filter((item) => {
-      if (seen.has(item.href)) return false;
-      seen.add(item.href);
+      const key = p.references ? hrefFor(item.href) : item.href;
+      if (seen.has(key)) return false;
+      seen.add(key);
       return true;
     }).slice(0, count);
   }
@@ -120,7 +125,8 @@
     });
   }
   function renderRightNav() {
-    const tip = D.tips[Math.floor(Math.random() * D.tips.length)];
+    const seed = Array.from(route()).reduce((n, ch) => (31 * n + ch.charCodeAt(0)) >>> 0, 0);
+    const tip = window.__savedTip || D.tips[seed % D.tips.length];
     rightNav.innerHTML = `<div class="panel-title">Alerts</div><div class="alert-card red">Major threat: raid scaling follows colony wealth.</div><div class="alert-card orange">Low food: freezer planning recommended.</div><div class="alert-card blue">Medical: sterile hospital improves outcomes.</div><div class="panel-title compact">Popular Orders</div><a href="/getting-started/beginner-guide/">Beginner Guide</a><a href="/base-building/freezer-design/">Freezer Design</a><a href="/base-building/killboxes/">Killbox Guide</a><a href="/getting-started/wealth-management/">Wealth Management</a><a href="/dlc/best-dlc-purchase-order/">Best DLC Order</a><div class="storyteller-note"><span>Storyteller Memo</span><p>${esc(tip)}</p></div>`;
   }
   function pawnStrip() {
@@ -128,8 +134,8 @@
     return `<div class="pawn-strip">${pawns.map((p, i) => `<div class="pawn"><span>${p.slice(0, 2).toUpperCase()}</span><b>${esc(p)}</b><small>${['OK', 'Tired', 'Armed', 'Idle', 'Growing', 'Craft'][i]}</small></div>`).join('')}</div>`;
   }
   function renderHome() {
-    const featured = ['beginner-guide', 'first-week-survival', 'freezer-design', 'killboxes', 'wealth-management', 'best-dlc-purchase-order', 'best-mods'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
-    main.innerHTML = `<section class="colony-hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Top-down RimWorld colony command map with rooms, farms, power and raid markers" /><div class="colony-overlay">${pawnStrip()}<div class="hero-terminal"><span class="kicker">Crashlanded command archive</span><h1>The Ultimate RimWorld Colony Survival Wiki</h1><p>Colonists, raids, research, power grids, biomes, DLC systems, mods and survival strategies for a colony where every bad decision becomes a story.</p><div class="hero-actions"><a href="/getting-started/beginner-guide/">Start Learning</a><a href="/base-building/freezer-design/">Freezer Design</a><a href="/combat/raid-types/">Raid Types</a><a href="/mods/best-mods/">Best Mods</a></div></div></div></section><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="rimworld" href="https://gamewikihub.com/news/#rimworld">RimWorld news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>${adSlot('banner')}<section class="resource-bar"><div><b>Meals</b><span>42</span></div><div><b>Medicine</b><span>18</span></div><div><b>Steel</b><span>312</span></div><div><b>Components</b><span>27</span></div><div><b>Threat</b><span>Rising</span></div></section><section class="colony-layout"><div class="blueprint-grid">${D.categories.map((c, i) => `<a class="blueprint-card" href="${esc(categoryHref(c.id))}"><span class="room-code">${String.fromCharCode(65 + (i % 26))}-${String(i + 1).padStart(2, '0')}</span><h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p><small>${i % 3 === 0 ? 'Critical' : i % 3 === 1 ? 'Useful' : 'Expansion'}</small></a>`).join('')}</div><aside class="quick-panel"><div class="panel-title">Beginner Essentials</div>${featured.map((p) => `<a class="order-link" href="${esc(routeHref(p.category, p.id))}"><b>${esc(p.title)}</b><span>${esc(p.summary)}</span></a>`).join('')}</aside></section>${adSlot('in-article')}`;
+    const featured = ['beginner-guide', 'winter-food-calculator', 'first-week-survival', 'freezer-design', 'killboxes', 'wealth-management', 'best-dlc-purchase-order', 'best-mods'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
+    main.innerHTML = `<section class="colony-hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Top-down RimWorld colony command map with rooms, farms, power and raid markers" /><div class="colony-overlay">${pawnStrip()}<div class="hero-terminal"><span class="kicker">Crashlanded command archive</span><h1>The Ultimate RimWorld Colony Survival Wiki</h1><p>Colonists, raids, research, power grids, biomes, DLC systems, mods and survival strategies for a colony where every bad decision becomes a story.</p><div class="hero-actions"><a href="/getting-started/beginner-guide/">Start Learning</a><a href="/base-building/freezer-design/">Freezer Design</a><a href="/combat/raid-types/">Raid Types</a><a href="/farming/winter-food-calculator/">Food calculator</a></div></div></div></section><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="rimworld" href="https://gamewikihub.com/news/#rimworld">RimWorld news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>${adSlot('banner')}<a class="planner-link" href="/farming/winter-food-calculator/"><b>Winter food calculator</b><span>Check how long your supplies will last and how many tiles to plant.</span><strong>Plan supplies &rarr;</strong></a><section class="colony-layout"><div class="blueprint-grid">${D.categories.map((c, i) => `<a class="blueprint-card" href="${esc(categoryHref(c.id))}"><span class="room-code">${String.fromCharCode(65 + (i % 26))}-${String(i + 1).padStart(2, '0')}</span><h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p><small>${i % 3 === 0 ? 'Critical' : i % 3 === 1 ? 'Useful' : 'Expansion'}</small></a>`).join('')}</div><aside class="quick-panel"><div class="panel-title">Beginner Essentials</div>${featured.map((p) => `<a class="order-link" href="${esc(routeHref(p.category, p.id))}"><b>${esc(p.title)}</b><span>${esc(p.summary)}</span></a>`).join('')}</aside></section>${adSlot('in-article')}`;
   }
   function renderCategory(id) {
     const c = category(id);
@@ -140,7 +146,7 @@
     const c = category(cat);
     const p = page(cat, id);
     if (!c || !p) return render404(cat + '/' + id);
-    main.innerHTML = `${adSlot('banner')}<article class="colony-page"><header class="page-command"><div><div class="breadcrumb"><a href="${esc(categoryHref(c.id))}">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p></div></header><div class="article-layout"><div>${sectionsHTML(p.sections)}${relatedBlock(p)}${sourceNotes(p)}</div><aside class="article-rail"><div class="work-priority"><b>Quick Facts</b>${p.facts.map((x, i) => `<div><span>${priority[i % priority.length]}</span>${esc(x)}</div>`).join('')}</div><div class="inspection-panel"><b>Inspection</b><a href="${esc(categoryHref(c.id))}">Category: ${esc(c.title)}</a>${relatedPages(p, 5).map((r) => `<a href="${esc(hrefFor(r.href))}">${esc(r.label)}</a>`).join('')}</div></aside></div></article>${adSlot('in-article')}`;
+    main.innerHTML = `${adSlot('banner')}<article class="colony-page"><header class="page-command"><div><div class="breadcrumb"><a href="${esc(categoryHref(c.id))}">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p></div></header>${p.id === 'winter-food-calculator' ? '{{winterPlanner}}' : ''}<div class="article-layout"><div>${sectionsHTML(p.sections)}${relatedBlock(p)}${sourceNotes(p)}</div><aside class="article-rail"><div class="work-priority"><b>Quick Facts</b>${p.facts.map((x, i) => `<div><span>${priority[i % priority.length]}</span>${esc(x)}</div>`).join('')}</div><div class="inspection-panel"><b>Inspection</b><a href="${esc(categoryHref(c.id))}">Category: ${esc(c.title)}</a>${relatedPages(p, 5).map((r) => `<a href="${esc(hrefFor(r.href))}">${esc(r.label)}</a>`).join('')}</div></aside></div></article>${adSlot('in-article')}`;
   }
   function renderInfo(slug) {
     const p = D.infoPages[slug];

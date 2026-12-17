@@ -153,74 +153,98 @@
     {
       "category": "getting-started",
       "id": "first-week-survival",
-      "title": "First Week Survival",
-      "summary": "The first week is about building a stable loop before comfort becomes a distraction.",
+      "title": "Crashlanded Survival Guide for the First Seven Days",
+      "summary": "Give three survivors jobs, ration the starting meals and get the first rice harvest into storage. Includes a fallback if the crop will arrive late.",
       "facts": [
-        "Food",
-        "Bedrooms",
-        "Freezer",
-        "Batteries",
-        "Early defense"
+        "3 survivors",
+        "Temperate forest",
+        "50 starting meals",
+        "8×8 first field",
+        "12-meal cooking target"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>The first week is about building a stable loop before comfort becomes a distraction.</p>"
+          "h": "Pause at the landing site",
+          "body": "<p>This opening assumes the standard RimWorld 1.7 Crashlanded scenario, three adults, a temperate forest and an active growing season. For a frozen start, use the <a href=\"/biomes/tundra\">tundra plan</a> instead.</p><p>Allow the nearby supplies marked with a red X. Equip the best shooter with the bolt-action rifle and give the revolver to another capable shooter. Identify a doctor and a backup who can tend the doctor. Pick a site near the pods with wood, soil and a short, unobstructed route back to shelter.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Day 1 · Assign three jobs",
+          "body": "<table><thead><tr><th scope=\"col\">Role</th><th scope=\"col\">Finish before dark</th></tr></thead><tbody><tr><th scope=\"row\">Builder</th><td>Enclose a 7×7 interior, fit a door and check the roof. Place three beds or temporary sleeping spots.</td></tr><tr><th scope=\"row\">Grower</th><td>Mark an 8×8 rice field on ordinary or rich soil. Sow the nearest half first if daylight is short.</td></tr><tr><th scope=\"row\">Hauler</th><td>Move food, medicine and components into a roofed indoor stockpile. Cut enough nearby wood to finish the shelter.</td></tr></tbody></table><p>In Work, manual priority 1 comes before 2. Ties favor the job farther left. If the grower is also the cook, let them plant while everyone has packaged meals. Lower the temporary hauling priority once the vulnerable supplies are inside.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Food",
-            "Bedrooms",
-            "Freezer",
-            "Batteries",
-            "Early defense"
-          ]
+          "h": "Days 2–3 · Work out the food deadline",
+          "body": "<p>The standard start includes 50 packaged meals. Three adults eating about two each per day would use 42 in a week. That leaves eight before pets, guests or unusual hunger. Count the meals in storage and divide by six to estimate how many days remain. Check what your starting animal can eat and arrange a separate food source for it.</p><p>At full yield, 64 rice plants give 384 rice, enough for 38 simple meals with four rice left. On ordinary soil the ideal grow time is about 5.54 days, measured from sowing. A patch planted late on day 2 can mature close to day 8. Difficulty, temperature and harvesting skill can all reduce how much arrives on time.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
+          "h": "Days 4–5 · Rehearse the first meal",
+          "body": "<p>Build a fueled stove in a clean room. Put the butcher table elsewhere so a hunting delivery does not dirty the cooking area. Add a Cook simple meal bill and choose <strong>Do until you have 12</strong>. This targets about two days of cooked food for three adults. Leave the remainder as raw rice, which keeps longer than cooked meals.</p><p>If the cook ignores available food, check the bill’s allowed ingredients, ingredient radius and assigned worker. A meal dropped outside a stockpile can also make the bill count too low. Watch one job from ingredient pickup to storage.</p><p>Choose cover near the shelter before anyone has to defend it. When a raid arrives, bring distant workers home, draft the defenders and keep a clear retreat to the door. Check for bleeding and tend injuries before sending people back to the field.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Days 6–7 · Let the harvest decide what comes next",
+          "body": "<p><strong>Still waiting with 12 meals left?</strong> That is roughly two days. Harvest ripe nearby berries or arrange a short hunt for a low-risk animal now. Allow time to haul and butcher it. Delay new bedrooms and research until the next food source is indoors.</p><p><strong>Rice ready?</strong> Set someone to haul while the grower harvests and resows. Compare the actual haul with the 384-rice estimate. If you brought in only 280, you can cook 28 meals, fewer than five days for this group. Expand the next planting or supplement it. Build a <a href=\"/base-building/freezer-design\">small freezer</a> when meat and other short-lived food start piling up.</p>"
         }
       ],
       "related": [
         {
-          "label": "Food",
-          "href": "/getting-started"
+          "label": "Plan a small freezer",
+          "href": "/base-building/freezer-design"
         },
         {
-          "label": "Bedrooms",
-          "href": "/getting-started"
+          "label": "Estimate the winter reserve",
+          "href": "/farming/winter-food-calculator"
         },
         {
-          "label": "Freezer",
-          "href": "/getting-started"
+          "label": "Adapt for tundra",
+          "href": "/biomes/tundra"
+        },
+        {
+          "label": "Pick the next crop",
+          "href": "/farming/crop-guide"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded game",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Crashlanded starting supplies · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Scenario_system"
+        },
+        {
+          "label": "Landing, work and shelter · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Quickstart_Guides"
+        },
+        {
+          "label": "Manual priorities · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Work"
+        },
+        {
+          "label": "Daily food requirements · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Food"
+        },
+        {
+          "label": "Rice growth and yield · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Rice"
+        },
+        {
+          "label": "Cooking costs and shelf life · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Simple_meal"
+        },
+        {
+          "label": "Production targets and ingredient filters · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Bills"
+        },
+        {
+          "label": "Cleanliness effects · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Butcher_table"
+        }
       ]
     },
     {
@@ -1011,74 +1035,90 @@
     {
       "category": "base-building",
       "id": "freezer-design",
-      "title": "Freezer Design Guide",
-      "summary": "A freezer is the difference between a harvest and a pile of rot.",
+      "title": "How to Build a 5×5 Freezer with an Airlock",
+      "summary": "Fit a cold room, sixteen food storage tiles and a two-door entrance into a 7×9 footprint. Use the plan to count materials and leave room for an upgrade.",
       "facts": [
-        "Double walls",
-        "Coolers",
-        "Airlocks",
-        "Butcher flow",
-        "Power backup"
+        "5×5 cold room",
+        "7×9 footprint",
+        "26 wall tiles",
+        "2 doors",
+        "1 cooler to start"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A freezer is the difference between a harvest and a pile of rot.</p>"
+          "h": "Choose the kitchen wall first",
+          "body": "<p>Stand where your cook will work. Put the freezer entrance a few steps away, with the far wall facing open air. The cook should be able to fetch ingredients without crossing the dining room. A miner going to bed should have no reason to walk through the freezer.</p><p>This plan for unmodded RimWorld 1.7 starts with one powered cooler on a temperate map. Leave the ground outside its north wall clear for exhaust and a possible second unit. A hot summer or a busy kitchen can push a single cooler past its limit.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "A plan you can count tile by tile",
+          "body": "<p>Each character inside the outline represents one tile. North is at the top. The exhaust and kitchen lie outside the 7×9 footprint.</p><pre class=\"layout-plan\" aria-label=\"Five by five freezer with a north-facing exhaust and a south airlock\">   H\n###C###\n#rr.rr#\n#rr.rr#\n#.....#\n#vv.vv#\n#mm.mm#\n###D###\n  #.#\n  #D#\n   |\nKitchen</pre><p><strong>Legend</strong> — <code>#</code> wall, <code>C</code> cooler, <code>H</code> outdoor exhaust, <code>D</code> door, <code>.</code> clear floor, <code>r</code> raw meat, <code>v</code> vegetables, <code>m</code> meals.</p><p>The 7×7 square has a 5×5 interior. Its perimeter holds 22 walls, the cooler and the inner door. Add four walls and one door for the entrance. Keep the single tile between doors empty so the first door can shut while a pawn opens the second.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Double walls",
-            "Coolers",
-            "Airlocks",
-            "Butcher flow",
-            "Power backup"
-          ]
+          "h": "Gather materials and seal the room",
+          "body": "<p>With an all-wood shell, 26 walls at 5 wood each and two manual doors at 25 each cost <strong>180 wood</strong>. If you already cut stone blocks, use 130 blocks for the walls and 50 wood for fast-opening doors. Both choices give the same wall insulation. Stone reduces fire risk.</p><p>The cooler costs another <strong>90 steel and 3 components</strong>. You need Air conditioning and a builder with Construction 5. Budget separately for power, wiring and any shelves. Rotate the blueprint until blue faces the clear interior aisle and red points to <code>H</code>. Roof the room and airlock. Leave <code>H</code> outdoors and unobstructed.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
+          "h": "Make the nearest food the easiest to reach",
+          "body": "<p>Set up three stockpiles using the letters in the plan. Open Storage, clear the defaults and allow just the indicated foods. Give these zones higher priority than the general warehouse. Keep packaged survival meals in dry storage so they leave cold space for foods that rot.</p><p>The floor starts with 16 storage positions. If raw meat fills its eight tiles, replace one adjacent pair with a two-tile shelf set to meat. Six eligible stacks now fit where two did, adding four positions without enlarging the room. Shelves protect items from deterioration. The room still has to keep them cold.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Check the room before moving the harvest",
+          "body": "<p>Try a target of <strong>−5°C</strong> for a buffer below freezing. Hover over the interior to check the actual temperature, then inspect one meal after the cook makes several trips. If it stays frozen through afternoon traffic, move the rest in. If it thaws, use the <a href=\"/guides/efficient-freezer-setups\">freezer troubleshooting guide</a> before spending three more components.</p>"
         }
       ],
       "related": [
         {
-          "label": "Double walls",
-          "href": "/base-building"
+          "label": "Diagnose a warm freezer",
+          "href": "/guides/efficient-freezer-setups"
         },
         {
-          "label": "Coolers",
-          "href": "/base-building"
+          "label": "Size the power reserve",
+          "href": "/power/power-grid-design"
         },
         {
-          "label": "Airlocks",
-          "href": "/base-building"
+          "label": "Winter food calculator",
+          "href": "/farming/winter-food-calculator"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded game",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Cooler · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Cooler"
+        },
+        {
+          "label": "Heat transfer and freezing · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Temperature"
+        },
+        {
+          "label": "Wall cost · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Wall"
+        },
+        {
+          "label": "Doors and airlocks · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Door"
+        },
+        {
+          "label": "Storage priorities · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Stockpile_zone"
+        },
+        {
+          "label": "Shelf · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Shelf"
+        },
+        {
+          "label": "Packaged survival meal · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Packaged_survival_meal"
+        }
       ]
     },
     {
@@ -2644,439 +2684,541 @@
     {
       "category": "power",
       "id": "power-grid-design",
-      "title": "Power Grid Design",
-      "summary": "A good grid isolates failure and keeps critical systems running.",
+      "title": "Power Grid Design for Overnight Outages",
+      "summary": "Work out how long one battery will last, isolate a workshop with a switch and find out why a colony with plenty of power at noon goes dark by morning.",
       "facts": [
-        "Battery rooms",
-        "Hidden conduits",
-        "Switches",
-        "Backup generators",
-        "Freezer priority"
+        "600 Wd per battery",
+        "50% charge efficiency",
+        "5 Wd lost daily",
+        "6-tile appliance reach"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A good grid isolates failure and keeps critical systems running.</p>"
+          "h": "Read the circuit that goes dark",
+          "body": "<p>Select the failing heater or cooler. Look for <strong>Grid Excess/Stored</strong> and note the readings at sunset, midnight and dawn. Excess tells you how many watts the circuit has to spare right now. Stored tells you how much energy remains in its batteries, in watt-days (Wd).</p><p>If just one room goes dark, compare its readings with the nearest generator. Different values suggest separate circuits. Select the power network and follow the connection lines. An appliance can reach a conductor up to six tiles away. A generator, battery or switch must touch the next part of the line. A one-tile break can leave an entire bank on the wrong side.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Can one battery bridge ten hours?",
+          "body": "<p>In unmodded RimWorld 1.7, suppose two freezers draw 200 W apiece and the rest of your essential equipment draws 350 W. With generation at zero, the deficit is 750 W. For a conservative first estimate, assume both coolers run all night.</p><table><thead><tr><th scope=\"col\">Ten-hour estimate</th><th scope=\"col\">Energy</th></tr></thead><tbody><tr><th scope=\"row\">Equipment</th><td>750 × 10 ÷ 24 = 312.5 Wd</td></tr><tr><th scope=\"row\">One battery’s own loss</th><td>5 × 10 ÷ 24 ≈ 2.1 Wd</td></tr><tr><th scope=\"row\">Needed at sunset</th><td>About 315 Wd</td></tr></tbody></table><p>A full 600 Wd battery would finish with about 285 Wd. A battery starting at 250 Wd would last <strong>about eight hours</strong> at that load. You can repeat the calculation using your measured deficit. If the load changes, calculate each interval separately and add them.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Battery rooms",
-            "Hidden conduits",
-            "Switches",
-            "Backup generators",
-            "Freezer priority"
-          ]
+          "h": "Check whether tomorrow can refill it",
+          "body": "<p>Only half of surplus generation reaches storage. A steady 1,000 W surplus for 12 hours puts 250 Wd into a battery before its own losses. That leaves a shortfall of about 65 Wd against the example night, even before daytime battery losses. Installing another empty battery will not close that gap.</p><p>Compare stored energy at the same hour on consecutive days. If it falls, improve generation or shed load. If the bank fills early but empties before dawn, more storage can capture the unused afternoon surplus. A solar generator peaks at 1,700 W and falls to zero at night. Inspect the wind turbine’s clear zone for new roofs or trees before buying another generator.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
+          "h": "Give the workshop a real off switch",
+          "body": "<ol><li>Run a continuous line from generation and roofed batteries to food storage and essential heating.</li><li>Branch off through one power switch to the workshop. Leave no second connection around the switch. Check nearby appliances for cords that attach directly to the main line.</li><li>Order the switch off while you still have daylight. Wait for a colonist assigned to Basic work to flip it. Confirm the workshop loses supply while the freezer stays powered. Use Reconnect on a machine that chose the wrong line.</li></ol><p>For new wiring, twelve hidden conduit tiles cost 24 steel versus 12 for ordinary conduit. Hidden tiles cannot trigger the random short circuit event. A remaining regular conduit can still discharge connected batteries, and batteries still need protection from rain.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Keep a fuel option for a bad forecast",
+          "body": "<p>On a wooded map, one fueled wood-fired generator supplies 1,000 W, enough for the 750 W example with 250 W left over. Running continuously costs about 22 wood per day even at light load. Store a day’s fuel nearby and allow time for hauling. On <a href=\"/biomes/tundra\">tundra</a>, compare that wood bill with your emergency heating needs before relying on it.</p>"
         }
       ],
       "related": [
         {
-          "label": "Battery rooms",
-          "href": "/power"
+          "label": "Freezer power diagnosis",
+          "href": "/guides/efficient-freezer-setups"
         },
         {
-          "label": "Hidden conduits",
-          "href": "/power"
+          "label": "Heating a tundra base",
+          "href": "/biomes/tundra"
         },
         {
-          "label": "Switches",
-          "href": "/power"
+          "label": "Build a freezer",
+          "href": "/base-building/freezer-design"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded game",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Circuit connections and grid readings · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Power"
+        },
+        {
+          "label": "Capacity, losses and charging · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Battery"
+        },
+        {
+          "label": "Switch operation · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Power_switch"
+        },
+        {
+          "label": "Hidden wiring cost · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Hidden_conduit"
+        },
+        {
+          "label": "Ordinary wiring and short circuits · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Power_conduit"
+        },
+        {
+          "label": "Solar generator · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Solar_generator"
+        },
+        {
+          "label": "Wind turbine clearance · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Wind_turbine"
+        },
+        {
+          "label": "Wood-fired generator output and fuel · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Wood-fired_generator"
+        },
+        {
+          "label": "Cooling loads · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Cooler"
+        }
       ]
     },
     {
       "category": "farming",
       "id": "crop-guide",
-      "title": "Crop Guide",
-      "summary": "Crop choice controls food timing, medicine, drugs and labor demand.",
+      "title": "Rice, Potatoes or Corn? Planning Your First Harvest",
+      "summary": "Use your pantry and the remaining growing season to choose a crop. A three-person example shows why a field large enough for summer can still leave you hungry next week.",
       "facts": [
-        "Rice",
-        "Corn",
-        "Potatoes",
-        "Healroot",
-        "Psychoid"
+        "Rice · first harvest",
+        "Potatoes · stony soil",
+        "Corn · fewer jobs",
+        "Allow time to haul"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Crop choice controls food timing, medicine, drugs and labor demand.</p>"
+          "h": "How long can you wait for food?",
+          "body": "<p>Count the meals your colonists can eat today and divide by roughly two per ordinary adult per day. Three people with 24 meals have about four days. Even rice on ordinary soil takes about five and a half days under good conditions, starting when the seed goes in. Get another food source moving today. A larger field cannot bring tomorrow’s harvest forward.</p><p>Select a growing zone and check its growing period. Use the shorter of two windows when choosing a first crop. How long until the pantry empties? How long until the weather usually turns? If either window is too short for rice, look for ripe wild berries, a hunt your colony can handle or food for sale.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "What one planting buys you",
+          "body": "<p>These estimates for unmodded RimWorld 1.7 assume 100% soil fertility, ideal temperature and light during growing hours, nightly plant rest and full harvest yield. Sowing, hauling and cooking take extra time.</p><table><thead><tr><th scope=\"col\">Crop</th><th scope=\"col\">Days to mature</th><th scope=\"col\">Units per plant</th></tr></thead><tbody><tr><th scope=\"row\">Rice</th><td>5.54</td><td>6</td></tr><tr><th scope=\"row\">Potatoes</th><td>10.71</td><td>11</td></tr><tr><th scope=\"row\">Corn</th><td>20.86</td><td>22</td></tr></tbody></table><p>With 12 good days left, rice leaves time for a late start. Potatoes have little margin on ordinary soil and take about 12.17 days on stony ground. Corn needs longer even on rich soil. The <a href=\"/farming/soil-fertility\">soil comparison</a> shows how to use a mixed field.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Rice",
-            "Corn",
-            "Potatoes",
-            "Healroot",
-            "Psychoid"
-          ]
+          "h": "Size the first rice field for three adults",
+          "body": "<p>Suppose the cook makes simple meals from rice alone. Six meals a day cost 60 rice. A six-day supply takes 360 rice, or 60 mature plants at six rice each. A 6 × 10 plot meets that target only if every harvest succeeds. It also leaves almost no time for the next planting.</p><p>Try two 5 × 8 plots instead. Together they can yield 480 rice, enough for 48 simple meals, or eight days at this rate. Losing a quarter of that harvest leaves the original six days. You still need to feed everyone until the first crop comes in. Check the actual yield after hauling and resize the next planting if your difficulty or growers reduce it.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
+          "h": "Switch part of the field to corn",
+          "body": "<p>Once the pantry can cover a longer wait, leave one rice plot in production and give the next available block to corn. Each 40-tile corn harvest can supply 880 units, compared with 240 for the same area of rice. Corn takes nearly four times as long. Its advantage is fewer trips to sow and harvest, valuable when the grower also builds or treats patients.</p><p>If the harvest lands just before winter, include spring’s first growing cycle in the <a href=\"/farming/winter-food-calculator\">winter food calculator</a>. The first day warm enough to plant is still a hungry day.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Keep one field working if blight hits",
+          "body": "<p>Where space allows, leave four empty tiles between the nearest plants of separate blocks. That limits spread from plant to plant, although the initial event can still hit more than one block. Select an infected plant, use <strong>Cut all blight</strong>, and give someone Plant Cut work. Check again after they finish. Later infections can escape the original order.</p>"
         }
       ],
       "related": [
         {
-          "label": "Rice",
-          "href": "/farming"
+          "href": "/farming/winter-food-calculator",
+          "label": "Winter food calculator"
         },
         {
-          "label": "Corn",
-          "href": "/farming"
+          "href": "/farming/soil-fertility",
+          "label": "Soil fertility and growth rates"
         },
         {
-          "label": "Potatoes",
-          "href": "/farming"
+          "href": "/farming/food-types",
+          "label": "Meal choices and cooking bills"
+        },
+        {
+          "href": "/getting-started/first-week-survival",
+          "label": "First week survival"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded game",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Rice plant · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Rice_plant"
+        },
+        {
+          "label": "Potato plant · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Potato_plant"
+        },
+        {
+          "label": "Corn plant · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Corn_plant"
+        },
+        {
+          "label": "Growing zone · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Growing_zone"
+        },
+        {
+          "label": "Food · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Food"
+        },
+        {
+          "label": "Simple meal · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Simple_meal"
+        },
+        {
+          "label": "Blight · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Blight"
+        }
       ]
     },
     {
       "category": "farming",
       "id": "soil-fertility",
-      "title": "Soil Fertility",
-      "summary": "Soil fertility decides whether a field is efficient or just large.",
+      "title": "Which Crops Deserve Your Rich Soil?",
+      "summary": "A patch of stony ground and a strip of rich soil can support very different planting plans. Compare what the same 48 tiles can produce before the weather changes.",
       "facts": [
-        "Rich soil",
-        "Hydroponics",
-        "Grow zones",
-        "Climate",
-        "Labor"
+        "Stony soil · 70%",
+        "Ordinary soil · 100%",
+        "Rich soil · 140%",
+        "Hydroponics · 280%"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Soil fertility decides whether a field is efficient or just large.</p>"
+          "h": "Draw the zone around the soil",
+          "body": "<p>Hover over a tile and read its fertility in the cell information. Follow the edge of a rich patch and draw a growing zone just over those tiles. Put adjacent stony ground in a separate zone. That gives you two crop choices and two sowing controls, even if the fields look like one rectangle.</p><p>In unmodded RimWorld 1.7, check two different plant stats. <strong>Minimum fertility</strong> determines whether the crop can grow on the tile. <strong>Fertility sensitivity</strong> determines how much that tile speeds or slows growth. Rice, corn and potatoes all need at least 70% fertility. Potatoes tolerate stony soil well, but they still cannot grow on ordinary sand at 10%.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Why 140% soil helps rice more",
+          "body": "<p>Rice and corn have 100% sensitivity. A 40% improvement over ordinary soil gives them a 40% increase in growth speed. Potatoes have 40% sensitivity, so they gain only 16% speed from the same ground. The number of units in a full harvest stays the same.</p><p>To estimate the wait, divide the ordinary-soil growing time by the speed multiplier. On rich soil, 5.54 days for rice divided by 1.40 gives about 3.96 days. You save roughly a day and a half.</p><table><thead><tr><th scope=\"col\">Soil</th><th scope=\"col\">Rice</th><th scope=\"col\">Potatoes</th><th scope=\"col\">Corn</th></tr></thead><tbody><tr><th scope=\"row\">Stony</th><td>7.91</td><td>12.17</td><td>29.80</td></tr><tr><th scope=\"row\">Ordinary</th><td>5.54</td><td>10.71</td><td>20.86</td></tr><tr><th scope=\"row\">Rich</th><td>3.96</td><td>9.23</td><td>14.90</td></tr></tbody></table><p>Figures are approximate calendar days including nightly rest. They assume ideal light and temperature during growth and exclude time to sow and harvest.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Rich soil",
-            "Hydroponics",
-            "Grow zones",
-            "Climate",
-            "Labor"
-          ]
+          "h": "A 48-tile field with 14 good days left",
+          "body": "<p>Suppose you have 24 rich tiles and 24 stony tiles. Assume your grower can return for one replanting on the rich patch. What can you expect before the season closes?</p><ul><li><strong>Rich patch.</strong> Two full rice crops give 24 × 6 × 2 = 288 rice. Even though a third cycle might fit on paper, leave that out of the food budget until the second harvest is in.</li><li><strong>Stony patch.</strong> One potato crop gives 24 × 11 = 264 potatoes. It needs about 12.17 days, so sow this patch promptly. If an early cold spell is likely, rice gives you a smaller but earlier harvest.</li></ul><p>At full yield that is 552 food units, enough for 55 simple meals with two units left over. A single corn harvest on the rich patch would give 528 units by itself, but it needs about 14.9 days. With a 14-day deadline, exclude it from the <a href=\"/farming/winter-food-calculator\">winter reserve</a>.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "When a rich field still grows slowly",
+          "body": "<p>Select a plant during the day. Check the light level and temperature before moving the zone. A roof can leave a strip of crops in shadow, and most ordinary lamps provide only 50% light. Rice needs at least 51% to grow. A heated room with rich soil and a sun lamp can work without hydroponics.</p><p>If you install basins, rice can mature in about two days at 280% fertility. Corn cannot grow there. Make sure your <a href=\"/power/power-grid-design\">power supply</a> can support both the light and the basins, and that somebody can handle the additional harvests.</p>"
         }
       ],
       "related": [
         {
-          "label": "Rich soil",
-          "href": "/farming"
+          "href": "/farming/crop-guide",
+          "label": "Choosing crops and field sizes"
         },
         {
-          "label": "Hydroponics",
-          "href": "/farming"
+          "href": "/farming/winter-food-calculator",
+          "label": "Winter food calculator"
         },
         {
-          "label": "Grow zones",
-          "href": "/farming"
+          "href": "/power/power-grid-design",
+          "label": "Power grid design"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded game",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Growing zone · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Growing_zone"
+        },
+        {
+          "label": "Plants · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Plants"
+        },
+        {
+          "label": "Rice plant · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Rice_plant"
+        },
+        {
+          "label": "Potato plant · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Potato_plant"
+        },
+        {
+          "label": "Corn plant · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Corn_plant"
+        },
+        {
+          "label": "Hydroponics basin · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Hydroponics_basin"
+        },
+        {
+          "label": "Simple meal · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Simple_meal"
+        }
       ]
     },
     {
       "category": "farming",
       "id": "animal-farming",
-      "title": "Animal Farming",
-      "summary": "Animals are food, wool, hauling, caravan power and sometimes a hay-eating mistake.",
+      "title": "How Many Animals Can Your Pen Feed?",
+      "summary": "Use the pen marker to spot a grazing shortfall, calculate hay for winter and decide whether another cow is worth feeding.",
       "facts": [
-        "Muffalo",
-        "Alpaca",
-        "Chickens",
-        "Cows",
-        "Pens"
+        "Check pen consumption",
+        "1 hay · 0.05 nutrition",
+        "1 haygrass · 18 hay",
+        "Budget for newborns"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Animals are food, wool, hauling, caravan power and sometimes a hay-eating mistake.</p>"
+          "h": "Start with a pen your handler can use",
+          "body": "<p>Close the perimeter with fences or walls, include a gate or door and place a pen marker inside. On the marker’s <strong>Animals</strong> menu, allow the species and sexes you want in this pen. Assign a colonist to handling so someone can lead the animals inside. A painted allowed area cannot hold cattle.</p><p>To give animals indoor access, put an animal flap between the pasture and a walled barn. The flap is open to pen animals, so keep it inside the combined perimeter. Put a hay stockpile in the barn. A normal closed door between the pasture and all the hay can leave your cows hungry beside a full store.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Read the pen before buying another animal",
+          "body": "<p>Open the pen marker’s <strong>Food</strong> panel. Compare the daily nutrition from grazing with the animals’ total consumption. These numbers are useful for the current growing conditions. A summer surplus tells you little about a snow-covered pasture.</p><p>Imagine a pen growing 1.2 nutrition per day. Two adult cows at the listed 0.86 each need roughly 1.72. The difference is 0.52 nutrition a day. With hay worth 0.05 per unit, budget at least 11 hay a day to cover that gap while grazing stays steady. For a mixed herd, use the total shown on your marker instead of counting every animal as a cow.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Muffalo",
-            "Alpaca",
-            "Chickens",
-            "Cows",
-            "Pens"
-          ]
+          "h": "Feed two adult cows through 15 days without grazing",
+          "body": "<ol><li><strong>Start with demand.</strong> Two cows × 0.86 nutrition × 15 days gives 25.8 nutrition. Divide by 0.05 to get 516 hay from the rounded hunger figures.</li><li><strong>Allow for losses.</strong> A 20% margin brings the target to 619.2. Round up to 620 hay. This margin is a planning choice. It does not cover a major rise in herd size.</li><li><strong>Convert the target into land.</strong> A mature haygrass plant yields 18 hay at full yield. A 5 × 7 patch can produce 630 in one harvest. If your last 35 plants gave only 500, plan from your actual harvest and expand the field.</li></ol><p>Grow that patch outside the pen so animals cannot eat the standing crop. Under ideal light and temperature, haygrass takes roughly 12.92 days on ordinary soil including nightly rest. If winter is a week away, buy feed or reduce the herd while you still have options.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "How much milk will reach the kitchen?",
+          "body": "<p>In vanilla 1.7 an adult female can produce up to 14 milk per day. You need a handler to collect it and the amount depends on their animal gathering yield. At five milk plus five rice per standard fine meal, 14 milk can supply the animal portion of two meals with four milk left. Plan around the milk that reaches the kitchen.</p><p>If the herd keeps growing, separate males and females using the sex filters on two separate pen markers. Count existing pregnancies and young animals when you revisit feed estimates. Keep the hay budget separate from your <a href=\"/farming/winter-food-calculator\">colonists’ winter food plan</a>. If the animals eat part of the rice harvest, subtract that amount from the kitchen supply.</p>"
         }
       ],
       "related": [
         {
-          "label": "Muffalo",
-          "href": "/farming"
+          "href": "/farming/food-types",
+          "label": "Meal choices and cooking bills"
         },
         {
-          "label": "Alpaca",
-          "href": "/farming"
+          "href": "/farming/crop-guide",
+          "label": "Choosing crops and field sizes"
         },
         {
-          "label": "Chickens",
-          "href": "/farming"
+          "href": "/farming/winter-food-calculator",
+          "label": "Winter food calculator"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded game",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Ludeon Studios · animal fences in the free update",
+          "url": "https://ludeon.com/blog/2021/07/announcing-update-1-3-and-the-ideology-expansion/"
+        },
+        {
+          "label": "Pen · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Pen"
+        },
+        {
+          "label": "Pen marker · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Pen_marker"
+        },
+        {
+          "label": "Cow · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Cow"
+        },
+        {
+          "label": "Hay · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Hay"
+        },
+        {
+          "label": "Haygrass · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Haygrass"
+        },
+        {
+          "label": "Fine meal · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Fine_meal"
+        },
+        {
+          "label": "Milk · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Milk"
+        }
       ]
     },
     {
       "category": "farming",
       "id": "food-types",
-      "title": "Food Types",
-      "summary": "Meal type affects mood, labor, ingredients and emergency stability.",
+      "title": "Simple Meals, Fine Meals or Nutrient Paste?",
+      "summary": "Choose a kitchen plan from what is actually in your stockpile. With 90 rice and 30 meat, a small change to the cooking order can buy six fine meals at the same total food cost.",
       "facts": [
-        "Simple meals",
-        "Fine meals",
-        "Lavish meals",
-        "Nutrient paste",
-        "Packaged meals"
+        "Simple · 10 units",
+        "Fine · 5 + 5 units",
+        "Paste · 6 units",
+        "Each gives 0.9 nutrition"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Meal type affects mood, labor, ingredients and emergency stability.</p>"
+          "h": "What a serving costs",
+          "body": "<p>The counts below use ordinary ingredients worth 0.05 nutrition each, such as rice and meat. Larger ingredients such as eggs change the item count. Check the recipe’s nutrition requirement when substituting. These figures cover the standard unmodded 1.7 recipes.</p><table><thead><tr><th scope=\"col\">Serving</th><th scope=\"col\">Ingredients</th><th scope=\"col\">What you need</th></tr></thead><tbody><tr><th scope=\"row\">Simple</th><td>10 rice</td><td>Campfire or stove</td></tr><tr><th scope=\"row\">Fine</th><td>5 rice + 5 meat</td><td>Stove and Cooking 6</td></tr><tr><th scope=\"row\">Paste</th><td>6 rice</td><td>Powered dispenser and stocked hopper</td></tr></tbody></table><p>Each serving provides 0.9 nutrition. Choose between saving ingredients, freeing up a cook and improving mood. The standard fine recipe uses equal nutrition from plants and animal ingredients. Its vegetarian and carnivore variants have different costs.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Turn 90 rice and 30 meat into 12 meals",
+          "body": "<p>Start with the scarce ingredient. Thirty meat supplies the animal portion of six fine meals. Pair it with 30 rice. Now cook the remaining 60 rice into six simple meals. You have 12 meals, six of which can give the usual +5 fine-meal mood benefit. Spending everything on simple meals would also give 12.</p><p>For three ordinary adults at around two meals each per day, that is about two days of food either way. If the cook can manage the work, spend the meat on fine meals first. If the cook is injured or lacks Cooking 6, simple meals let a substitute keep the kitchen running.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Simple meals",
-            "Fine meals",
-            "Lavish meals",
-            "Nutrient paste",
-            "Packaged meals"
-          ]
+          "h": "Set up the two bills without overcooking",
+          "body": "<ol><li>Put a <strong>Cook fine meal</strong> bill above the simple-meal bill. For the example, select the single-meal recipe and run it six times.</li><li>Add <strong>Cook simple meal</strong> below it. Clear the ingredient list on the simple-meal bill, enable only rice and run it six times. This protects the meat if a less experienced cook starts work before your specialist arrives.</li><li>For a recurring three-person kitchen, try <strong>Do until you have X</strong> with six of each. The two targets are independent. If meat runs out, a six-simple target leaves just one day of prepared food. Raise the simple target if the cook is about to leave.</li></ol><p>If you have several stoves, check each one. A separate unrestricted bill can take ingredients you were saving for another recipe.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "When switching to paste buys time",
+          "body": "<p>A working dispenser could turn those same 120 ordinary food units into 20 servings. That gives the colony eight more servings during a failed harvest. Paste also avoids food poisoning and frees the cook to haul or harvest. Most colonists take a −4 mood penalty from it, although traits and beliefs can change that.</p><p>Before relying on paste, check power, hopper contents and the path to the interaction spot. Keep some <a href=\"/farming/food-preservation\">emergency rations</a> accessible during outages. Use the <a href=\"/farming/winter-food-calculator\">winter food calculator</a> for a simple-meal baseline. For paste, subtract the ready meals from the target, then multiply the remaining servings by six to find the total raw units needed.</p>"
         }
       ],
       "related": [
         {
-          "label": "Simple meals",
-          "href": "/farming"
+          "href": "/farming/winter-food-calculator",
+          "label": "Winter food calculator"
         },
         {
-          "label": "Fine meals",
-          "href": "/farming"
+          "href": "/farming/food-preservation",
+          "label": "Food storage and spoilage"
         },
         {
-          "label": "Lavish meals",
-          "href": "/farming"
+          "href": "/farming/animal-farming",
+          "label": "Pens and winter feed"
+        },
+        {
+          "href": "/power/power-basics",
+          "label": "Power basics"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded game",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Food · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Food"
+        },
+        {
+          "label": "Simple meal · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Simple_meal"
+        },
+        {
+          "label": "Fine meal · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Fine_meal"
+        },
+        {
+          "label": "Bill · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Bill"
+        },
+        {
+          "label": "Nutrient paste meal · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Nutrient_paste_meal"
+        },
+        {
+          "label": "Nutrient paste dispenser · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Nutrient_paste_dispenser"
+        }
       ]
     },
     {
       "category": "farming",
       "id": "food-preservation",
-      "title": "Food Preservation",
-      "summary": "Food preservation is freezer design, meal planning and caravan preparation.",
+      "title": "What to Save First When the Freezer Fails",
+      "summary": "Use the remaining spoilage timers to decide what to cook, what to move and what can stay on a shelf while you restore power.",
       "facts": [
-        "Freezer management",
-        "Shelves",
-        "Caravan food",
-        "Pemmican",
-        "Power backup"
+        "Meat · 2 days",
+        "Simple meal · 4 days",
+        "Rice · 40 days",
+        "Corn · 60 days"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Food preservation is freezer design, meal planning and caravan preparation.</p>"
+          "h": "Pause and inspect the stacks",
+          "body": "<p>When the power cuts out, look at the food before moving it. A cold room may still be freezing. If the food is marked frozen, leave the door shut while a builder checks the grid. If the room has warmed up, compare the remaining time on the stacks and move the ones closest to spoiling into any space that is still frozen.</p><p>Fresh food in unmodded RimWorld 1.7 has the following approximate shelf life at full spoilage speed, around 10°C and above. An older stack may have only hours left, even if it was frozen yesterday.</p><table><thead><tr><th scope=\"col\">Food</th><th scope=\"col\">Fresh shelf life</th></tr></thead><tbody><tr><th scope=\"row\">Raw meat</th><td>2 days</td></tr><tr><th scope=\"row\">Simple meal</th><td>4 days</td></tr><tr><th scope=\"row\">Rice</th><td>40 days</td></tr><tr><th scope=\"row\">Corn</th><td>60 days</td></tr><tr><th scope=\"row\">Pemmican</th><td>70 days</td></tr><tr><th scope=\"row\">Packaged survival meal</th><td>No rot timer</td></tr></tbody></table>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Two different ways to lose dinner",
+          "body": "<ul><li><strong>Rot.</strong> Refrigeration slows the timer. Freezing stops it. Check the item’s status after a busy meal service, when repeated door openings may have warmed the room.</li><li><strong>Deterioration.</strong> An exposed stack can lose hit points outdoors in the snow. A shelf protects it from deterioration, even outdoors, but has no cooling effect. Protect packaged meals too. They can still deteriorate.</li></ul><p>If rice and raw meat are competing for the last cold shelf, compare their actual timers. Fresh rice can usually spend a repair day on an indoor shelf. Put the meat in the freezer. If the rice has only a few hours left, use it in the next cooking bill.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Freezer management",
-            "Shelves",
-            "Caravan food",
-            "Pemmican",
-            "Power backup"
-          ]
+          "h": "No power, 60 meat and 120 rice",
+          "body": "<p>Suppose the meat has one day left, the rice is fresh and three adults need food. With a fueled stove and a cook, making six simple meals using meat alone spends all 60 meat and covers roughly one day. Leave the 120 rice uncooked until the next shift. You have preserved the option to use it for another recipe or take it elsewhere.</p><p>Expect a longer disruption? With Pemmican research and enough cooking time, combine 60 meat with 60 rice instead. Five meat and five rice make 16 pemmican. Twelve batches give 192 pieces. At 0.05 nutrition each that is 9.6 nutrition, about two days for three baseline adults at 1.6 per person per day. You still have 60 rice. Pick one plan for that meat and count it only once.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Build a reserve that survives the next outage",
+          "body": "<p>Keep a protected shelf of packaged survival meals away from the freezer entrance. For four ordinary adults, 16 packs cover roughly two days. Restrict everyday access in food policies and allow them during emergencies. If nobody can make them yet, trade for packs or prepare pemmican while both ingredient types are available.</p><p>Once power returns, check that the <a href=\"/base-building/freezer-design\">freezer</a> reaches freezing again. Count what survived and recalculate the gap to the next harvest with the <a href=\"/farming/winter-food-calculator\">winter food calculator</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Freezer management",
-          "href": "/farming"
+          "href": "/base-building/freezer-design",
+          "label": "Freezer design"
         },
         {
-          "label": "Shelves",
-          "href": "/farming"
+          "href": "/base-building/storage-systems",
+          "label": "Stockpiles and shelves"
         },
         {
-          "label": "Caravan food",
-          "href": "/farming"
+          "href": "/farming/winter-food-calculator",
+          "label": "Winter food calculator"
+        },
+        {
+          "href": "/power/power-grid-design",
+          "label": "Power grid design"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded game",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Food · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Food"
+        },
+        {
+          "label": "Temperature · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Temperature"
+        },
+        {
+          "label": "Shelf · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Shelf"
+        },
+        {
+          "label": "Meat · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Meat"
+        },
+        {
+          "label": "Simple meal · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Simple_meal"
+        },
+        {
+          "label": "Rice · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Rice"
+        },
+        {
+          "label": "Corn · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Corn"
+        },
+        {
+          "label": "Pemmican · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Pemmican"
+        },
+        {
+          "label": "Packaged survival meal · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Packaged_survival_meal"
+        }
       ]
     },
     {
@@ -3739,74 +3881,93 @@
     {
       "category": "biomes",
       "id": "tundra",
-      "title": "Tundra",
-      "summary": "Tundra is a short-growing-season test of freezer and stockpile discipline.",
+      "title": "Tundra Survival from Landing to the First Thaw",
+      "summary": "Pick a tundra tile, heat one room with scarce wood and calculate how much rice has to survive the gap between the last harvest and next spring’s crop.",
       "facts": [
-        "Cold",
-        "Short seasons",
-        "Wildlife",
-        "Wood",
-        "Warm clothing"
+        "0–20 growing days",
+        "10 wood/day per roofed fire",
+        "80 textiles per parka",
+        "2,900 W sun lamp"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Tundra is a short-growing-season test of freezer and stockpile discipline.</p>"
+          "h": "Read the growing period before you land",
+          "body": "<p>For a first tundra colony in RimWorld 1.7, look for a tile near the upper end of the biome’s <strong>0–20 day growing period</strong>. A warm stretch buys time to gather wood and sew clothing. On a tile with zero growing days, cross outdoor crops off the opening plan. Identify a nearby trading partner and decide how to feed the colony until indoor farming works.</p><p>After landing, find a patch of usable soil close to shelter. Keep it clear of bedrooms and stockpiles. You may want to put a greenhouse over that soil later. Check the Wildlife tab before planning a hunt. A herd passing through today may be gone when the pantry runs low.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Spend wood on the first night",
+          "body": "<p>Heat one roofed room for beds and cooking. A campfire costs 20 wood to build and starts full. Under a roof it burns about 10 wood per day. If you land with 50 wood and spend 20 on the fire, the remaining 30 provides about three more days after its first two, assuming continuous use. Check that someone can refuel it. An exposed fire burns through fuel much faster in snow.</p><p>Compare each colonist’s minimum comfortable temperature with the outdoor reading. Give the warmest gear to the person who has to walk farthest. Once Complex clothing is available, a parka uses 80 units of a suitable textile or leather. Check your stock by material. Two small piles of different hides may leave the tailor unable to finish a single garment.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Cold",
-            "Short seasons",
-            "Wildlife",
-            "Wood",
-            "Warm clothing"
-          ]
+          "h": "Count days until food is back in storage",
+          "body": "<p>Consider a tile with 40 days between the last harvest and the next planting. Allow six more days for rice on ordinary soil in good conditions. Three adults at roughly two simple meals per day need <strong>3 × 2 × 46 = 276 meals</strong> for that gap. If 24 packaged meals are already set aside, that leaves 252 meals to cook.</p><p>At 10 rice per meal, that is 2,520 rice. With a full yield of six per plant, you need 420 successful plant harvests. A 10×14 plot would have to mature three times just for the reserve. Three ideal growth cycles take about 16.6 days, leaving very little time in a 20-day season for sowing, harvesting and cold weather. The colony still needs summer food, too.</p><p>Use the <a href=\"/farming/winter-food-calculator\">winter food calculator</a> with the stock you actually hauled in. Count pets, visitors and crop losses separately. Raw rice lasts around 40 days at room temperature, so a 46-day plan also needs cold storage or longer-lasting provisions. Check the storeroom during warm spells.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Choose a smaller winter project",
+          "body": "<p>If the crop falls short, buy food while a caravan is available and reserve hunting for animals you can reach and haul back safely. A planned greenhouse cannot feed anyone until it produces a harvest.</p><p>With ordinary soil, a roofed greenhouse can grow rice without hydroponic basins. The sun lamp alone draws 2,900 W during its lit hours. Add two active heaters at 175 W each and the room draws <strong>3,250 W</strong> before the rest of the base. Check the <a href=\"/power/power-grid-design\">power grid</a> when the lamp switches on. Confirm that the room stays warm overnight before you count on its crop.</p>"
         }
       ],
       "related": [
         {
-          "label": "Cold",
-          "href": "/biomes"
+          "label": "Winter food calculator",
+          "href": "/farming/winter-food-calculator"
         },
         {
-          "label": "Short seasons",
-          "href": "/biomes"
+          "label": "Budget battery storage",
+          "href": "/power/power-grid-design"
         },
         {
-          "label": "Wildlife",
-          "href": "/biomes"
+          "label": "Plan a small freezer",
+          "href": "/base-building/freezer-design"
+        },
+        {
+          "label": "Compare outdoor crops",
+          "href": "/farming/crop-guide"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded game",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Tundra growing seasons and wildlife · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Tundra"
+        },
+        {
+          "label": "Fuel and starting capacity · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Campfire"
+        },
+        {
+          "label": "Crafting requirements · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Parka"
+        },
+        {
+          "label": "Meal consumption · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Food"
+        },
+        {
+          "label": "Ingredients per meal · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Simple_meal"
+        },
+        {
+          "label": "Yield, growing time and shelf life · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Rice"
+        },
+        {
+          "label": "Light and power demand · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Sun_lamp"
+        },
+        {
+          "label": "Heating loads · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Heater"
+        }
       ]
     },
     {
@@ -5646,74 +5807,85 @@
     {
       "category": "guides",
       "id": "efficient-freezer-setups",
-      "title": "Efficient Freezer Setups",
-      "summary": "Efficient freezers preserve food without draining the grid or slowing cooks.",
+      "title": "Why Your Freezer Won’t Stay Cold",
+      "summary": "Use the cooler’s wattage, the temperature of a food stack and the timing of each thaw to find blocked exhaust, poor insulation or a power shortage.",
       "facts": [
-        "Double walls",
-        "Airlocks",
-        "Coolers",
-        "Shelves",
-        "Butcher flow"
+        "Frozen at 0°C",
+        "200 W active",
+        "20 W idle",
+        "Check both sides"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Efficient freezers preserve food without draining the grid or slowing cooks.</p>"
+          "h": "Start with the food that is going bad",
+          "body": "<p>Pause when the warning appears and click the affected stack. Check whether its spoilage timer is running or its hit points are dropping. Food can freeze outdoors and still deteriorate from exposure. Move exposed stacks indoors or onto a shelf. More cooling will do nothing for lost hit points.</p><p>If the stack is rotting, hover over its tile to read the room temperature. At 5°C, rot advances at half the normal rate. Six hours there use up about three hours of ordinary shelf life. At 0°C or below, the timer stops. Freezing preserves the time remaining, so use the oldest stack first.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Match the symptom to the first repair",
+          "body": "<p>In unmodded RimWorld 1.7, select the cooler while the room is warm. Compare its target to the actual room temperature and look at its power use.</p><table><thead><tr><th scope=\"col\">What you see</th><th scope=\"col\">First check</th></tr></thead><tbody><tr><th scope=\"row\">No power</th><td>Inspect Grid Excess/Stored on the cooler’s own circuit. A full battery across an open switch cannot supply it.</td></tr><tr><th scope=\"row\">20 W in a warm room</th><td>Check for the default 21°C target. If the target is already below freezing, clear any impassable structure on the blue or red tile. Look for trapped exhaust.</td></tr><tr><th scope=\"row\">200 W, no cooling</th><td>Confirm blue points inside and red vents outdoors. Check for a missing wall or roof tile and an open vent into a heated room.</td></tr><tr><th scope=\"row\">Frozen overnight, warm by lunch</th><td>Compare a quiet afternoon with a busy one at similar outdoor temperatures. Watch the doors during cooking and hauling.</td></tr></tbody></table><p>A wood-fueled passive cooler bottoms out around 17°C. Use one for a living area. A freezer needs a powered cooler or sufficiently cold weather.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Double walls",
-            "Airlocks",
-            "Coolers",
-            "Shelves",
-            "Butcher flow"
-          ]
+          "h": "Separate traffic from inadequate cooling",
+          "body": "<p>For a short check, pause bulk hauling into the room after the current deliveries finish. Keep meals accessible and let the doors close. Watch the temperature trend with the cooler active. If it drops again, remove shortcuts through the room, turn off Hold open and check for a dropped item in the doorway. Add a second door with one walkable tile between them if traffic is unavoidable.</p><p>If the temperature still stalls above freezing, inspect the hot side again. A new roof over a previously open exhaust shaft can turn it into a tiny oven. Once the exhaust is clear, add a second wall layer along the warmest exposed sides. Leave the exhaust open. A third wall layer brings no further insulation benefit.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Pay for a second cooler only when it helps",
+          "body": "<p>If the sealed room still cannot freeze its contents through the afternoon, check that the grid can supply <strong>400 W</strong> for two active units. Fit the second cooler during the coolest part of the day. Opening the wall to outdoors can instantly warm the room.</p><p>Try −5°C on the first and −3°C on the second. Around −4°C the first should work while the second idles, drawing 220 W together. Above −3°C both should work. Below −5°C the pair should idle at 40 W. Lowering an already active unit’s target cannot make it pump heat any faster.</p><p>If the room reaches its target but the batteries still empty at night, measure the <a href=\"/power/power-grid-design\">overnight power deficit</a> before changing the freezer again.</p>"
         }
       ],
       "related": [
         {
-          "label": "Double walls",
-          "href": "/guides"
+          "label": "Copy the 5×5 airlock layout",
+          "href": "/base-building/freezer-design"
         },
         {
-          "label": "Airlocks",
-          "href": "/guides"
+          "label": "Plan overnight battery capacity",
+          "href": "/power/power-grid-design"
         },
         {
-          "label": "Coolers",
-          "href": "/guides"
+          "label": "Estimate food reserves",
+          "href": "/farming/winter-food-calculator"
+        },
+        {
+          "label": "Save food during an outage",
+          "href": "/farming/food-preservation"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded game",
+      "references": [
+        {
+          "label": "Ludeon Studios · RimWorld 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Cooler power states and obstructions · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Cooler"
+        },
+        {
+          "label": "Temperature and spoilage rates · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Temperature"
+        },
+        {
+          "label": "Rot and deterioration · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Food"
+        },
+        {
+          "label": "Airlock spacing · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Door"
+        },
+        {
+          "label": "Grid inspection · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Power"
+        },
+        {
+          "label": "Isolating a battery · RimWorld Wiki",
+          "url": "https://rimworldwiki.com/wiki/Power_switch"
+        }
       ]
     },
     {
@@ -6175,6 +6347,79 @@
           "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
         }
       ]
+    },
+    {
+      "category": "farming",
+      "id": "winter-food-calculator",
+      "title": "Winter Food Calculator",
+      "summary": "Do you have enough food to reach the next harvest? Count ready meals and raw food to find your shortfall, then compare the fields that could close it.",
+      "facts": [
+        "Simple meals only",
+        "10 raw units per meal",
+        "2 meals per adult per day is an estimate",
+        "Animal feed excluded"
+      ],
+      "sections": [
+        {
+          "h": "Count days until food reaches storage",
+          "body": "<p>Use the time until a crop is harvested and hauled. The first day of spring may still be too cold to sow. If you expect 15 more days of winter and then 6 days to harvest rice, enter 21 days. Add a reserve for a delayed sowing, a cold snap or an injured grower.</p><p>Count everyone eating from these stocks, including prisoners. Divert any grain promised to a <a href=\"/farming/animal-farming/\">winter pen</a> before entering the remainder. If a caravan will leave with 20 of your 60 meals, enter 40.</p>"
+        },
+        {
+          "h": "How five people can run short with 800 rice",
+          "body": "<p>Five people eating two meals each for 15 days plus three spare days need <strong>180 meals</strong>. Forty cooked meals last four days. Another 800 rice can become 80 simple meals, giving the colony 12 days in total. The missing six days cost 60 simple meals, or 600 more rice.</p><p>The stove still has to make 140 meals over the whole period. Only 80 can be made from today's rice. Keep enough meals ready to get through a work interruption and check <a href=\"/farming/food-preservation/\">spoilage</a> before cooking the rest.</p>"
+        },
+        {
+          "h": "Can a single field close the gap in time?",
+          "body": "<table><thead><tr><th scope=\"col\">Crop</th><th scope=\"col\">Units per tile</th><th scope=\"col\">Approx. days to grow</th><th scope=\"col\">Tiles for 600 units</th></tr></thead><tbody><tr><th scope=\"row\">Rice</th><td>6</td><td>5.54</td><td>100</td></tr><tr><th scope=\"row\">Potato</th><td>11</td><td>10.71</td><td>55</td></tr><tr><th scope=\"row\">Corn</th><td>22</td><td>20.86</td><td>28</td></tr></tbody></table><p>These are alternatives at full yield on ordinary soil, with good light and temperature, including plant rest. They leave out work time and losses. With 12 days of food and a suitable growing window starting now, rice gives the widest margin. Corn needs less space but arrives too late. If the ground is already frozen, secure food by trade or hunting before relying on a future field.</p><p>For a different harvest yield, divide the missing units by your actual units per plant and round up. See <a href=\"/farming/soil-fertility/\">soil effects</a> and the <a href=\"/farming/crop-guide/\">crop guide</a> for field choices.</p>"
+        },
+        {
+          "h": "What the estimate includes",
+          "body": "<p>A typical adult needs about 1.6 nutrition a day. A simple meal provides 0.9, and eating before the hunger bar empties can waste some. Start with two meals per day, or enter your observed average to the nearest tenth. For example, 36 meals eaten by four people in five days means 36 ÷ 4 ÷ 5 = 1.8.</p><p>We round the total meal target up once. Each simple meal consumes 0.5 nutrition, or ten eligible units worth 0.05 each. We count only whole cookable meals toward coverage and credit any leftover raw units against the shopping list. Days of food round down to tenths.</p><p>This assumes a working kitchen, safe storage, no losses and unrestricted ingredients. Leave out hay, pemmican, future harvests and food earmarked for other recipes. <a href=\"/farming/food-types/\">Nutrient paste and fine meals</a> use different ingredient rules. The calculator runs in your browser.</p>"
+        }
+      ],
+      "related": [
+        {
+          "label": "Plan your first harvest",
+          "href": "/farming/crop-guide"
+        },
+        {
+          "label": "Choose a cooking bill",
+          "href": "/farming/food-types"
+        },
+        {
+          "label": "Build a freezer",
+          "href": "/base-building/freezer-design"
+        },
+        {
+          "label": "Survive a tundra winter",
+          "href": "/biomes/tundra"
+        }
+      ],
+      "references": [
+        {
+          "label": "RimWorld Wiki · Food and adult hunger",
+          "url": "https://rimworldwiki.com/wiki/Food"
+        },
+        {
+          "label": "RimWorld Wiki · Simple meal ingredients and nutrition",
+          "url": "https://rimworldwiki.com/wiki/Simple_meal"
+        },
+        {
+          "label": "RimWorld Wiki · Rice yield and growth",
+          "url": "https://rimworldwiki.com/wiki/Rice_plant"
+        },
+        {
+          "label": "RimWorld Wiki · Potato yield and growth",
+          "url": "https://rimworldwiki.com/wiki/Potato_plant"
+        },
+        {
+          "label": "RimWorld Wiki · Corn yield and growth",
+          "url": "https://rimworldwiki.com/wiki/Corn_plant"
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "datePublished": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded simple meals and outdoor crops"
     }
   ]
 });

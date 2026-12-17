@@ -62,8 +62,12 @@ function escAttr(s) {
 function escText(s) {
   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
-function renderMain(route) {
+function renderMain(route, memoRoute = route) {
   CURRENT = route;
+  // Preserve existing memos across editorial rebuilds. New routes use a stable hash.
+  const file = memoRoute === '/404' ? path.join(ROOT, '404.html') : outPath(memoRoute);
+  const prior = fs.existsSync(file) && fs.readFileSync(file, 'utf8').match(/<div class="storyteller-note"><span>Storyteller Memo<\/span><p>([^<]*)<\/p>/);
+  window.__savedTip = prior && D.tips.find(t => escText(t) === prior[1]);
   delete require.cache[APP];
   els.main._html = '';
   els.leftNav._html = '';
@@ -95,12 +99,18 @@ function buildPage(template, route) {
   if (route === '/') {
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
   }
-  if (M.routeInfo(route).kind === 'info') {
+  const planner = route === '/farming/winter-food-calculator';
+  if (planner) {
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/winter-food.css" />\n    <script defer src="/js/winter-food.js"></script>\n  </head>');
+  }
+  if (planner || M.routeInfo(route).kind === 'info') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   html = html.replace(/<!-- rww:head -->[\s\S]*?<!-- \/rww:head -->/, '<!-- rww:head -->\n' + headBlock(route) + '\n    <!-- /rww:head -->');
   html = html.replace(/<script type="application\/ld\+json" id="rww-jsonld">[\s\S]*?<\/script>/, '<script type="application/ld+json" id="rww-jsonld">' + JSON.stringify(M.jsonLdFor(route)) + '</script>');
-  return normalizeInternalLinks(applyChrome(html, renderMain(route)));
+  html = applyChrome(html, renderMain(route));
+  if (planner) html = html.replace('{{winterPlanner}}', readPartial('winter-food'));
+  return normalizeInternalLinks(html);
 }
 function buildStaticTemplate(template, chrome) {
   return normalizeInternalLinks(applyChrome(template, chrome));
@@ -136,8 +146,13 @@ function outPath(route) {
 function writeSitemap(allRoutes) {
   const urls = allRoutes.map((r) => {
     const loc = D.site.baseUrl + (r === '/' ? '/' : r);
+    const info = M.routeInfo(r);
+    const dates = info.kind === 'category'
+      ? D.pages.filter(p => p.category === info.category.id).map(p => p.lastUpdated)
+      : [info.page?.lastUpdated, r === '/' ? D.site.homeUpdated : null];
+    const modified = [D.site.lastUpdated, ...dates.filter(Boolean)].sort().pop();
     const depth = r.split('/').filter(Boolean).length;
-    return `  <url><loc>${loc}</loc><lastmod>${M.routeInfo(r).page?.lastUpdated || D.site.lastUpdated}</lastmod><changefreq>${r === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r === '/' ? '1.0' : (depth === 1 ? '0.8' : '0.7')}</priority></url>`;
+    return `  <url><loc>${loc}</loc><lastmod>${modified}</lastmod><changefreq>${r === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r === '/' ? '1.0' : (depth === 1 ? '0.8' : '0.7')}</priority></url>`;
   }).join('\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`, 'utf8');
 }
@@ -150,7 +165,7 @@ function run() {
     fs.writeFileSync(file, buildPage(template, route), 'utf8');
   });
   const notFoundTemplate = fs.readFileSync(path.join(TEMPLATE_DIR, '404.html'), 'utf8');
-  fs.writeFileSync(path.join(ROOT, '404.html'), buildStaticTemplate(notFoundTemplate, renderMain('/')), 'utf8');
+  fs.writeFileSync(path.join(ROOT, '404.html'), buildStaticTemplate(notFoundTemplate, renderMain('/', '/404')), 'utf8');
   writeSitemap(allRoutes);
   console.log('Static prerender complete: ' + allRoutes.length + ' HTML files generated.');
 }

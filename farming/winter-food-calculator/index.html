@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- rww:head -->
+    <title>Winter Food Calculator | RimWorld Wiki</title>
+    <meta name="description" content="Do you have enough food to reach the next harvest? Count ready meals and raw food to find your shortfall, then compare the fields that could close it." />
+    <meta name="keywords" content="RimWorld winter food calculator, RimWorld farming &amp; food, RimWorld wiki" />
+    <link rel="canonical" href="https://rimworld.gamewikihub.com/farming/winter-food-calculator" />
+    <meta property="og:site_name" content="RimWorld Wiki" />
+    <meta property="og:title" content="Winter Food Calculator | RimWorld Wiki" />
+    <meta property="og:description" content="Do you have enough food to reach the next harvest? Count ready meals and raw food to find your shortfall, then compare the fields that could close it." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://rimworld.gamewikihub.com/farming/winter-food-calculator" />
+    <meta property="og:image" content="https://rimworld.gamewikihub.com/assets/images/hero/homepage-hero.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Winter Food Calculator | RimWorld Wiki" />
+    <meta name="twitter:description" content="Do you have enough food to reach the next harvest? Count ready meals and raw food to find your shortfall, then compare the fields that could close it." />
+    <meta name="twitter:image" content="https://rimworld.gamewikihub.com/assets/images/hero/homepage-hero.svg" />
+    <!-- /rww:head -->
+    <script type="application/ld+json" id="rww-jsonld">{"@context":"https://schema.org","@type":"Article","headline":"Winter Food Calculator","description":"Do you have enough food to reach the next harvest? Count ready meals and raw food to find your shortfall, then compare the fields that could close it.","image":"https://rimworld.gamewikihub.com/assets/images/hero/homepage-hero.svg","url":"https://rimworld.gamewikihub.com/farming/winter-food-calculator","datePublished":"2026-12-17","dateModified":"2026-12-17","author":{"@type":"Organization","name":"RimWorld Wiki"},"publisher":{"@type":"Organization","name":"RimWorld Wiki","url":"https://rimworld.gamewikihub.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://rimworld.gamewikihub.com/farming/winter-food-calculator"}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <noscript><style>body.is-loading #main > :not(.main-loading-buffer){visibility:visible}.main-loading-buffer{display:none!important}</style></noscript>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23151515'/%3E%3Crect x='16' y='16' width='68' height='68' fill='%23282927' stroke='%23d07a2c' stroke-width='6'/%3E%3Cpath d='M28 42h44M42 28v44M28 58h44' stroke='%23c2a36d' stroke-width='5' stroke-linecap='square'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%236d9ab0'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/css/winter-food.css" />
+    <script defer src="/js/winter-food.js"></script>
+  </head>
+  <body class="is-loading">
+    <header class="site">
+  <a class="logo" href="/">
+    <span class="logo-mark">RW</span>
+    <span class="logo-text">RIMWORLD<small>unofficial colony survival archive</small></span>
+  </a>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search raids, traits, freezer, mods..." autocomplete="off" aria-label="Search the wiki" />
+    <div class="search-results" id="searchResults"></div>
+  </div>
+  <nav class="top" aria-label="Primary">
+    <a href="/getting-started/">Getting Started</a>
+    <a href="/colonists/">Colonists</a>
+    <a href="/base-building/">Base Building</a>
+    <a href="/combat/">Combat</a>
+    <a href="/research/">Research</a>
+    <a href="/power/">Power</a>
+    <a href="/farming/">Farming</a>
+    <a href="/medical/">Medical</a>
+    <a href="/dlc/">DLC</a>
+    <a href="/mods/">Mods</a>
+    <a class="network-link" href="https://gamewikihub.com/" target="_blank" rel="noopener noreferrer">GameWikiHub</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+</header>
+<div class="status-bar" aria-hidden="true">
+  <span>COLONY STATUS: LOW FOOD - RAID EXPECTED - FREEZER ONLINE - STORYTELLER WATCHING</span>
+  <span>COLONY STATUS: LOW FOOD - RAID EXPECTED - FREEZER ONLINE - STORYTELLER WATCHING</span>
+</div>
+
+    <div class="layout">
+      <aside class="left" id="leftNav"><div class="panel-title">Architect Menu</div><a class="architect-row" href="/getting-started/" data-r="/getting-started"><span>01</span><b>Getting Started</b></a><a class="architect-row" href="/colonists/" data-r="/colonists"><span>02</span><b>Colonists</b></a><a class="architect-row" href="/base-building/" data-r="/base-building"><span>03</span><b>Base Building</b></a><a class="architect-row" href="/combat/" data-r="/combat"><span>04</span><b>Combat</b></a><a class="architect-row" href="/research/" data-r="/research"><span>05</span><b>Research</b></a><a class="architect-row" href="/power/" data-r="/power"><span>06</span><b>Power</b></a><a class="architect-row" href="/farming/" data-r="/farming"><span>07</span><b>Farming &amp; Food</b></a><a class="architect-row" href="/medical/" data-r="/medical"><span>08</span><b>Medical</b></a><a class="architect-row" href="/biomes/" data-r="/biomes"><span>09</span><b>Biomes</b></a><a class="architect-row" href="/factions/" data-r="/factions"><span>10</span><b>Factions</b></a><a class="architect-row" href="/storyteller-ai/" data-r="/storyteller-ai"><span>11</span><b>Storyteller AI</b></a><a class="architect-row" href="/dlc/" data-r="/dlc"><span>12</span><b>DLC</b></a><a class="architect-row" href="/mods/" data-r="/mods"><span>13</span><b>Mods</b></a><a class="architect-row" href="/guides/" data-r="/guides"><span>14</span><b>Guides</b></a><a class="architect-row" href="/updates/" data-r="/updates"><span>15</span><b>Updates</b></a><div class="panel-title compact">Comms</div><a class="architect-row" href="/about/" data-r="/about"><span>AB</span><b>About</b></a><a class="architect-row" href="/privacy-policy/" data-r="/privacy-policy"><span>PP</span><b>Privacy</b></a><a class="architect-row" href="/contact/" data-r="/contact"><span>CT</span><b>Contact</b></a></aside>
+
+      <main id="main">
+        <div class="main-loading-buffer" id="mainLoadingBuffer" role="status" aria-live="polite">
+          <div class="loading-terminal">
+            <span class="loading-kicker">Colony systems check</span>
+            <b>Loading RimWorld archive</b>
+            <div class="loading-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <small>Architect menu online - storyteller feed syncing - records unpacking</small>
+          </div>
+        </div>
+        <article class="colony-page"><header class="page-command"><div><div class="breadcrumb"><a href="/farming/">Farming &amp; Food</a> / Winter Food Calculator</div><h1>Winter Food Calculator</h1><p>Do you have enough food to reach the next harvest? Count ready meals and raw food to find your shortfall, then compare the fields that could close it.</p></div></header><section class="winter-planner" aria-label="Winter food planner">
+  <form id="winter-plan" hidden>
+    <header><h2>Colony supplies</h2><button type="reset">Reset example</button></header>
+    <div class="winter-fields">
+      <label>People to feed<input name="people" type="number" value="5" required min="1" max="1000" step="1"></label>
+      <label>Meals per person per day<input name="rate" type="number" value="2" required min="0.1" max="10" step="0.1"></label>
+      <label>Days to next harvest<input name="days" type="number" value="15" required min="0" max="600" step="1"></label>
+      <label>Extra days in reserve<input name="buffer" type="number" value="3" required min="0" max="600" step="1"></label>
+      <label>Ready meals<input name="ready" type="number" value="40" required min="0" max="10000000" step="1"></label>
+      <label>Raw ingredients (units)<input name="raw" type="number" value="800" required min="0" max="100000000" step="1"></label>
+    </div>
+    <p>Count rice, corn, potatoes or ordinary meat you can cook. Exclude food reserved for animals and meals already counted above.</p>
+    <p id="winter-error" role="alert" hidden></p>
+  </form>
+  <section id="winter-results" role="status" aria-label="Estimated supplies" aria-atomic="true" hidden>
+    <h2 id="winter-status"></h2>
+    <p id="winter-days"></p>
+    <div class="winter-track" aria-hidden="true"><span id="winter-ready"></span><span id="winter-cook"></span></div>
+    <div class="winter-legend"><span id="winter-stock"></span><span id="winter-potential"></span></div>
+    <dl><div><dt>Target meals</dt><dd id="winter-target"></dd></div><div><dt>Meals short</dt><dd id="winter-gap"></dd></div><div><dt>Raw units needed</dt><dd id="winter-buy"></dd></div></dl>
+    <p id="winter-action"></p>
+    <div id="winter-crops">
+      <h3>One harvest to fill the gap</h3>
+      <ul><li>Rice <b id="winter-rice"></b></li><li>Potatoes <b id="winter-potatoes"></b></li><li>Corn <b id="winter-corn"></b></li></ul>
+      <p>Pick one crop. Each estimate assumes a full harvest before you run out. Check the growing window below.</p>
+    </div>
+  </section>
+  <noscript>Use the worked example below to plan on paper, or turn on JavaScript to change the numbers.</noscript>
+</section>
+<div class="article-layout"><div><section class="colony-section"><h3><span>01</span>Count days until food reaches storage</h3><p>Use the time until a crop is harvested and hauled. The first day of spring may still be too cold to sow. If you expect 15 more days of winter and then 6 days to harvest rice, enter 21 days. Add a reserve for a delayed sowing, a cold snap or an injured grower.</p><p>Count everyone eating from these stocks, including prisoners. Divert any grain promised to a <a href="/farming/animal-farming/">winter pen</a> before entering the remainder. If a caravan will leave with 20 of your 60 meals, enter 40.</p></section><section class="colony-section"><h3><span>02</span>How five people can run short with 800 rice</h3><p>Five people eating two meals each for 15 days plus three spare days need <strong>180 meals</strong>. Forty cooked meals last four days. Another 800 rice can become 80 simple meals, giving the colony 12 days in total. The missing six days cost 60 simple meals, or 600 more rice.</p><p>The stove still has to make 140 meals over the whole period. Only 80 can be made from today's rice. Keep enough meals ready to get through a work interruption and check <a href="/farming/food-preservation/">spoilage</a> before cooking the rest.</p></section><section class="colony-section"><h3><span>03</span>Can a single field close the gap in time?</h3><table><thead><tr><th scope="col">Crop</th><th scope="col">Units per tile</th><th scope="col">Approx. days to grow</th><th scope="col">Tiles for 600 units</th></tr></thead><tbody><tr><th scope="row">Rice</th><td>6</td><td>5.54</td><td>100</td></tr><tr><th scope="row">Potato</th><td>11</td><td>10.71</td><td>55</td></tr><tr><th scope="row">Corn</th><td>22</td><td>20.86</td><td>28</td></tr></tbody></table><p>These are alternatives at full yield on ordinary soil, with good light and temperature, including plant rest. They leave out work time and losses. With 12 days of food and a suitable growing window starting now, rice gives the widest margin. Corn needs less space but arrives too late. If the ground is already frozen, secure food by trade or hunting before relying on a future field.</p><p>For a different harvest yield, divide the missing units by your actual units per plant and round up. See <a href="/farming/soil-fertility/">soil effects</a> and the <a href="/farming/crop-guide/">crop guide</a> for field choices.</p></section><section class="colony-section"><h3><span>04</span>What the estimate includes</h3><p>A typical adult needs about 1.6 nutrition a day. A simple meal provides 0.9, and eating before the hunger bar empties can waste some. Start with two meals per day, or enter your observed average to the nearest tenth. For example, 36 meals eaten by four people in five days means 36 ÷ 4 ÷ 5 = 1.8.</p><p>We round the total meal target up once. Each simple meal consumes 0.5 nutrition, or ten eligible units worth 0.05 each. We count only whole cookable meals toward coverage and credit any leftover raw units against the shopping list. Days of food round down to tenths.</p><p>This assumes a working kitchen, safe storage, no losses and unrestricted ingredients. Leave out hay, pemmican, future harvests and food earmarked for other recipes. <a href="/farming/food-types/">Nutrient paste and fine meals</a> use different ingredient rules. The calculator runs in your browser.</p></section><div class="related-orders"><a href="/farming/crop-guide/">Plan your first harvest</a><a href="/farming/food-types/">Choose a cooking bill</a><a href="/base-building/freezer-design/">Build a freezer</a><a href="/biomes/tundra/">Survive a tundra winter</a><a href="/farming/soil-fertility/">Which Crops Deserve Your Rich Soil?</a></div><aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>RimWorld 1.7 · Unmodded simple meals and outdoor crops</span><span>Updated <time datetime="2026-12-17">2026-12-17</time></span></div><ul><li><a href="https://rimworldwiki.com/wiki/Food">RimWorld Wiki · Food and adult hunger</a></li><li><a href="https://rimworldwiki.com/wiki/Simple_meal">RimWorld Wiki · Simple meal ingredients and nutrition</a></li><li><a href="https://rimworldwiki.com/wiki/Rice_plant">RimWorld Wiki · Rice yield and growth</a></li><li><a href="https://rimworldwiki.com/wiki/Potato_plant">RimWorld Wiki · Potato yield and growth</a></li><li><a href="https://rimworldwiki.com/wiki/Corn_plant">RimWorld Wiki · Corn yield and growth</a></li></ul><a href="/contact/">Report a correction</a></aside></div><aside class="article-rail"><div class="work-priority"><b>Quick Facts</b><div><span>01</span>Simple meals only</div><div><span>02</span>10 raw units per meal</div><div><span>03</span>2 meals per adult per day is an estimate</div><div><span>04</span>Animal feed excluded</div></div><div class="inspection-panel"><b>Inspection</b><a href="/farming/">Category: Farming &amp; Food</a><a href="/farming/crop-guide/">Plan your first harvest</a><a href="/farming/food-types/">Choose a cooking bill</a><a href="/base-building/freezer-design/">Build a freezer</a><a href="/biomes/tundra/">Survive a tundra winter</a><a href="/farming/soil-fertility/">Which Crops Deserve Your Rich Soil?</a></div></aside></div></article>
+      </main>
+      <aside class="right" id="rightNav"><div class="panel-title">Alerts</div><div class="alert-card red">Major threat: raid scaling follows colony wealth.</div><div class="alert-card orange">Low food: freezer planning recommended.</div><div class="alert-card blue">Medical: sterile hospital improves outcomes.</div><div class="panel-title compact">Popular Orders</div><a href="/getting-started/beginner-guide/">Beginner Guide</a><a href="/base-building/freezer-design/">Freezer Design</a><a href="/base-building/killboxes/">Killbox Guide</a><a href="/getting-started/wealth-management/">Wealth Management</a><a href="/dlc/best-dlc-purchase-order/">Best DLC Order</a><div class="storyteller-note"><span>Storyteller Memo</span><p>Wealth is raid difficulty wearing a nicer hat.</p></div></aside>
+
+    </div>
+    <footer class="site">
+  <p class="footer-tagline">A colony survives by systems, not hope.</p>
+  <nav class="footer-links" aria-label="External resources">
+    <a href="https://rimworldgame.com/" target="_blank" rel="noopener noreferrer">Official Site</a>
+    <a href="https://store.steampowered.com/app/294100/RimWorld/" target="_blank" rel="noopener noreferrer">Steam</a>
+    <a href="https://rimworldwiki.com/" target="_blank" rel="noopener noreferrer">Community Wiki</a>
+    <a href="/updates/">Updates</a>
+  </nav>
+  <nav class="footer-links" aria-label="Site information">
+    <a href="/about/">About</a>
+    <a href="/privacy-policy/">Privacy Policy</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <p>Unofficial fan wiki. RimWorld is owned by Ludeon Studios. GameWikiHub &copy; 2026.</p>
+</footer>
+
+    <script src="/js/data.js"></script>
+    <script src="/js/meta.js"></script>
+    <script src="/js/app.js"></script>
+  </body>
+</html>

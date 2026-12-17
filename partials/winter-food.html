@@ -1,0 +1,29 @@
+<section class="winter-planner" aria-label="Winter food planner">
+  <form id="winter-plan" hidden>
+    <header><h2>Colony supplies</h2><button type="reset">Reset example</button></header>
+    <div class="winter-fields">
+      <label>People to feed<input name="people" type="number" value="5" required min="1" max="1000" step="1"></label>
+      <label>Meals per person per day<input name="rate" type="number" value="2" required min="0.1" max="10" step="0.1"></label>
+      <label>Days to next harvest<input name="days" type="number" value="15" required min="0" max="600" step="1"></label>
+      <label>Extra days in reserve<input name="buffer" type="number" value="3" required min="0" max="600" step="1"></label>
+      <label>Ready meals<input name="ready" type="number" value="40" required min="0" max="10000000" step="1"></label>
+      <label>Raw ingredients (units)<input name="raw" type="number" value="800" required min="0" max="100000000" step="1"></label>
+    </div>
+    <p>Count rice, corn, potatoes or ordinary meat you can cook. Exclude food reserved for animals and meals already counted above.</p>
+    <p id="winter-error" role="alert" hidden></p>
+  </form>
+  <section id="winter-results" role="status" aria-label="Estimated supplies" aria-atomic="true" hidden>
+    <h2 id="winter-status"></h2>
+    <p id="winter-days"></p>
+    <div class="winter-track" aria-hidden="true"><span id="winter-ready"></span><span id="winter-cook"></span></div>
+    <div class="winter-legend"><span id="winter-stock"></span><span id="winter-potential"></span></div>
+    <dl><div><dt>Target meals</dt><dd id="winter-target"></dd></div><div><dt>Meals short</dt><dd id="winter-gap"></dd></div><div><dt>Raw units needed</dt><dd id="winter-buy"></dd></div></dl>
+    <p id="winter-action"></p>
+    <div id="winter-crops">
+      <h3>One harvest to fill the gap</h3>
+      <ul><li>Rice <b id="winter-rice"></b></li><li>Potatoes <b id="winter-potatoes"></b></li><li>Corn <b id="winter-corn"></b></li></ul>
+      <p>Pick one crop. Each estimate assumes a full harvest before you run out. Check the growing window below.</p>
+    </div>
+  </section>
+  <noscript>Use the worked example below to plan on paper, or turn on JavaScript to change the numbers.</noscript>
+</section>

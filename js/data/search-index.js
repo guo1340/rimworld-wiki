@@ -107,10 +107,10 @@
       "tags": "Scenarios decide starting pressure, tech level, pawn count and how quickly mistakes become fatal. Crashlanded Tribal Rich Explorer Naked Brutality Custom scenario Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "First Week Survival",
+      "title": "Crashlanded Survival Guide for the First Seven Days",
       "sub": "Getting Started",
       "href": "/getting-started/first-week-survival",
-      "tags": "The first week is about building a stable loop before comfort becomes a distraction. Food Bedrooms Freezer Batteries Early defense Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Give three survivors jobs, ration the starting meals and get the first rice harvest into storage. Includes a fallback if the crop will arrive late. 3 survivors Temperate forest 50 starting meals 8×8 first field 12-meal cooking target Pause at the landing site Day 1 · Assign three jobs Days 2–3 · Work out the food deadline Days 4–5 · Rehearse the first meal Days 6–7 · Let the harvest decide what comes next"
     },
     {
       "title": "Wealth Management",
@@ -173,10 +173,10 @@
       "tags": "Bedrooms are mood infrastructure disguised as small rooms. Size Beauty Impressiveness Furniture Expectations Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "Freezer Design Guide",
+      "title": "How to Build a 5×5 Freezer with an Airlock",
       "sub": "Base Building",
       "href": "/base-building/freezer-design",
-      "tags": "A freezer is the difference between a harvest and a pile of rot. Double walls Coolers Airlocks Butcher flow Power backup Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Fit a cold room, sixteen food storage tiles and a two-door entrance into a 7×9 footprint. Use the plan to count materials and leave room for an upgrade. 5×5 cold room 7×9 footprint 26 wall tiles 2 doors 1 cooler to start Choose the kitchen wall first A plan you can count tile by tile Gather materials and seal the room Make the nearest food the easiest to reach Check the room before moving the harvest"
     },
     {
       "title": "Hospital Design",
@@ -305,40 +305,46 @@
       "tags": "Chemfuel is portable power, mortar supply and a fire hazard in one resource. Generators Boomalopes Refining Storage Fire risk Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "Power Grid Design",
+      "title": "Power Grid Design for Overnight Outages",
       "sub": "Power",
       "href": "/power/power-grid-design",
-      "tags": "A good grid isolates failure and keeps critical systems running. Battery rooms Hidden conduits Switches Backup generators Freezer priority Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Work out how long one battery will last, isolate a workshop with a switch and find out why a colony with plenty of power at noon goes dark by morning. 600 Wd per battery 50% charge efficiency 5 Wd lost daily 6-tile appliance reach Read the circuit that goes dark Can one battery bridge ten hours? Check whether tomorrow can refill it Give the workshop a real off switch Keep a fuel option for a bad forecast"
     },
     {
-      "title": "Crop Guide",
+      "title": "Winter Food Calculator",
+      "sub": "Farming & Food",
+      "href": "/farming/winter-food-calculator",
+      "tags": "winter supplies calories meal planner Do you have enough food to reach the next harvest? Count ready meals and raw food to find your shortfall, then compare the fields that could close it. Simple meals only 10 raw units per meal 2 meals per adult per day is an estimate Animal feed excluded"
+    },
+    {
+      "title": "Rice, Potatoes or Corn? Planning Your First Harvest",
       "sub": "Farming & Food",
       "href": "/farming/crop-guide",
-      "tags": "Crop choice controls food timing, medicine, drugs and labor demand. Rice Corn Potatoes Healroot Psychoid Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Use your pantry and the remaining growing season to choose a crop. A three-person example shows why a field large enough for summer can still leave you hungry next week. Rice · first harvest Potatoes · stony soil Corn · fewer jobs Allow time to haul How long can you wait for food? What one planting buys you Size the first rice field for three adults Switch part of the field to corn Keep one field working if blight hits"
     },
     {
-      "title": "Soil Fertility",
+      "title": "Which Crops Deserve Your Rich Soil?",
       "sub": "Farming & Food",
       "href": "/farming/soil-fertility",
-      "tags": "Soil fertility decides whether a field is efficient or just large. Rich soil Hydroponics Grow zones Climate Labor Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "A patch of stony ground and a strip of rich soil can support very different planting plans. Compare what the same 48 tiles can produce before the weather changes. Stony soil · 70% Ordinary soil · 100% Rich soil · 140% Hydroponics · 280% Draw the zone around the soil Why 140% soil helps rice more A 48-tile field with 14 good days left When a rich field still grows slowly"
     },
     {
-      "title": "Animal Farming",
+      "title": "How Many Animals Can Your Pen Feed?",
       "sub": "Farming & Food",
       "href": "/farming/animal-farming",
-      "tags": "Animals are food, wool, hauling, caravan power and sometimes a hay-eating mistake. Muffalo Alpaca Chickens Cows Pens Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Use the pen marker to spot a grazing shortfall, calculate hay for winter and decide whether another cow is worth feeding. Check pen consumption 1 hay · 0.05 nutrition 1 haygrass · 18 hay Budget for newborns Start with a pen your handler can use Read the pen before buying another animal Feed two adult cows through 15 days without grazing How much milk will reach the kitchen?"
     },
     {
-      "title": "Food Types",
+      "title": "Simple Meals, Fine Meals or Nutrient Paste?",
       "sub": "Farming & Food",
       "href": "/farming/food-types",
-      "tags": "Meal type affects mood, labor, ingredients and emergency stability. Simple meals Fine meals Lavish meals Nutrient paste Packaged meals Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Choose a kitchen plan from what is actually in your stockpile. With 90 rice and 30 meat, a small change to the cooking order can buy six fine meals at the same total food cost. Simple · 10 units Fine · 5 + 5 units Paste · 6 units Each gives 0.9 nutrition What a serving costs Turn 90 rice and 30 meat into 12 meals Set up the two bills without overcooking When switching to paste buys time"
     },
     {
-      "title": "Food Preservation",
+      "title": "What to Save First When the Freezer Fails",
       "sub": "Farming & Food",
       "href": "/farming/food-preservation",
-      "tags": "Food preservation is freezer design, meal planning and caravan preparation. Freezer management Shelves Caravan food Pemmican Power backup Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Use the remaining spoilage timers to decide what to cook, what to move and what can stay on a shelf while you restore power. Meat · 2 days Simple meal · 4 days Rice · 40 days Corn · 60 days Pause and inspect the stacks Two different ways to lose dinner No power, 60 meat and 120 rice Build a reserve that survives the next outage"
     },
     {
       "title": "Disease Guide",
@@ -395,10 +401,10 @@
       "tags": "Jungle gives growth and disease in equal measure. Disease Fertility Animals Heat Vegetation Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "Tundra",
+      "title": "Tundra Survival from Landing to the First Thaw",
       "sub": "Biomes",
       "href": "/biomes/tundra",
-      "tags": "Tundra is a short-growing-season test of freezer and stockpile discipline. Cold Short seasons Wildlife Wood Warm clothing Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Pick a tundra tile, heat one room with scarce wood and calculate how much rice has to survive the gap between the last harvest and next spring’s crop. 0–20 growing days 10 wood/day per roofed fire 80 textiles per parka 2,900 W sun lamp Read the growing period before you land Spend wood on the first night Count days until food is back in storage Choose a smaller winter project"
     },
     {
       "title": "Empire",
@@ -545,10 +551,10 @@
       "tags": "Advanced killboxes handle sappers, breachers, mechs and fire better than simple corridors. Pathing Turret bait EMP Cover denial Fallback doors Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "Efficient Freezer Setups",
+      "title": "Why Your Freezer Won’t Stay Cold",
       "sub": "Guides",
       "href": "/guides/efficient-freezer-setups",
-      "tags": "Efficient freezers preserve food without draining the grid or slowing cooks. Double walls Airlocks Coolers Shelves Butcher flow Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Use the cooler’s wattage, the temperature of a food stack and the timing of each thaw to find blocked exhaust, poor insulation or a power shortage. Frozen at 0°C 200 W active 20 W idle Check both sides Start with the food that is going bad Match the symptom to the first repair Separate traffic from inadequate cooling Pay for a second cooler only when it helps"
     },
     {
       "title": "Mid-Game Survival Guide",

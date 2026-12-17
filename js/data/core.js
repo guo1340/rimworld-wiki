@@ -11,6 +11,7 @@
     "defaultDescription": "A practical RimWorld wiki for colonists, combat, research, raids, power grids, mods, biomes, DLC systems and advanced survival strategies.",
     "defaultOgImage": "/assets/images/hero/homepage-hero.svg",
     "lastUpdated": "2026-05-24",
+    "homeUpdated": "2026-12-17",
     "buildStatus": "Core + DLC strategy guidance; verify exact values against your installed version and mod list."
   },
   "sourceRegistry": {

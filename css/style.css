@@ -412,7 +412,7 @@ aside.right a {
   color: var(--text);
   font: 800 27px var(--font-head);
 }
-.colony-section h3 span { color: var(--orange); font-size: 15px; }
+.colony-section h3 span { flex: none; white-space: nowrap; color: var(--orange); font-size: 15px; }
 .colony-section p, .colony-section li { max-width: 82ch; color: #d8cfbf; }
 .task-grid {
   display: grid;
@@ -510,3 +510,34 @@ code { background: #111; border: 1px solid var(--line); color: var(--orange); pa
 .game-news strong { color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; }
 .game-news [data-gwh-news] { flex: 1 1 18rem; overflow-wrap: anywhere; }
 .game-news a, .source-notes a { text-decoration: underline; text-underline-offset: .2em; }
+.planner-link {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px;
+  margin: 16px 0; padding: 16px 18px; border: 1px solid var(--line2);
+  border-left: 4px solid var(--orange); background: linear-gradient(115deg, #322d25, #20211e);
+}
+.planner-link b { font: 700 24px var(--font-head); color: var(--text); }
+.planner-link span { flex: 1 1 14rem; color: var(--muted); }
+.planner-link strong { color: #f3af6d; }
+.planner-link:hover, .planner-link:focus-visible { border-color: var(--orange); }
+.article-layout > *, .article-rail > *, .work-priority div { min-width: 0; overflow-wrap: anywhere; }
+.colony-section a { text-decoration: underline; text-underline-offset: .2em; color: #e1bd82; }
+.colony-section ul, .colony-section ol { padding-left: 1.4em; }
+.colony-section li + li { margin-top: .55em; }
+.colony-section table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 1.45; }
+.colony-section caption { margin-bottom: .5em; text-align: left; color: var(--muted); }
+.colony-section th, .colony-section td {
+  border: 1px solid var(--line); padding: 9px; text-align: left; vertical-align: top;
+}
+.colony-section th { background: #181918; color: #ebc692; }
+.colony-section tr:nth-child(even) { background: #2b2a27; }
+.layout-plan {
+  overflow-x: auto; white-space: pre; background: #171b1d; color: #b9d8e8;
+  border: 1px solid #3b515f; padding: 14px; font: 16px/1.32 Consolas, monospace;
+}
+@media (max-width: 600px) {
+  .colony-page { padding: 12px; }
+  .page-command h1 { font-size: clamp(25px, 7.2vw, 32px); overflow-wrap: anywhere; }
+  .colony-section h3 { font-size: 23px; }
+  .colony-section th, .colony-section td { padding: 6px; }
+  .colony-section table { font-size: 13px; }
+}

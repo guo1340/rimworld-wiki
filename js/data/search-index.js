@@ -581,16 +581,16 @@
       "tags": "Weapon tiers change by target, range, armor and production quality. Assault rifle Charge rifle Sniper rifle Heavy SMG Melee weapons Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "Patch Notes",
+      "title": "Patch Notes for RimWorld 1.7 and 1.6",
       "sub": "Updates",
       "href": "/updates/patch-notes",
-      "tags": "Patch notes matter because balance, DLC systems and mod compatibility shift colony planning. Game updates DLC changes Bug fixes Mod impact Version checks Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Keep your colony when moving to 1.7, check yellow mod warnings and tell the new engine apart from changes to bridges in 1.6.4850. 1.7 release Waylith Engine 1.6 saves Mod warnings Heavy bridges"
     },
     {
-      "title": "Mod Compatibility Notes",
+      "title": "Checking a Modded Colony on RimWorld 1.7",
       "sub": "Updates",
       "href": "/updates/mod-compatibility",
-      "tags": "Compatibility notes prevent a modlist from becoming the true final boss. Load order Dependencies Performance DLC support Save safety Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Use a copy of your colony to distinguish a yellow version warning, a graphics issue and a reproducible mod conflict. 1.7 1.6 fallback Vulkan Mod order"
     },
     {
       "title": "About RimWorld Wiki",

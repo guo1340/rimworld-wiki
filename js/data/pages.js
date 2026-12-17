@@ -6084,147 +6084,96 @@
     {
       "category": "updates",
       "id": "patch-notes",
-      "title": "Patch Notes",
-      "summary": "Patch notes matter because balance, DLC systems and mod compatibility shift colony planning.",
+      "title": "Patch Notes for RimWorld 1.7 and 1.6",
+      "summary": "Keep your colony when moving to 1.7, check yellow mod warnings and tell the new engine apart from changes to bridges in 1.6.4850.",
       "facts": [
-        "Game updates",
-        "DLC changes",
-        "Bug fixes",
-        "Mod impact",
-        "Version checks"
+        "1.7 release",
+        "Waylith Engine",
+        "1.6 saves",
+        "Mod warnings",
+        "Heavy bridges"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Patch notes matter because balance, DLC systems and mod compatibility shift colony planning.</p>"
+          "h": "December 3, 2026 · 1.7 is available",
+          "body": "<p>You can bring an existing colony into the Waylith Engine. Ludeon says saves can move in both directions between 1.6 and 1.7. Its October announcement described an unstable build. The December release supersedes those testing instructions, so you can skip the old beta opt-in.</p><p><strong>Keep your first comparison simple.</strong> Save a separate copy, record the exact mod order and load that colony in 1.7. Check a job already in progress, a production bill and a modded building. Save to a new slot and reload. This catches problems that a successful trip to the main menu can hide.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "When the mod list turns yellow",
+          "body": "<p>A yellow entry can mean a mod still lists an older game version. Ludeon expects most mods to work. If your colony loads and the mod behaves normally, check the author’s update notes before removing it. Pulling a mod that supplies buildings or items can create a separate problem.</p><p>If the game itself will not start, look for a graphics compatibility message. Ludeon calls out older machines without Vulkan support and suggests staying on 1.6 in that case. Changing the mod order will not add graphics support.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Game updates",
-            "DLC changes",
-            "Bug fixes",
-            "Mod impact",
-            "Version checks"
-          ]
+          "h": "How to compare performance",
+          "body": "<p>Time two different tasks. First measure the wait from launching the game to reaching the menu. Then load the same save at the same camera position and time one in-game hour at the same speed. Repeat each test after a restart. A faster launch and a smoother busy colony answer different questions.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "June 8, 2026 · 1.6.4850 changed bridges",
+          "body": "<p>Heavy bridges gained protection against explosions. Ancient bridges and their heavy variants received zero market value to prevent ruins over water from inflating colony wealth. If an older guide recommends demolishing a ruined crossing to control wealth, check the bridge type before spending a day tearing it out.</p>"
         }
       ],
       "related": [
         {
-          "label": "Game updates",
-          "href": "/updates"
+          "label": "Managing colony wealth",
+          "href": "/getting-started/wealth-management/"
         },
         {
-          "label": "DLC changes",
-          "href": "/updates"
-        },
-        {
-          "label": "Bug fixes",
-          "href": "/updates"
+          "label": "Base layout",
+          "href": "/base-building/base-layout-guide/"
         }
       ],
-      "sources": [
-        "communityWiki",
-        "officialSite"
+      "lastUpdated": "2026-12-17",
+      "releaseSources": [
+        {
+          "label": "Ludeon Studios · 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Ludeon Studios · October 1.7 beta announcement",
+          "url": "https://ludeon.com/blog/2026/10/announcing-the-waylith-engine-and-update-1-7/"
+        },
+        {
+          "label": "Ludeon Studios · 1.6.4850 changelog",
+          "url": "https://ludeon.com/blog/2026/06/update-1-6-4850-released/"
+        }
       ]
     },
     {
       "category": "updates",
       "id": "mod-compatibility",
-      "title": "Mod Compatibility Notes",
-      "summary": "Compatibility notes prevent a modlist from becoming the true final boss.",
+      "title": "Checking a Modded Colony on RimWorld 1.7",
+      "summary": "Use a copy of your colony to distinguish a yellow version warning, a graphics issue and a reproducible mod conflict.",
       "facts": [
-        "Load order",
-        "Dependencies",
-        "Performance",
-        "DLC support",
-        "Save safety"
+        "1.7",
+        "1.6 fallback",
+        "Vulkan",
+        "Mod order"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Compatibility notes prevent a modlist from becoming the true final boss.</p>"
+          "h": "Before opening the colony",
+          "body": "<p>Ludeon’s December 3, 2026 release notes say most mods should continue working on the Waylith Engine. Record which expansions and mods are active, capture their order and save a separate copy of the colony. Keep an untouched original for comparison.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "A yellow warning appears",
+          "body": "<p>The mod may still advertise 1.6 support. Check the author’s notes and test the feature the mod provides. For a custom workbench, open its bills and queue a small job. For an interface mod, open the relevant panel and select several colonists. Save and reload the copy to confirm the change persists.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Load order",
-            "Dependencies",
-            "Performance",
-            "DLC support",
-            "Save safety"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "The game fails before you reach the colony",
+          "body": "<p>If you see a graphics error on an older computer, check Vulkan support first. Ludeon recommends remaining on 1.6 for unsupported hardware. If a clean new colony works, try another new colony with the original mod set. Record the first failure, the game version and what action triggered it. Avoid saving your only colony with a required content mod missing.</p>"
         }
       ],
       "related": [
         {
-          "label": "Load order",
-          "href": "/updates"
-        },
-        {
-          "label": "Dependencies",
-          "href": "/updates"
-        },
-        {
-          "label": "Performance",
-          "href": "/updates"
+          "label": "RimHUD",
+          "href": "/mods/rimhud/"
         }
       ],
-      "sources": [
-        "communityWiki",
-        "officialSite"
+      "lastUpdated": "2026-12-17",
+      "releaseSources": [
+        {
+          "label": "Ludeon Studios · 1.7 release and compatibility",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     }
   ]

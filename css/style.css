@@ -464,7 +464,7 @@ aside.right a {
   background: rgba(17,17,17,.7);
   border: 1px dashed rgba(183,155,104,.32);
 }
-.ad-label { color: var(--dim); font-size: 10px; text-transform: uppercase; letter-spacing: 1.6px; }
+.ad-label { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: 1.6px; }
 .ad-banner { min-height: 90px; max-height: 90px; overflow: hidden; }
 .ad-rectangle { min-height: 250px; max-height: 250px; overflow: hidden; }
 .ad-half-page { min-height: 600px; max-height: 600px; overflow: hidden; }
@@ -494,3 +494,19 @@ code { background: #111; border: 1px solid var(--line); color: var(--orange); pa
   .article-rail { position: static; }
   .ad-half-page { display: none; }
 }
+
+/* Let the news headline wrap independently of the patch guide. */
+.game-news {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  margin: 1rem 0;
+  padding: 0.85rem 1rem;
+  background: var(--panel, var(--soil));
+  border: 1px solid var(--line);
+  line-height: 1.5;
+}
+.game-news strong { color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; }
+.game-news [data-gwh-news] { flex: 1 1 18rem; overflow-wrap: anywhere; }
+.game-news a, .source-notes a { text-decoration: underline; text-underline-offset: .2em; }

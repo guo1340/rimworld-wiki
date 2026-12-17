@@ -98,7 +98,7 @@
       "title": "Beginner Guide",
       "sub": "Getting Started",
       "href": "/getting-started/beginner-guide",
-      "tags": "Start with food, shelter, power and a defense plan before the storyteller starts testing the colony. Crashlanded scenario Early priorities Food Shelter First raid Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "On a mild Crashlanded start, spend your first 140 wood on one room with a door. Then check what remains before committing to three beds. Three starting colonists 5 × 5 interior 140 wood for the shell 45 wood per bed Pause after the pods open Lay out one roofed shelter Choose how many beds to build Troubleshoot the first haul"
     },
     {
       "title": "Starting Scenarios",
@@ -164,13 +164,13 @@
       "title": "Base Layout Guide",
       "sub": "Base Building",
       "href": "/base-building/base-layout-guide",
-      "tags": "A good base reduces walking, controls temperature and turns raids into planned encounters. Early layout Compact base Mountain base Open colony Expansion Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Build the next room against an existing wall to save 35 wood on this plan. Add a connecting door only if the route between the rooms earns its cost. Two 5 × 5 interiors 13 × 7 joined footprint 35 wood saved 20 wood for a doorway upgrade Choose a route before drawing walls Price the shared wall Test the detour Check the first expansion"
     },
     {
       "title": "Bedrooms",
       "sub": "Base Building",
       "href": "/base-building/bedrooms",
-      "tags": "Bedrooms are mood infrastructure disguised as small rooms. Size Beauty Impressiveness Furniture Expectations Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "A row of three private bedrooms costs 80 more wood than a shared barracks in this footprint. Check bed ownership and room type before spending the extra wood. Three single beds 3 × 4 private interiors 13 × 6 footprint 80 wood difference Pick what you can afford Count walls, doors and beds Why a bedroom might show as barracks Decide whether another upgrade helps"
     },
     {
       "title": "How to Build a 5×5 Freezer with an Airlock",

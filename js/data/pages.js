@@ -8,73 +8,104 @@
       "category": "getting-started",
       "id": "beginner-guide",
       "title": "Beginner Guide",
-      "summary": "Start with food, shelter, power and a defense plan before the storyteller starts testing the colony.",
+      "summary": "On a mild Crashlanded start, spend your first 140 wood on one room with a door. Then check what remains before committing to three beds.",
       "facts": [
-        "Crashlanded scenario",
-        "Early priorities",
-        "Food",
-        "Shelter",
-        "First raid"
+        "Three starting colonists",
+        "5 × 5 interior",
+        "140 wood for the shell",
+        "45 wood per bed"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Start with food, shelter, power and a defense plan before the storyteller starts testing the colony.</p>"
+          "h": "Pause after the pods open",
+          "body": "<p>Press Space when your three survivors emerge. In Architect, open Orders and use Allow on the nearby supplies you want to collect. A red X marks forbidden items. Start with wood, packaged survival meals and medicine.</p><p>Check the Work tab for someone who can Construct and someone who can Haul. Give the builder a short walk to the wood. Choose clear, buildable ground near the supplies and leave a free strip beside the shelter for a second room.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Lay out one roofed shelter",
+          "body": "<p>Mark a square seven tiles across the outside, including all four corners. Leave one opening for an ordinary wooden door. The five-by-five interior gives each colonist a sleeping place and puts storage beside the entrance.</p><pre class=\"layout-plan\" aria-label=\"Square shelter with three north-facing bed spaces, a stockpile in the southwest and a south door\">#######\n#B.B.B#\n#B.B.B#\n#.....#\n#SS...#\n#SS...#\n###D###</pre><p>Each <strong>#</strong> is a wall, <strong>D</strong> is the door and each vertical pair of <strong>B</strong> marks one single bed or sleeping spot. Draw a small stockpile on the four <strong>S</strong> tiles. Leave the dots open.</p><p>Check that the walls and door are finished. Look for missing roof tiles and designate a Build roof area where needed. Constructed roofs take work but use no materials.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Crashlanded scenario",
-            "Early priorities",
-            "Food",
-            "Shelter",
-            "First raid"
-          ]
+          "h": "Choose how many beds to build",
+          "body": "<p>The standard scenario places 300 wood nearby. Count how much is actually usable before placing furniture. The shell takes 23 wooden walls at five each and one door at 25. That uses 115 + 25 = 140 wood.</p><p>Crashlanded starts with Complex Furniture research. Three wooden beds cost 3 × 45 = 135 wood. If you can use all 300, the finished shelter and beds leave 25. That margin excludes other jobs and failed construction.</p><p><strong>Only 200 wood accessible?</strong> After the shell, 60 remains. Build one bed and place two free sleeping spots in the other marked spaces. Keep the remaining 15 wood for the next job.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Troubleshoot the first haul",
+          "body": "<p>If the meals still sit outside, select the stockpile and open Storage. Check that it allows the item, has space and has a hauler available. A roofed indoor stockpile protects vulnerable supplies from outdoor deterioration. Expand it if the first four tiles fill.</p><p>Once you have sleeping places and food indoors, count your meals and check planting conditions with the <a href=\"/getting-started/first-week-survival/\">first week plan</a>. If the landing site is dangerously hot or cold, address the temperature before spending the balance on beds.</p>"
         }
       ],
       "related": [
         {
-          "label": "Crashlanded scenario",
-          "href": "/getting-started"
+          "label": "First week survival",
+          "href": "/getting-started/first-week-survival/"
         },
         {
-          "label": "Early priorities",
-          "href": "/getting-started"
+          "label": "Shared-wall layouts",
+          "href": "/base-building/base-layout-guide/"
         },
         {
-          "label": "Food",
-          "href": "/getting-started"
+          "label": "Private bedrooms",
+          "href": "/base-building/bedrooms/"
+        },
+        {
+          "label": "Crop guide",
+          "href": "/farming/crop-guide/"
+        },
+        {
+          "label": "Food preservation",
+          "href": "/farming/food-preservation/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded PC. Standard Crashlanded scenario in mild weather. Example uses wood on flat, buildable ground and no existing walls.",
+      "references": [
+        {
+          "label": "Ludeon Studios · Update 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Scenario system · Crashlanded supplies and research",
+          "url": "https://rimworldwiki.com/wiki/Scenario_system"
+        },
+        {
+          "label": "Quickstart · allowing supplies and choosing a site",
+          "url": "https://rimworldwiki.com/wiki/Quickstart_Guides"
+        },
+        {
+          "label": "Work · capabilities and assignments",
+          "url": "https://rimworldwiki.com/wiki/Work"
+        },
+        {
+          "label": "Wood · wall, door and bed costs",
+          "url": "https://rimworldwiki.com/wiki/Wood"
+        },
+        {
+          "label": "Skills · failed construction and wasted materials",
+          "url": "https://rimworldwiki.com/wiki/Skills"
+        },
+        {
+          "label": "Roof · construction and support",
+          "url": "https://rimworldwiki.com/wiki/Roof"
+        },
+        {
+          "label": "Bed · footprint, materials and research",
+          "url": "https://rimworldwiki.com/wiki/Bed"
+        },
+        {
+          "label": "Sleeping spot · size and cost",
+          "url": "https://rimworldwiki.com/wiki/Sleeping_spot"
+        },
+        {
+          "label": "Stockpile zone · filters, priorities and hauling",
+          "url": "https://rimworldwiki.com/wiki/Stockpile_zone"
+        },
+        {
+          "label": "Deterioration · outdoor and unroofed storage",
+          "url": "https://rimworldwiki.com/wiki/Deterioration"
+        }
       ]
     },
     {
@@ -894,146 +925,180 @@
       "category": "base-building",
       "id": "base-layout-guide",
       "title": "Base Layout Guide",
-      "summary": "A good base reduces walking, controls temperature and turns raids into planned encounters.",
+      "summary": "Build the next room against an existing wall to save 35 wood on this plan. Add a connecting door only if the route between the rooms earns its cost.",
       "facts": [
-        "Early layout",
-        "Compact base",
-        "Mountain base",
-        "Open colony",
-        "Expansion"
+        "Two 5 × 5 interiors",
+        "13 × 7 joined footprint",
+        "35 wood saved",
+        "20 wood for a doorway upgrade"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A good base reduces walking, controls temperature and turns raids into planned encounters.</p>"
+          "h": "Choose a route before drawing walls",
+          "body": "<p>Pick one job you repeat. If a hauler brings materials from outside to storage and a builder takes them from storage into a workshop, put the stockpile near the workshop side. Give outdoor deliveries their own entrance. Keep bedrooms off this route.</p><p>Use the plan below to compare two empty rooms before placing any furniture. The left can hold storage, the right a workshop. Both doors face an open strip along the south edge.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Price the shared wall",
+          "body": "<pre class=\"layout-plan\" aria-label=\"Two adjoining rooms with a solid central divider and one south-facing door each\">#############\n#.....#.....#\n#.....#.....#\n#....A#B....#\n#.....#.....#\n#.....#.....#\n###D#####D###</pre><p>Each <strong>#</strong> is a wall, <strong>D</strong> is a door and dots are open tiles. <strong>A</strong> and <strong>B</strong> mark the two ends of a sample haul. Both rooms have five tiles of clear width and depth. The sketch includes every corner.</p><ul><li><strong>Separate shells.</strong> Two seven-by-seven buildings with one door each use 46 walls and two doors. At five wood per wall and 25 per door, that costs 280 wood.</li><li><strong>Joined shells.</strong> Share the seven-tile wall. Now 39 walls and two doors cost 245 wood, saving 35.</li><li><strong>Joined with a passage.</strong> Plan a third door in place of the wall between A and B. The price becomes 38 × 5 + 3 × 25 = 265 wood. This is a new build estimate, excluding demolition and salvage.</li></ul>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Early layout",
-            "Compact base",
-            "Mountain base",
-            "Open colony",
-            "Expansion"
-          ]
+          "h": "Test the detour",
+          "body": "<p>Count only horizontal and vertical moves for this pencil exercise. With the solid divider, walk from A two tiles west, four south through the door, six east along the outside, four north through the other door and two west to B. That gives 18 moves. With a central door the route is two moves.</p><p>If the rooms exchange materials often, I would budget the extra 20 wood for the passage. If you only unload supplies from outside, keep the divider solid. The comparison ignores diagonal movement, opening time, traffic and terrain. Watch an actual haul before rebuilding.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Check the first expansion",
+          "body": "<p>The combined width includes a shared wall. Reserve six more columns beside the original seven, keeping both door approaches clear. Check the roof over each finished room. The five-tile spans fit within ordinary wall support.</p><p>If the second space is for sleeping, compare <a href=\"/base-building/bedrooms/\">private room and barracks plans</a> first. A separate entrance lets haulers reach stock without crossing a bed space.</p>"
         }
       ],
       "related": [
         {
-          "label": "Early layout",
-          "href": "/base-building"
+          "label": "First shelter",
+          "href": "/getting-started/beginner-guide/"
         },
         {
-          "label": "Compact base",
-          "href": "/base-building"
+          "label": "Private bedrooms",
+          "href": "/base-building/bedrooms/"
         },
         {
-          "label": "Mountain base",
-          "href": "/base-building"
+          "label": "Freezer design",
+          "href": "/base-building/freezer-design/"
+        },
+        {
+          "label": "First week survival",
+          "href": "/getting-started/first-week-survival/"
+        },
+        {
+          "label": "Food preservation",
+          "href": "/farming/food-preservation/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded PC. Illustrative wooden shells with filled corners. Furniture, finished floors and construction losses are excluded.",
+      "references": [
+        {
+          "label": "Ludeon Studios · Update 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Wall · size and construction",
+          "url": "https://rimworldwiki.com/wiki/Wall"
+        },
+        {
+          "label": "Door · cost, access and room boundaries",
+          "url": "https://rimworldwiki.com/wiki/Door"
+        },
+        {
+          "label": "Roof · construction and support",
+          "url": "https://rimworldwiki.com/wiki/Roof"
+        },
+        {
+          "label": "Wood · wall, door and bed costs",
+          "url": "https://rimworldwiki.com/wiki/Wood"
+        },
+        {
+          "label": "Stockpile zone · filters, priorities and hauling",
+          "url": "https://rimworldwiki.com/wiki/Stockpile_zone"
+        },
+        {
+          "label": "Rooms · enclosure, room roles and impressiveness",
+          "url": "https://rimworldwiki.com/wiki/Rooms"
+        }
       ]
     },
     {
       "category": "base-building",
       "id": "bedrooms",
       "title": "Bedrooms",
-      "summary": "Bedrooms are mood infrastructure disguised as small rooms.",
+      "summary": "A row of three private bedrooms costs 80 more wood than a shared barracks in this footprint. Check bed ownership and room type before spending the extra wood.",
       "facts": [
-        "Size",
-        "Beauty",
-        "Impressiveness",
-        "Furniture",
-        "Expectations"
+        "Three single beds",
+        "3 × 4 private interiors",
+        "13 × 6 footprint",
+        "80 wood difference"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Bedrooms are mood infrastructure disguised as small rooms.</p>"
+          "h": "Pick what you can afford",
+          "body": "<p>Suppose three unrelated adults each need a single bed. You have a clear plot 13 tiles wide and six deep. Use a shared sleeping room if you need to conserve wood. Divide the plot if you want each sleeper to have an individual room.</p><pre class=\"layout-plan\" aria-label=\"Three bedrooms, each with one bed at the northwest corner and a separate door to the south\">#############\n#B..#B..#B..#\n#B..#B..#B..#\n#...#...#...#\n#...#...#...#\n##D###D###D##</pre><p>Each vertical pair of <strong>B</strong> tiles is one bed. Walls are <strong>#</strong>, doors are <strong>D</strong> and dots are clear. Leave the outside row south of the doors open. Each private room has 12 interior tiles, two occupied by the bed.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Count walls, doors and beds",
+          "body": "<p>These are alternative new builds. Each uses wood, filled corners, ordinary doors and three beds. A wooden wall costs five wood, a door 25 and a single bed 45.</p><ul><li><strong>Private rooms.</strong> There are 39 walls and three doors. That is 195 wood for walls, 75 for doors and 135 for beds. Total cost is 405 wood.</li><li><strong>Shared barracks.</strong> Omit both interior partitions and use just the center door. Build walls in the two outer door positions. With 33 walls, one door and three beds, spend 165 + 25 + 135 = 325 wood.</li></ul><p>The shared room gains eight interior tiles from the two four-tile partitions. The 80 wood difference applies when building from scratch. It does not predict the cost of remodeling an occupied barracks.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Size",
-            "Beauty",
-            "Impressiveness",
-            "Furniture",
-            "Expectations"
-          ]
+          "h": "Why a bedroom might show as barracks",
+          "body": "<p>Inspect the room stats display and check that the partitions are complete. Select each bed and use <strong>Set owner</strong> to check who sleeps there. In this example, put each adult in a separate room with a single ordinary colonist bed.</p><p>Three unrelated adults assigned to separate beds in the same room make a barracks in this example. A medical bed removes normal ownership and changes the room role calculation. Check for a prisoner designation too. Couples and families can have different room assignments.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Decide whether another upgrade helps",
+          "body": "<p>Look at the room’s wealth, beauty, space and cleanliness. All four contribute to impressiveness. The 12 interior tiles in the sketch are a construction count, not an in-game Space score. Compare the reported room values before and after cleaning or moving furniture.</p><p>Try one change in one bedroom first. Check the sleeper’s Needs after they use it. If the room is still classified incorrectly, fix the bed assignment or partition before buying decorations.</p>"
         }
       ],
       "related": [
         {
-          "label": "Size",
-          "href": "/base-building"
+          "label": "Shared-wall layouts",
+          "href": "/base-building/base-layout-guide/"
         },
         {
-          "label": "Beauty",
-          "href": "/base-building"
+          "label": "First shelter",
+          "href": "/getting-started/beginner-guide/"
         },
         {
-          "label": "Impressiveness",
-          "href": "/base-building"
+          "label": "First week survival",
+          "href": "/getting-started/first-week-survival/"
+        },
+        {
+          "label": "Freezer design",
+          "href": "/base-building/freezer-design/"
+        },
+        {
+          "label": "Food preservation",
+          "href": "/farming/food-preservation/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 · Unmodded PC. Three unrelated adult colonists with ordinary beds. Both plans exclude finished floors, decoration and construction losses.",
+      "references": [
+        {
+          "label": "Ludeon Studios · Update 1.7 release",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Rooms · enclosure, room roles and impressiveness",
+          "url": "https://rimworldwiki.com/wiki/Rooms"
+        },
+        {
+          "label": "Sleep furniture · owner and bed designations",
+          "url": "https://rimworldwiki.com/wiki/Sleep_furniture"
+        },
+        {
+          "label": "Bed · footprint, materials and research",
+          "url": "https://rimworldwiki.com/wiki/Bed"
+        },
+        {
+          "label": "Wood · wall, door and bed costs",
+          "url": "https://rimworldwiki.com/wiki/Wood"
+        },
+        {
+          "label": "Wall · size and construction",
+          "url": "https://rimworldwiki.com/wiki/Wall"
+        },
+        {
+          "label": "Door · cost, access and room boundaries",
+          "url": "https://rimworldwiki.com/wiki/Door"
+        },
+        {
+          "label": "Quickstart · allowing supplies and choosing a site",
+          "url": "https://rimworldwiki.com/wiki/Quickstart_Guides"
+        }
       ]
     },
     {

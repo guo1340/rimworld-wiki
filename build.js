@@ -141,7 +141,7 @@ function outPath(route) {
 }
 function writeSitemap(allRoutes) {
   const urls = allRoutes.map((r) => {
-    const loc = D.site.baseUrl + (r === '/' ? '/' : r);
+    const loc = M.seoFor(r).canonical;
     const info = M.routeInfo(r);
     const dates = info.kind === 'category'
       ? D.pages.filter(p => p.category === info.category.id).map(p => p.lastUpdated)

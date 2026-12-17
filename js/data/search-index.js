@@ -500,7 +500,7 @@
       "title": "Combat Extended",
       "sub": "Mods",
       "href": "/mods/combat-extended",
-      "tags": "Combat Extended rewrites combat into a harsher ballistic simulation. Ammo Armor Compatibility Learning curve Load order Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Start a new colony for Combat Extended. Check the game version and weapon patches, then test ammunition and carrying limits before a raid. CE Team · v1.6.7.4.0 RimWorld 1.6 with Harmony New save required Ammunition can be toggled Keep your current colony separate Check an extra weapon pack Test one loadout before equipping a squad Read a stalled firefight"
     },
     {
       "title": "RimHUD",
@@ -512,7 +512,7 @@
       "title": "Hospitality",
       "sub": "Mods",
       "href": "/mods/hospitality",
-      "tags": "Hospitality makes visitors and guest beds into a real colony system. Guests Recruitment Trading Mood Compatibility Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Set up Hospitality (Continued) with free guest beds. If visitors cannot claim one, check capacity and price before building another room. Zaljerem · Hospitality (Continued) Requires Harmony Bed toggle · For guests Shopping stays inside the guest area Pick the correct Hospitality Prepare a room for the first visit Separate a shortage from a price problem Open a shop without exposing the whole store"
     },
     {
       "title": "Performance Fish",
@@ -524,7 +524,7 @@
       "title": "Best Mods for Beginners",
       "sub": "Mods",
       "href": "/mods/best-mods",
-      "tags": "Good beginner mods improve readability before they overhaul balance. RimHUD Allow Tool Vanilla Expanded Hospitality Performance mods Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Try RimHUD if you miss injuries while checking colonists. Pick Hospitality (Continued) if you want to run guest rooms. Each needs Harmony. RimHUD · pawn information Hospitality (Continued) · visitor management Both require Harmony Choose one problem to solve Try a more readable inspect pane Decide whether to host visitors Check the version and load order"
     },
     {
       "title": "Best Starter Base Designs",

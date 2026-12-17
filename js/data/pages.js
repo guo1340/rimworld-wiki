@@ -5209,73 +5209,80 @@
       "category": "mods",
       "id": "combat-extended",
       "title": "Combat Extended",
-      "summary": "Combat Extended rewrites combat into a harsher ballistic simulation.",
+      "summary": "Start a new colony for Combat Extended. Check the game version and weapon patches, then test ammunition and carrying limits before a raid.",
       "facts": [
-        "Ammo",
-        "Armor",
-        "Compatibility",
-        "Learning curve",
-        "Load order"
+        "CE Team · v1.6.7.4.0",
+        "RimWorld 1.6 with Harmony",
+        "New save required",
+        "Ammunition can be toggled"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Combat Extended rewrites combat into a harsher ballistic simulation.</p>"
+          "h": "Keep your current colony separate",
+          "body": "<p>The CE Team’s v1.6.7.4.0 release lists <strong>RimWorld 1.6</strong> and requires Harmony. The authors require a new save and advise against removing Combat Extended from a campaign already using it. Keep your old colony with its original mod list.</p><p>Running RimWorld 1.7? A general update notice cannot confirm support for this particular release. Check the game versions in the manifest of the build you intend to use before starting a campaign.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Check an extra weapon pack",
+          "body": "<p>Look for the pack on the CE Team’s list of built-in patches for this release. If its name is missing, check whether it even needs a patch. Then look at the pack’s own documentation for included support or a separate compatibility patch.</p><p>If the answer is still unclear, leave that pack out of your first test. Start with the released build. The team cautions that a download of the source repository needs a build step before play.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Ammo",
-            "Armor",
-            "Compatibility",
-            "Learning curve",
-            "Load order"
-          ]
+          "h": "Test one loadout before equipping a squad",
+          "body": "<p>With ammunition enabled, the default pickup behavior looks for ammo for the equipped weapon. An assigned loadout lets you specify what a colonist should carry. They try to collect missing items and put away surplus. Check one rifle user’s inventory after assigning the loadout.</p><p><strong>Example supply check.</strong> Suppose you want three rifle users to carry 40 spare rounds each, all of the same type. You need 120 spare rounds. With 95 in storage and none already carried as spares, the shortfall is 25. You could equip two to that target and have 15 left for the third. This example excludes loaded ammunition.</p><p>Check weight and bulk before raising the target. Both limit carrying capacity, and extra weight slows movement. If you play with ammunition disabled, skip the spare-round calculation.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Read a stalled firefight",
+          "body": "<p>Bullets follow trajectories and can hit exposed body parts. Even a near miss can add suppression. A heavily suppressed pawn may break from orders to take cover, lose accuracy or eventually hunker down.</p><p>If your rifle user stops returning effective fire, check their ammunition when enabled and look at the fire crossing their position. Once you know which problem you have, decide whether to resupply or move to a less exposed firing lane. A rifle favors medium to long range. A shotgun is a better candidate for close quarters.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ammo",
-          "href": "/mods"
+          "href": "/mods/best-mods/",
+          "label": "First mod choices"
         },
         {
-          "label": "Armor",
-          "href": "/mods"
+          "href": "/combat/combat-basics/",
+          "label": "Combat basics"
         },
         {
-          "label": "Compatibility",
-          "href": "/mods"
+          "href": "/combat/melee-combat/",
+          "label": "Melee combat"
+        },
+        {
+          "href": "/colonists/health-system/",
+          "label": "Colonist health"
+        },
+        {
+          "href": "/mods/rimhud/",
+          "label": "RimHUD"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.6 with Combat Extended v1.6.7.4.0. This release’s manifest lists only 1.6. The spare-round target is an example chosen for planning.",
+      "references": [
+        {
+          "label": "CE Team · v1.6.7.4.0 release",
+          "url": "https://github.com/CombatExtended-Continued/CombatExtended/releases/tag/v1.6.7.4.0"
+        },
+        {
+          "label": "Supported version and Harmony dependency",
+          "url": "https://github.com/CombatExtended-Continued/CombatExtended/blob/v1.6.7.4.0/About/About.xml"
+        },
+        {
+          "label": "Save rules, ballistics, suppression and loadouts",
+          "url": "https://github.com/CombatExtended-Continued/CombatExtended/blob/v1.6.7.4.0/README.md"
+        },
+        {
+          "label": "Built-in patches and how to check other mods",
+          "url": "https://github.com/CombatExtended-Continued/CombatExtended/blob/v1.6.7.4.0/SupportedThirdPartyMods.md"
+        },
+        {
+          "label": "Ludeon · RimWorld 1.7 compatibility notes",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        }
       ]
     },
     {
@@ -5355,73 +5362,76 @@
       "category": "mods",
       "id": "hospitality",
       "title": "Hospitality",
-      "summary": "Hospitality makes visitors and guest beds into a real colony system.",
+      "summary": "Set up Hospitality (Continued) with free guest beds. If visitors cannot claim one, check capacity and price before building another room.",
       "facts": [
-        "Guests",
-        "Recruitment",
-        "Trading",
-        "Mood",
-        "Compatibility"
+        "Zaljerem · Hospitality (Continued)",
+        "Requires Harmony",
+        "Bed toggle · For guests",
+        "Shopping stays inside the guest area"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Hospitality makes visitors and guest beds into a real colony system.</p>"
+          "h": "Pick the correct Hospitality",
+          "body": "<p>For RimWorld 1.7, look for <strong>Hospitality (Continued)</strong> by Zaljerem. Orion created the original mod and says active feature and fix work has stopped. The continuation keeps the package ID <code>Orion.Hospitality</code>, so the ID alone cannot tell you which version you have.</p><p>Use one copy. Check the title and author, enable Harmony and load the continuation late in the list, after Harmony and the base game. Try this in a separate colony before changing a save you want to keep.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Prepare a room for the first visit",
+          "body": "<p>Choose a spare bed and turn on <strong>For guests</strong>. Start with free lodging. The setting to refuse guests until you have guest beds can keep new groups away while you prepare the room.</p><p>For a simple first visit, keep shopping off and have food ready to give away. Once visitors arrive, compare the number of beds in use with the number you made available. Watch for the specific warning before investing in another bedroom.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Guests",
-            "Recruitment",
-            "Trading",
-            "Mood",
-            "Compatibility"
-          ]
+          "h": "Separate a shortage from a price problem",
+          "body": "<p><strong>Not enough guest beds.</strong> Suppose five visitors each need a separate bed. You have four guest beds and one is occupied by an earlier visitor. That leaves three free, so you need two more for the new group. Count usable beds again after the earlier guest leaves.</p><p><strong>Guest can’t claim bed.</strong> If the alert says guests lack silver, lower the price, offer free lodging or give them silver. Building another bed at the same unaffordable price leaves that problem in place.</p><p><strong>Guests have nothing to eat.</strong> Offer rations directly or allow guests to take food for free. If you plan to sell food, check whether they can afford it.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Open a shop without exposing the whole store",
+          "body": "<p>Choose a <strong>Shopping area</strong> inside the area where guests are allowed to stay. For example, include the bedroom and a small display shelf in their allowed area. Mark only the shelf area for shopping and keep your reserve meals elsewhere.</p><p>If the shelf falls outside the accommodation area, move the shopping zone or extend the allowed area to include it. Use <strong>No shopping</strong> when you only want to offer lodging. You can enable purchase messages to see which items actually sell.</p>"
         }
       ],
       "related": [
         {
-          "label": "Guests",
-          "href": "/mods"
+          "href": "/mods/best-mods/",
+          "label": "First mod choices"
         },
         {
-          "label": "Recruitment",
-          "href": "/mods"
+          "href": "/mods/rimhud/",
+          "label": "RimHUD"
         },
         {
-          "label": "Trading",
-          "href": "/mods"
+          "href": "/colonists/relationships/",
+          "label": "Relationships"
+        },
+        {
+          "href": "/colonists/mood-system/",
+          "label": "Mood"
+        },
+        {
+          "href": "/getting-started/wealth-management/",
+          "label": "Wealth management"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 with Zaljerem’s Hospitality (Continued). Controls and warning meanings come from the English text shipped with the 1.7 build. The bed example assumes one guest per bed.",
+      "references": [
+        {
+          "label": "Orion · maintenance status of the original mod",
+          "url": "https://github.com/OrionFive/Hospitality"
+        },
+        {
+          "label": "Zaljerem · supported versions, package ID and load order",
+          "url": "https://github.com/Zaljerem/Hospitality/blob/2ba06715c9ab776cca6d09efd1df944d11850421/About/About.xml"
+        },
+        {
+          "label": "RimWorld 1.7 · guest settings, alerts and shopping rules",
+          "url": "https://github.com/Zaljerem/Hospitality/blob/2ba06715c9ab776cca6d09efd1df944d11850421/1.7/Languages/English/Keyed/Hospitality.xml"
+        },
+        {
+          "label": "Harmony · version and load order",
+          "url": "https://github.com/pardeike/HarmonyRimWorld/blob/dafa35b1e62d618027cc61b8cc4f8f5a1d683768/About/About.xml"
+        }
       ]
     },
     {
@@ -5501,73 +5511,91 @@
       "category": "mods",
       "id": "best-mods",
       "title": "Best Mods for Beginners",
-      "summary": "Good beginner mods improve readability before they overhaul balance.",
+      "summary": "Try RimHUD if you miss injuries while checking colonists. Pick Hospitality (Continued) if you want to run guest rooms. Each needs Harmony.",
       "facts": [
-        "RimHUD",
-        "Allow Tool",
-        "Vanilla Expanded",
-        "Hospitality",
-        "Performance mods"
+        "RimHUD · pawn information",
+        "Hospitality (Continued) · visitor management",
+        "Both require Harmony"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Good beginner mods improve readability before they overhaul balance.</p>"
+          "h": "Choose one problem to solve",
+          "body": "<p>Think back to the last time you paused your colony. If you were looking for a wound that needed tending, start with <strong>RimHUD</strong>. If you had a spare bedroom and wanted to host visitors, choose <strong>Hospitality (Continued)</strong>. If neither problem sounds familiar, keep playing until you have a reason to change the game.</p><p>For a first colony I would try RimHUD first. You can judge its value by selecting a single pawn. A guest room takes a visit to put to the test.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Try a more readable inspect pane",
+          "body": "<p>Jaxe’s RimHUD adds details for the selected character or animal. You can resize the inspect pane or move the information into a floating window. It can warn about wounds that need tending, danger to life and an approaching mental break.</p><p>Try both layouts on the same screen. Select an injured colonist when one needs attention. Can you identify the warning while still seeing the part of the map you need? If the pane blocks your view, try docking the floating window in a quiet corner before installing another interface mod.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "RimHUD",
-            "Allow Tool",
-            "Vanilla Expanded",
-            "Hospitality",
-            "Performance mods"
-          ]
+          "h": "Decide whether to host visitors",
+          "body": "<p>Zaljerem’s <a href=\"/mods/hospitality/\">Hospitality (Continued)</a> adds decisions about guest beds, affordability and where guests can shop. Start with a free bed and leave shopping off. Once someone uses the bed, try a small sales area stocked only with items you can spare.</p><p>If managing another group of people sounds like extra work right now, save this mod for a later colony.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Check the version and load order",
+          "body": "<ol><li>For RimWorld 1.7, look for RimHUD v1.18.0 or the Hospitality continuation listed below. Ludeon explains why some mods show a yellow version warning after the update. Check each author’s supported versions separately.</li><li>Put Andreas Pardeike’s <strong>Harmony</strong> before the base game in the load order. Place RimHUD after Harmony. Load Hospitality late if you choose it. Both can share one Harmony installation.</li><li>Keep a separate save and try one change at a time. Check that the feature you wanted appears before expanding your list.</li></ol><p>Planning a combat overhaul? The <a href=\"/mods/combat-extended/\">Combat Extended build covered here</a> lists RimWorld 1.6 and requires a fresh save. Start a separate campaign for that test.</p>"
         }
       ],
       "related": [
         {
-          "label": "RimHUD",
-          "href": "/mods"
+          "href": "/mods/hospitality/",
+          "label": "Hospitality"
         },
         {
-          "label": "Allow Tool",
-          "href": "/mods"
+          "href": "/mods/rimhud/",
+          "label": "RimHUD"
         },
         {
-          "label": "Vanilla Expanded",
-          "href": "/mods"
+          "href": "/mods/combat-extended/",
+          "label": "Combat Extended"
+        },
+        {
+          "href": "/colonists/health-system/",
+          "label": "Colonist health"
+        },
+        {
+          "href": "/colonists/mood-system/",
+          "label": "Mood"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "RimWorld 1.7 for the two starter choices. These recommendations use the authors’ declared versions and features. Other mods in a particular colony can change the result.",
+      "references": [
+        {
+          "label": "Ludeon · 1.7 and version warnings",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Jaxe · RimHUD features and dependencies",
+          "url": "https://github.com/Jaxe-Dev/RimHUD/blob/v1.18.0/source/+/About/About.xml"
+        },
+        {
+          "label": "RimHUD v1.18.0 release",
+          "url": "https://github.com/Jaxe-Dev/RimHUD/releases/tag/v1.18.0"
+        },
+        {
+          "label": "Harmony · versions and load order",
+          "url": "https://github.com/pardeike/HarmonyRimWorld/blob/dafa35b1e62d618027cc61b8cc4f8f5a1d683768/About/About.xml"
+        },
+        {
+          "label": "Hospitality continuation · author and requirements",
+          "url": "https://github.com/Zaljerem/Hospitality/blob/2ba06715c9ab776cca6d09efd1df944d11850421/About/About.xml"
+        },
+        {
+          "label": "Guest controls for RimWorld 1.7",
+          "url": "https://github.com/Zaljerem/Hospitality/blob/2ba06715c9ab776cca6d09efd1df944d11850421/1.7/Languages/English/Keyed/Hospitality.xml"
+        },
+        {
+          "label": "Combat Extended · supported game version",
+          "url": "https://github.com/CombatExtended-Continued/CombatExtended/blob/v1.6.7.4.0/About/About.xml"
+        },
+        {
+          "label": "Combat Extended · new save requirement",
+          "url": "https://github.com/CombatExtended-Continued/CombatExtended/blob/v1.6.7.4.0/README.md"
+        }
       ]
     },
     {

@@ -362,7 +362,7 @@
       "title": "Prosthetics",
       "sub": "Medical",
       "href": "/medical/prosthetics",
-      "tags": "Prosthetics turn permanent injuries into upgrade paths. Peg legs Prosthetics Bionics Archotech Body parts Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Give the bionic leg to the colonist whose other leg is a peg if you want both patients mobile at 90% Moving or better. With one healthy leg, an ordinary prosthetic already reaches 92.5%. Peg leg efficiency 60% Prosthetic leg efficiency 85% Bionic leg efficiency 125% One bionic leg, two patients Calculate your own pair Check the operation before assigning a doctor"
     },
     {
       "title": "Drug Guide",

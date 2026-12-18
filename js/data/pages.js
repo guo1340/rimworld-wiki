@@ -3570,73 +3570,59 @@
       "category": "medical",
       "id": "prosthetics",
       "title": "Prosthetics",
-      "summary": "Prosthetics turn permanent injuries into upgrade paths.",
+      "summary": "Give the bionic leg to the colonist whose other leg is a peg if you want both patients mobile at 90% Moving or better. With one healthy leg, an ordinary prosthetic already reaches 92.5%.",
       "facts": [
-        "Peg legs",
-        "Prosthetics",
-        "Bionics",
-        "Archotech",
-        "Body parts"
+        "Peg leg efficiency 60%",
+        "Prosthetic leg efficiency 85%",
+        "Bionic leg efficiency 125%"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Prosthetics turn permanent injuries into upgrade paths.</p>"
+          "h": "One bionic leg, two patients",
+          "body": "<p>Ada and Bo each need one missing leg replaced. Ada still has a healthy natural leg. Bo has a peg leg on the other side. You have one bionic leg and one prosthetic leg. Assume both installations succeed and nothing else affects Moving.</p><table><thead><tr><th>Who gets the bionic?</th><th>Ada</th><th>Bo</th></tr></thead><tbody><tr><td>Ada</td><td>112.5%</td><td>72.5%</td></tr><tr><td>Bo</td><td>92.5%</td><td>92.5%</td></tr></tbody></table><p>Give it to Bo to keep both above your chosen 90% target. Give it to Ada if her Moving matters more than the lower result for Bo. Both plans average 92.5%, so the colony average hides the choice. The 90% target is a planning preference.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Calculate your own pair",
+          "body": "<p>For a human with no other modifiers, average the two whole-leg efficiencies. Use 100% for a healthy natural leg, 60% for a peg, 85% for a prosthetic and 125% for a bionic. Bo with a peg and a prosthetic gets (60 + 85) ÷ 2 = 72.5% Moving. With a bionic instead, Bo gains 20 percentage points.</p><p>Check Consciousness if the actual capacity differs. For travel, also check Move Speed. Armour can slow a pawn without lowering the Moving value in this comparison.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Peg legs",
-            "Prosthetics",
-            "Bionics",
-            "Archotech",
-            "Body parts"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Check the operation before assigning a doctor",
+          "body": "<ul><li><strong>Peg leg.</strong> Medical 3 and one wood. Paired with a healthy leg, it gives 80% Moving.</li><li><strong>Prosthetic leg.</strong> Medical 4 and the matching part.</li><li><strong>Bionic leg.</strong> Medical 5 and the matching part.</li></ul><p>Each installation also needs two units of medicine, herbal or better. Set aside four units for the two operations above. If your only doctor has Medical 4, the bionic must wait. Meeting the minimum skill leaves a risk of failure, which can destroy the part.</p>"
         }
       ],
       "related": [
         {
-          "label": "Peg legs",
-          "href": "/medical"
+          "label": "Surgery preparation",
+          "href": "/medical/surgery"
         },
         {
-          "label": "Prosthetics",
-          "href": "/medical"
-        },
-        {
-          "label": "Bionics",
-          "href": "/medical"
+          "label": "Blood loss and injuries",
+          "href": "/medical/blood-injury-system"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "RimWorld 1.7, unmodded human colonists. Whole-leg replacements after recovery, normal consciousness and no other impairments. Hypothetical allocation.",
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Moving",
+          "label": "Moving capacity and speed"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Peg_leg",
+          "label": "Peg leg materials and skill"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Prosthetic_leg",
+          "label": "Prosthetic leg installation"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Bionic_leg",
+          "label": "Bionic leg and paired leg table"
+        }
       ]
     },
     {

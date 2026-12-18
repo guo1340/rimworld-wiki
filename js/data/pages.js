@@ -6627,6 +6627,10 @@
           "body": "<p>Five people eating two meals each for 15 days plus three spare days need <strong>180 meals</strong>. Forty cooked meals last four days. Another 800 rice can become 80 simple meals, giving the colony 12 days in total. The missing six days cost 60 simple meals, or 600 more rice.</p><p>The stove still has to make 140 meals over the whole period. Only 80 can be made from today's rice. Keep enough meals ready to get through a work interruption and check <a href=\"/farming/food-preservation/\">spoilage</a> before cooking the rest.</p>"
         },
         {
+          "h": "What if the cook is unavailable?",
+          "body": "<p>In the five-person example, a five-day break in cooking takes 50 ready meals. You have 40. <strong>Cook 10 meals before the break</strong> using 100 of the 800 rice. You now have 50 meals and 700 rice. The pantry still covers 12 days, but the first five no longer depend on a working stove. This assumes the meals stay edible.</p><p>Separate the immediate gap from the reserve. Day 15 takes 150 meals in total, so the first 30 missing meals must arrive before your stock runs out. The other 30 cover the three spare days. If you can buy only 30 meals today, the harvest deadline is covered but a delay still matters.</p>"
+        },
+        {
           "h": "Can a single field close the gap in time?",
           "body": "<table><thead><tr><th scope=\"col\">Crop</th><th scope=\"col\">Units per tile</th><th scope=\"col\">Approx. days to grow</th><th scope=\"col\">Tiles for 600 units</th></tr></thead><tbody><tr><th scope=\"row\">Rice</th><td>6</td><td>5.54</td><td>100</td></tr><tr><th scope=\"row\">Potato</th><td>11</td><td>10.71</td><td>55</td></tr><tr><th scope=\"row\">Corn</th><td>22</td><td>20.86</td><td>28</td></tr></tbody></table><p>These are alternatives at full yield on ordinary soil, with good light and temperature, including plant rest. They leave out work time and losses. With 12 days of food and a suitable growing window starting now, rice gives the widest margin. Corn needs less space but arrives too late. If the ground is already frozen, secure food by trade or hunting before relying on a future field.</p><p>For a different harvest yield, divide the missing units by your actual units per plant and round up. See <a href=\"/farming/soil-fertility/\">soil effects</a> and the <a href=\"/farming/crop-guide/\">crop guide</a> for field choices.</p>"
         },
@@ -6675,7 +6679,7 @@
           "url": "https://rimworldwiki.com/wiki/Corn_plant"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "datePublished": "2026-12-17",
       "scope": "RimWorld 1.7 · Unmodded simple meals and outdoor crops"
     }

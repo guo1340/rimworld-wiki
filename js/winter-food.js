@@ -9,6 +9,8 @@ function winterFoodPlan({ people, rate, days, buffer, ready, raw }) {
   const missing = Math.max(0, target - available);
   const ingredients = Math.max(0, (target - ready) * 10 - raw);
   return {
+    readyDays: Math.floor(ready * 10 / dailyTenths),
+    bridge: Math.max(0, Math.ceil(dailyTenths * days / 10) - available),
     target, cookable, available, missing, ingredients,
     coverage: Math.floor(available * 100 / dailyTenths) / 10,
     cook: Math.max(0, target - ready),
@@ -56,6 +58,9 @@ if (typeof module !== 'undefined' && module.exports) {
     const advice = missing ? `Gather or trade for ${number(ingredients)} more raw unit${ingredients === 1 ? '' : 's'}.`
       : `Surplus after the reserve is ${number(available - target)} whole meal${available - target === 1 ? '' : 's'}.`;
     write('action', `${advice} ${cooking}`);
+    const untilHarvest = plan.bridge ? `You still need ${number(plan.bridge)} meals before harvest, even after cooking your stock.` :
+      missing ? 'Your food reaches harvest. Only the reserve is short.' : 'Harvest and reserve are both covered.';
+    write('outage', `Without cooking: ${number(plan.readyDays)} full ${plan.readyDays === 1 ? 'day' : 'days'} on ready meals. ${untilHarvest}`);
     el('crops').hidden = !missing;
     for (const key of ['rice', 'potatoes', 'corn']) write(key, number(plan[key]) + (plan[key] === 1 ? ' tile' : ' tiles'));
   }

@@ -1662,149 +1662,133 @@
       ]
     },
     {
-      "category": "combat",
       "id": "combat-basics",
+      "category": "combat",
       "title": "Combat Basics",
-      "summary": "Combat is cover, range, armor penetration and retreat discipline.",
+      "summary": "Draft your defenders, find cover facing the attack and pick the place you will retreat to before the first shot.",
       "facts": [
-        "Cover",
-        "Positioning",
-        "Range",
-        "Armor penetration",
-        "Fallback lines"
+        "Drafting",
+        "Line of fire",
+        "Adjacent cover",
+        "Fire at will",
+        "Withdrawal"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Combat is cover, range, armor penetration and retreat discipline.</p>"
+          "h": "Pause and trace the approach",
+          "body": "<p>Read the raid letter and locate the attackers. Check whether they are coming down the path you expect. Find anyone working outside who might cross that path on the way home. Bring those colonists back by a safer route while there is room.</p><p>For a group already inside your perimeter, start with the nearest defensible room. A distant firing line is little help if reaching it means walking through the attack.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Place one shooter at a time",
+          "body": "<p>Select a colonist, draft them and right-click a position on the map. Check the weapon and the direction of incoming fire. Put the shooter directly beside a sandbag with the bag between them and the attacker, or next to the end of a wall where they can lean out.</p><p>Consider a raider approaching from the east. A sandbag immediately west of your shooter is on the wrong side. If the raider circles north, reassess the angle before assuming your eastern cover still helps.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Cover",
-            "Positioning",
-            "Range",
-            "Armor penetration",
-            "Fallback lines"
-          ]
+          "h": "Why is my shooter doing nothing?",
+          "body": "<p>Check that the colonist is drafted, has a ranged weapon and has Fire at Will enabled for automatic attacks. Check range, then trace the shot. A solid wall across the lane can block fire even when the target is close.</p><p>If a hostile pawn has closed into melee, your shooter may be fighting with the weapon up close. Bring a melee defender to help rather than sending the rest of the firing line into the same crowd.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Practice a fallback",
+          "body": "<p>Pick a second piece of cover before committing to the first. Trace a path to it that stays clear of the attackers. My cue to move is when an enemy is about to turn the corner and threaten that path. A position you abandon can become cover for the enemy, so check their new angle too.</p><p>After the immediate threat passes, undraft the defenders you no longer need. Drafted colonists can stay at their posts while their needs go unattended.</p>"
         }
       ],
       "related": [
         {
-          "label": "Cover",
-          "href": "/combat"
+          "label": "Read a raid letter",
+          "href": "/combat/raid-types"
         },
         {
-          "label": "Positioning",
-          "href": "/combat"
+          "label": "Hold an entrance",
+          "href": "/combat/melee-combat"
         },
         {
-          "label": "Range",
-          "href": "/combat"
+          "label": "Ranged combat",
+          "href": "/combat/ranged-combat"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Base game colony defense against ordinary ground attackers. Community references, with suggested drills. Excludes combat overhaul mods and special abilities.",
+      "references": [
+        {
+          "label": "Draft orders, automatic fire and needs",
+          "url": "https://rimworldwiki.com/wiki/Drafting"
+        },
+        {
+          "label": "Cover, adjacent attacks, fallback positions and lines of fire",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        },
+        {
+          "label": "Adjacent low cover and shooting around walls",
+          "url": "https://rimworldwiki.com/wiki/Cover"
+        }
       ]
     },
     {
-      "category": "combat",
       "id": "melee-combat",
+      "category": "combat",
       "title": "Melee Combat",
-      "summary": "Melee works best when chokepoints make enemy numbers irrelevant.",
+      "summary": "For a one-tile doorway, keep the opening clear and line up your melee fighters just inside the room. Make the attacker step into the narrow tile.",
       "facts": [
-        "Blockers",
-        "Chokepoints",
-        "Melee tanking",
-        "Shield belts",
-        "Door fighting"
+        "Melee blocking",
+        "Doorway position",
+        "Diagonal contact",
+        "Relief fighter",
+        "Second entrance"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Melee works best when chokepoints make enemy numbers irrelevant.</p>"
+          "h": "Build the formation from the doorway",
+          "body": "<p>Picture an enemy coming south down a narrow passage. The door is open and your room lies to its south. Pause and draft the defenders. Leave the doorway empty, then assign three separate positions in the row immediately below it.</p><p>Put one fighter directly south of the opening, one southwest and one southeast. The middle fighter faces the doorway across an edge. The other two touch its corners. This lets all three threaten the same enemy standing in the opening.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Why the front tile matters",
+          "body": "<p>If your lead pawn steps north into the doorway, the next enemy can stand farther up the passage. The flanking fighters are then too far back to strike that enemy. Check where the contact is happening before ordering another attack.</p><p>With only two fighters, keep the center and one side occupied. Watch the empty side and plan where to withdraw if an enemy slips through. Three defenders against one contact is a positioning opportunity, never a guaranteed win.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Blockers",
-            "Chokepoints",
-            "Melee tanking",
-            "Shield belts",
-            "Door fighting"
-          ]
+          "h": "Choose who stands there",
+          "body": "<p>Prefer a healthy fighter with a dedicated melee weapon for the central position. A nearby gunner can fight up close but loses the opportunity to keep shooting while engaged. Hold a spare fighter behind the line if you have one.</p><p>When a defender is injured, pause. Identify an open route out and a replacement who can reach the same tile. If the swap would leave a clear path to your shooters, pull back together to another entrance instead.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "When to leave the doorway",
+          "body": "<p>Check for a second approach, especially if another group is moving around the building. If enemies arrive from behind, the wall no longer funnels them all into the same tile. If they stay outside and shoot through the opening, break their line of sight and make them approach a different corner.</p><p>For a practice run, move the pawns into position in an empty building. Select each defender in turn and check whether the doorway is adjacent and the tile behind them is free for a retreat.</p>"
         }
       ],
       "related": [
         {
-          "label": "Blockers",
-          "href": "/combat"
+          "label": "Drafting and cover",
+          "href": "/combat/combat-basics"
         },
         {
-          "label": "Chokepoints",
-          "href": "/combat"
+          "label": "Check for breach raids",
+          "href": "/combat/raid-types"
         },
         {
-          "label": "Melee tanking",
-          "href": "/combat"
+          "label": "Armor guide",
+          "href": "/combat/armor-guide"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Base game colony defense against ordinary ground attackers. Community references, with suggested drills. Excludes combat overhaul mods and special abilities.",
+      "references": [
+        {
+          "label": "Melee contact, gun users in melee and three-person door block",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        },
+        {
+          "label": "Melee blocking outside a choke and rotating defenders",
+          "url": "https://rimworldwiki.com/wiki/Defense_tactics"
+        },
+        {
+          "label": "Precise positioning of drafted colonists",
+          "url": "https://rimworldwiki.com/wiki/Drafting"
+        }
       ]
     },
     {

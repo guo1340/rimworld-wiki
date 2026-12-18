@@ -212,13 +212,13 @@
       "title": "Combat Basics",
       "sub": "Combat",
       "href": "/combat/combat-basics",
-      "tags": "Combat is cover, range, armor penetration and retreat discipline. Cover Positioning Range Armor penetration Fallback lines Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Draft your defenders, find cover facing the attack and pick the place you will retreat to before the first shot. Drafting Line of fire Adjacent cover Fire at will Withdrawal Pause and trace the approach Place one shooter at a time Why is my shooter doing nothing? Practice a fallback"
     },
     {
       "title": "Melee Combat",
       "sub": "Combat",
       "href": "/combat/melee-combat",
-      "tags": "Melee works best when chokepoints make enemy numbers irrelevant. Blockers Chokepoints Melee tanking Shield belts Door fighting Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "For a one-tile doorway, keep the opening clear and line up your melee fighters just inside the room. Make the attacker step into the narrow tile. Melee blocking Doorway position Diagonal contact Relief fighter Second entrance Build the formation from the doorway Why the front tile matters Choose who stands there When to leave the doorway"
     },
     {
       "title": "Ranged Combat",

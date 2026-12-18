@@ -608,7 +608,7 @@
       "title": "Privacy Policy",
       "sub": "Site Info",
       "href": "/privacy-policy",
-      "tags": "  Effective date:  May 24, 2026  This static wiki does not require user accounts and does not intentionally collect names, passwords, payment information or private account details.  Automatically processed information  Hosting, analytics, security and advertising providers may process technical information such as IP address, browser type, device type, pages visited, referring pages, approximate location and timestamps.  Cookies and advertising  This site may use cookies, local storage, analytics tools and advertising providers such as Google AdSense. Advertising partners may use cookies or similar technologies to serve ads, measure performance, prevent fraud and personalize or limit advertising according to user settings and applicable law.  Third-party links  External links to official resources, stores, community wikis, documentation or mod sites are governed by those sites&apos; own policies.  Contact  Questions about this policy can be sent through the contact page. "
+      "tags": "Privacy policy cookies browser storage Google AdSense personalized ads opt out email hosting"
     },
     {
       "title": "Contact",

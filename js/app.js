@@ -23,7 +23,7 @@
   const normalizeBodyLinks = (html) => String(html || '').replace(/href="(\/[^"#?.]*[^"#?\/])"/g, (m, href) => `href="${hrefFor(href)}"`);
 
   function adSlot(kind) {
-    if (route() === '/farming/winter-food-calculator' || D.infoPages[route().split('/')[1]]) return '';
+    if (route() === '/farming/crop-guide' || route() === '/farming/winter-food-calculator' || D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
@@ -247,7 +247,7 @@
     const c = category(cat);
     const p = page(cat, id);
     if (!c || !p) return render404(cat + '/' + id);
-    main.innerHTML = `${adSlot('banner')}<article class="colony-page"><header class="page-command"><div><div class="breadcrumb"><a href="${esc(categoryHref(c.id))}">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p></div></header>${p.id === 'winter-food-calculator' ? '{{winterPlanner}}' : ''}<div class="article-layout"><div>${sectionsHTML(p.sections)}${relatedBlock(p)}${sourceNotes(p)}</div><aside class="article-rail"><div class="work-priority"><b>Quick Facts</b>${p.facts.map((x, i) => `<div><span>${priority[i % priority.length]}</span>${esc(x)}</div>`).join('')}</div><div class="inspection-panel"><b>Inspection</b><a href="${esc(categoryHref(c.id))}">Category: ${esc(c.title)}</a>${relatedPages(p, 5).map((r) => `<a href="${esc(hrefFor(r.href))}">${esc(r.label)}</a>`).join('')}</div></aside></div></article>${adSlot('in-article')}`;
+    main.innerHTML = `${adSlot('banner')}<article class="colony-page"><header class="page-command"><div><div class="breadcrumb"><a href="${esc(categoryHref(c.id))}">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p></div></header>${p.id === 'winter-food-calculator' ? '{{winterPlanner}}' : p.id === 'crop-guide' ? '{{fieldPlanner}}' : ''}<div class="article-layout"><div>${sectionsHTML(p.sections)}${relatedBlock(p)}${sourceNotes(p)}</div><aside class="article-rail"><div class="work-priority"><b>Quick Facts</b>${p.facts.map((x, i) => `<div><span>${priority[i % priority.length]}</span>${esc(x)}</div>`).join('')}</div><div class="inspection-panel"><b>Inspection</b><a href="${esc(categoryHref(c.id))}">Category: ${esc(c.title)}</a>${relatedPages(p, 5).map((r) => `<a href="${esc(hrefFor(r.href))}">${esc(r.label)}</a>`).join('')}</div></aside></div></article>${adSlot('in-article')}`;
   }
   function renderInfo(slug) {
     const p = D.infoPages[slug];

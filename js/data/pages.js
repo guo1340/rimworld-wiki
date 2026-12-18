@@ -3017,7 +3017,7 @@
         "communityWiki",
         "officialSite"
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "scope": "RimWorld 1.7 · Unmodded game",
       "references": [
         {

@@ -1,0 +1,22 @@
+#field-plan {
+  background: #1b1b1a;
+  border: 1px solid var(--line2);
+  padding: clamp(12px, 2vw, 24px);
+  margin-block: 18px;
+  line-height: 1.5;
+  scroll-margin-top: 100px;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+#field-plan h2 { margin: 0; font: 700 24px/1.2 var(--font-head); }
+#field-plan p { font-size: 15px; color: var(--muted); margin-block: 8px 14px; }
+#field-plan .field-pair { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,250px),1fr)); gap: 14px; margin-block: 12px; }
+#field-plan fieldset { min-width: 0; border: 1px solid var(--line2); margin: 0; padding: 10px; }
+#field-plan legend, #field-plan [role=status] { color: #e5cb9c; font-weight: bold; font-size: 19px; }
+#field-plan label { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; justify-content: space-between; padding-block: 3px; }
+#field-plan input, #field-plan button { font: inherit; font-size: 16px; padding: 8px; background: #111; color: #eee; border: 1px solid #797972; min-height: 44px; }
+#field-plan input { width: 8em; max-width: 100%; }
+#field-plan button, #field-plan summary { cursor: pointer; color: #e5cb9c; }
+#field-plan :focus-visible { outline: 2px solid #e5cb9c; outline-offset: 2px; }
+#field-plan [aria-live] { border-left: 4px solid #92b887; padding: 10px 14px; background: #252c25; }
+#field-plan .field-detail { margin: 0; color: #eee; }

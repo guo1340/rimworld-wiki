@@ -99,12 +99,17 @@ function buildPage(template, route) {
   if (planner) {
     html = html.replace('</head>', '  <link rel="stylesheet" href="/css/winter-food.css" />\n    <script defer src="/js/winter-food.js"></script>\n  </head>');
   }
-  if (planner || M.routeInfo(route).kind === 'info') {
+  const fields = route === '/farming/crop-guide';
+  if (fields) {
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/field-plan.css" />\n    <script defer src="/js/field-plan.js"></script>\n  </head>');
+  }
+  if (planner || fields || M.routeInfo(route).kind === 'info') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   html = html.replace(/<!-- rww:head -->[\s\S]*?<!-- \/rww:head -->/, '<!-- rww:head -->\n' + headBlock(route) + '\n    <!-- /rww:head -->');
   html = html.replace(/<script type="application\/ld\+json" id="rww-jsonld">[\s\S]*?<\/script>/, '<script type="application/ld+json" id="rww-jsonld">' + JSON.stringify(M.jsonLdFor(route)) + '</script>');
   html = applyChrome(html, renderMain(route));
+  if (fields) html = html.replace('{{fieldPlanner}}', readPartial('field-plan'));
   if (planner) html = html.replace('{{winterPlanner}}', readPartial('winter-food'));
   return normalizeInternalLinks(html);
 }

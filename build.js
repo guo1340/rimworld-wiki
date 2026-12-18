@@ -148,7 +148,7 @@ function writeSitemap(allRoutes) {
       : [info.page?.lastUpdated, r === '/' ? D.site.homeUpdated : null];
     const modified = [D.site.lastUpdated, ...dates.filter(Boolean)].sort().pop();
     const depth = r.split('/').filter(Boolean).length;
-    return `  <url><loc>${loc}</loc><lastmod>${modified}</lastmod><changefreq>${r === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r === '/' ? '1.0' : (depth === 1 ? '0.8' : '0.7')}</priority></url>`;
+    return `  <url><loc>${loc}</loc><lastmod>${r === '/privacy-policy' ? '2026-12-18' : modified}</lastmod><changefreq>${r === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r === '/' ? '1.0' : (depth === 1 ? '0.8' : '0.7')}</priority></url>`;
   }).join('\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`, 'utf8');
 }

@@ -458,7 +458,7 @@
       "title": "Randy Random",
       "sub": "Storyteller AI",
       "href": "/storyteller-ai/randy-random",
-      "tags": "Randy turns probability into colony folklore. Random pacing Event clusters Quiet years Bad luck Challenge runs Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Should you send your best defenders away just after a raid? Test the home roster against two threats in a row and compare Randy’s raid points with quest threats. Caravan staffing point cap raid size"
     },
     {
       "title": "Royalty DLC Guide",

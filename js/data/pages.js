@@ -4759,73 +4759,52 @@
       "category": "storyteller-ai",
       "id": "randy-random",
       "title": "Randy Random",
-      "summary": "Randy turns probability into colony folklore.",
+      "summary": "Should you send your best defenders away just after a raid? Test the home roster against two threats in a row and compare Randy’s raid points with quest threats.",
       "facts": [
-        "Random pacing",
-        "Event clusters",
-        "Quiet years",
-        "Bad luck",
-        "Challenge runs"
+        "No reliable post-raid break",
+        "Ordinary raid factor 0.5× to 1.5×",
+        "Separate quest calculation"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Randy turns probability into colony folklore.</p>"
+          "h": "Can the caravan leave today?",
+          "body": "<p>Leave only if the colonists staying home can handle another attack now. Randy Random can send major threats close together. Winning the last fight gives you no dependable departure window.</p><p>Try this roster check. You have six defenders, two recovering and two more booked for a trade run. That leaves two ready at home. Suppose your fallback needs one shooter at each of two doors and someone free to rescue a casualty. You need three people. Keep one traveler home or wait until one of the injured defenders is ready. The extra person covers a job, not a guaranteed victory.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Why the last raid is a poor benchmark",
+          "body": "<p>Suppose an ordinary raid has <strong>800 points</strong> before Randy’s random factor. At 0.5× it gets 400 points. At 1.5× it gets 1,200. That is a threefold spread with the starting budget held constant. These are points, not a count of enemies. Raid type can change the result further.</p><p>Even the usual 10,000-point cap comes <strong>before</strong> this roll. At the cap, the upper end of this step is 15,000 points. If your small home squad barely survived a light attack, use the jobs it struggled to cover to decide who stays behind.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Random pacing",
-            "Event clusters",
-            "Quiet years",
-            "Bad luck",
-            "Challenge runs"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Should you take a two-star quest instead?",
+          "body": "<p>A quest with a major threat uses a separate calculation. Consider an ordinary non-endgame quest starting from the same hypothetical 800 points. Two stars double that to 1,600. The quest factor of 0.7× to 1.3× gives <strong>1,120 to 2,080</strong> points at this step. Do not apply Randy’s multiplier again.</p><p>Even the low end in that example approaches the high end of the ordinary raid. If the quest would need your traveling shooters back, keep them at home until the threat is dealt with or decline the offer. A quiet few days before the quest cannot tell you what else will arrive.</p>"
         }
       ],
       "related": [
         {
-          "label": "Random pacing",
-          "href": "/storyteller-ai"
+          "label": "Compare Cassandra Classic",
+          "href": "/storyteller-ai/cassandra-classic"
         },
         {
-          "label": "Event clusters",
-          "href": "/storyteller-ai"
-        },
-        {
-          "label": "Quiet years",
-          "href": "/storyteller-ai"
+          "label": "Compare Phoebe Chillax",
+          "href": "/storyteller-ai/phoebe-chillax"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "datePublished": "2026-05-24",
+      "scope": "Unmodded RimWorld on PC. Community-documented storyteller settings, before raid type adjustments. Example budgets and defenders are hypothetical. Endgame events excluded.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · Randy’s event timing and random points range",
+          "url": "https://rimworldwiki.com/wiki/Randy_Random"
+        },
+        {
+          "label": "RimWorld Wiki · Cap order, quest multipliers and raid type adjustments",
+          "url": "https://rimworldwiki.com/wiki/Raid_points"
+        }
       ]
     },
     {

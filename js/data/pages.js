@@ -1973,73 +1973,67 @@
       "category": "combat",
       "id": "mechanoids",
       "title": "Mechanoids",
-      "summary": "Mechanoids punish soft cover and underprepared colonies.",
+      "summary": "Stop the scyther before it reaches your shooters. Check the pikeman’s firing lane before moving an EMP launcher forward. Its needle gun reaches 21 tiles farther than the launcher.",
       "facts": [
-        "Scythers",
-        "Centipedes",
-        "Lancers",
-        "Pikemen",
-        "Mech clusters"
+        "Scyther closes to melee",
+        "Lancer carries a charge lance",
+        "Pikeman carries a needle gun"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Mechanoids punish soft cover and underprepared colonies.</p>"
+          "h": "Which threat needs attention first?",
+          "body": "<p>Pause and check the distance to each mechanoid. A scyther near your firing line can force a gunner into melee and prevent that pawn from firing. If the ranged enemies are still behind a wall, use that time to focus on the scyther.</p><p>Change your plan if the scyther is isolated and a lancer already has a shot at an exposed colonist. Move that colonist behind a wall first. A charge lance fires slowly but a single hit can destroy a limb. Avoid sending a melee fighter across open ground just because lancers and pikemen are weaker up close.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Check the lane before committing an EMP launcher",
+          "body": "<p>Assume a clear, straight row of tiles. Measure from the shooter to the target tile. The table compares direct targeting range only. It ignores blast radius, scatter, cover and hit chance.</p><table><thead><tr><th>Weapon</th><th>Range</th><th>At 38 tiles</th></tr></thead><tbody><tr><td>Pikeman needle gun</td><td>44.9</td><td>In range</td></tr><tr><td>Lancer charge lance</td><td>32.9</td><td>Out</td></tr><tr><td>EMP launcher</td><td>23.9</td><td>Out</td></tr></tbody></table><p>At 30 tiles both enemy guns can reach your launcher while the launcher still cannot target either shooter directly. If you can break the line of sight at a corner, let them close to 23 tiles or less before exposing the launcher. Check for a scyther coming around that same corner.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Scythers",
-            "Centipedes",
-            "Lancers",
-            "Pikemen",
-            "Mech clusters"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Spend the stun window",
+          "body": "<p>A Normal EMP launcher hit deals 50 EMP damage and stuns a susceptible mechanoid for 25 seconds at normal game speed. It deals no physical damage. Have other shooters ready to attack during the stun and keep friendly shield belts out of the blast.</p><p>Adaptation starts when the stun lands. It lasts 2,200 ticks, about 36.67 seconds. That leaves roughly 11.67 seconds after this stun ends when the target can act but still resists another EMP stun. Check for the Adapted status before firing again. If another mechanoid is closing and has no immunity, switch targets.</p>"
         }
       ],
       "related": [
         {
-          "label": "Scythers",
-          "href": "/combat"
+          "label": "Melee combat",
+          "href": "/combat/melee-combat"
         },
         {
-          "label": "Centipedes",
-          "href": "/combat"
-        },
-        {
-          "label": "Lancers",
-          "href": "/combat"
+          "label": "Ranged combat",
+          "href": "/combat/ranged-combat"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "RimWorld 1.7, unmodded combat against hostile scythers, lancers and pikemen. Normal quality EMP launcher. Distances are hypothetical and times use 1× speed.",
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Scyther",
+          "label": "Scyther melee pressure"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Lancer",
+          "label": "Lancer weapon and injury risk"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Pikeman",
+          "label": "Pikeman weapon and close combat"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Charge_lance",
+          "label": "Charge lance range"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Needle_gun",
+          "label": "Needle gun range"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/EMP_launcher",
+          "label": "EMP range, stun duration and adaptation"
+        }
       ]
     },
     {

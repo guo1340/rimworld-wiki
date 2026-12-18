@@ -236,7 +236,7 @@
       "title": "Mechanoids",
       "sub": "Combat",
       "href": "/combat/mechanoids",
-      "tags": "Mechanoids punish soft cover and underprepared colonies. Scythers Centipedes Lancers Pikemen Mech clusters Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Stop the scyther before it reaches your shooters. Check the pikeman’s firing lane before moving an EMP launcher forward. Its needle gun reaches 21 tiles farther than the launcher. Scyther closes to melee Lancer carries a charge lance Pikeman carries a needle gun Which threat needs attention first? Check the lane before committing an EMP launcher Spend the stun window"
     },
     {
       "title": "Armor Guide",

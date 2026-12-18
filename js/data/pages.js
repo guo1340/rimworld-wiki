@@ -3939,73 +3939,67 @@
       "category": "biomes",
       "id": "ice-sheet",
       "title": "Ice Sheet",
-      "summary": "Ice sheet survival is a challenge run in temperature, food and power math.",
+      "summary": "Check for stony soil and a steam geyser before committing to hydroponics. One geothermal generator can run a small indoor farm, but a single extra heater can erase your margin.",
       "facts": [
-        "Cold",
-        "No soil",
-        "No wood",
-        "Hydroponics",
-        "Trade dependence"
+        "One geothermal generator supplies 3,600 W.",
+        "A sun lamp uses 2,900 W from 06:00 to 19:12.",
+        "Each powered basin draws 70 W around the clock."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Ice sheet survival is a challenge run in temperature, food and power math.</p>"
+          "h": "Check the ground before you buy basins",
+          "body": "<p>Inspect the edges of hills and mountains for patches of stony soil. If you find ground suitable for your crop, enclose it, roof the room and provide heat and a sun lamp. Starting on that patch saves the continuous power draw of basins. Keep food in reserve while you set up. Animals are scarce on the ice sheet.</p><p>Look for a nearby steam geyser too. Enclosing one can warm a shelter before you have electric heating. Keep an eye on the room temperature. Heat continues after you build a geothermal generator, and a small sealed room can overheat. Open a vent to release excess heat.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Can one generator run four basins?",
+          "body": "<p>Assume a dedicated 3,600 W geothermal supply, no battery, one sun lamp and two heaters both actively heating. The only other loads are four hydroponics basins inside the lit area. Count every device at the same moment.</p><ul><li><strong>With the lamp on</strong>, the heaters draw 2 × 175 = 350 W and the basins draw 4 × 70 = 280 W. Add 2,900 W for the lamp to get 3,530 W. Just 70 W remains.</li><li><strong>With the lamp off</strong>, the same heaters and basins draw 630 W. That leaves 2,970 W spare. Checking the grid at midnight can make a struggling farm look comfortable.</li></ul><p>A fifth basin would use the last 70 W during the day. If the room instead needs a third active heater, even the four-basin setup reaches 3,705 W, a deficit of 105 W. Add power or reduce the load before planting. Neither calculation guarantees that two heaters can warm your particular room.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Cold",
-            "No soil",
-            "No wood",
-            "Hydroponics",
-            "Trade dependence"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "When the room looks warm but the crop fails",
+          "body": "<p>Check the grid while the lamp is on and the heaters are working. A heater drawing just 17 W has reached its target and can return to 175 W as the room cools. Check basin power separately after dark. Plants in unpowered basins wither quickly even when the room stays warm.</p><p>If keeping the basins online is the problem, use any suitable soil first. That removes the pump load and one way to lose a crop. The room still needs heat and light. Keep an emergency food supply for interruptions such as solar flares.</p>"
         }
       ],
       "related": [
         {
-          "label": "Cold",
-          "href": "/biomes"
+          "label": "Plan geothermal power",
+          "href": "/power/geothermal"
         },
         {
-          "label": "No soil",
-          "href": "/biomes"
+          "label": "Compare crops",
+          "href": "/farming/crop-guide"
         },
         {
-          "label": "No wood",
-          "href": "/biomes"
+          "label": "Budget food until harvest",
+          "href": "/farming/winter-food-calculator"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Unmodded RimWorld 1.6 Ice Sheet, standard indoor crops. Assumes geothermal power, sun lamps and hydroponics are unlocked. Sea Ice excluded.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · Stony soil, wildlife and shelter",
+          "url": "https://rimworldwiki.com/wiki/Ice_sheet"
+        },
+        {
+          "label": "RimWorld Wiki · Geyser heat and electrical output",
+          "url": "https://rimworldwiki.com/wiki/Geothermal_generator"
+        },
+        {
+          "label": "RimWorld Wiki · Lamp schedule and draw",
+          "url": "https://rimworldwiki.com/wiki/Sun_lamp"
+        },
+        {
+          "label": "RimWorld Wiki · Continuous load and power failures",
+          "url": "https://rimworldwiki.com/wiki/Hydroponics_basin"
+        },
+        {
+          "label": "RimWorld Wiki · Active and standby power",
+          "url": "https://rimworldwiki.com/wiki/Heater"
+        }
       ]
     },
     {

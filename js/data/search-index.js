@@ -392,7 +392,7 @@
       "title": "Ice Sheet",
       "sub": "Biomes",
       "href": "/biomes/ice-sheet",
-      "tags": "Ice sheet survival is a challenge run in temperature, food and power math. Cold No soil No wood Hydroponics Trade dependence Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Check for stony soil and a steam geyser before committing to hydroponics. One geothermal generator can run a small indoor farm, but a single extra heater can erase your margin. One geothermal generator supplies 3,600 W. A sun lamp uses 2,900 W from 06:00 to 19:12. Each powered basin draws 70 W around the clock. Check the ground before you buy basins Can one generator run four basins? When the room looks warm but the crop fails"
     },
     {
       "title": "Jungle",

@@ -383,10 +383,10 @@
       "tags": "Temperate forest is forgiving enough to teach the game without removing danger. Weather Growing season Wood Animals Beginner difficulty Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "Desert",
+      "title": "Desert Survival: First Harvest and Cooling",
       "sub": "Biomes",
       "href": "/biomes/desert",
-      "tags": "Desert colonies trade disease pressure for heat, sparse wood and food planning. Heat Low wood Soil Stone Caravans Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Keep your shelter off the best growing patch. Compare rice and potatoes against the day your food runs out, then budget wood for a cool room. Passive cooler sand fertility food deadline"
     },
     {
       "title": "Ice Sheet",

@@ -3861,74 +3861,78 @@
     {
       "category": "biomes",
       "id": "desert",
-      "title": "Desert",
-      "summary": "Desert colonies trade disease pressure for heat, sparse wood and food planning.",
+      "title": "Desert Survival: First Harvest and Cooling",
+      "summary": "Keep your shelter off the best growing patch. Compare rice and potatoes against the day your food runs out, then budget wood for a cool room.",
       "facts": [
-        "Heat",
-        "Low wood",
-        "Soil",
-        "Stone",
-        "Caravans"
+        "Ordinary Desert",
+        "70% minimum for rice and potatoes",
+        "10 wood per day per passive cooler",
+        "17°C passive cooling limit"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Desert colonies trade disease pressure for heat, sparse wood and food planning.</p>"
+          "h": "Mark the field before placing the walls",
+          "body": "<p>On an ordinary Desert map, look for a patch of 100% soil first. Mark it for crops and put the first shelter beside it on buildable ground. Wild animals and arable land are scarce here. Covering the patch with rooms can cost you the only harvest that would arrive before your starting food runs out.</p><p>Check the tile’s temperatures and growing period. A cold desert can leave you with a short season. On a hot tile, decide where people can get out of the heat while the field grows. This plan assumes outdoor planting conditions are suitable now.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Will the crop beat your food deadline?",
+          "body": "<p>Suppose you have <strong>seven days of food</strong> and can sow immediately. Count from sowing, then allow time to harvest and haul. These estimates include nightly plant rest and assume good light, suitable temperatures and normal yield.</p><ul><li><strong>100% soil.</strong> Rice takes about 5.54 days. You have roughly 1.46 days left for delays and work. Potatoes take about 10.71 days, too late for this first meal.</li><li><strong>70% ground.</strong> Rice takes about 7.91 days and potatoes about 12.17. Even the rice misses the deadline by about 0.91 day before harvest work. Secure more food first.</li><li><strong>Sand.</strong> Ordinary sand has 10% fertility. Both crops require at least 70%. A larger zone on sand cannot solve this shortage.</li></ul>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Heat",
-            "Low wood",
-            "Soil",
-            "Stone",
-            "Caravans"
-          ]
+          "h": "When potatoes earn the poorer ground",
+          "body": "<p>Once you have enough food to wait, compare harvests on the same 70% patch. At full yield, 12 rice plants give 72 rice in about 7.91 days. The same space gives 132 potatoes in about 12.17 days. That averages about <strong>9.1 rice or 10.8 potatoes per day</strong> across the patch, ignoring time between plantings.</p><p>Choose rice for an earlier delivery. Choose potatoes here for more units per growing day if you can wait for the whole field. Those averages describe production over time. You still need food on hand until harvest.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "How long can the cool room last?",
+          "body": "<p>If you have researched passive cooling, one passive cooler costs 50 wood to build. Check its actual fuel level before planning a second room. A full 50 wood lasts five days at 10 wood per day. To keep that full unit going for seven days, reserve another <strong>20 wood</strong> for refueling. That assumes continuous use and no other draws on the reserve.</p><p>Use the room for people. A passive cooler cannot cool below 17°C, so it cannot refrigerate a harvest. For cold storage, use a powered cooler with its cold side facing the enclosed, roofed room and its hot side exhausting outdoors. Check the room temperature before moving perishables in.</p>"
         }
       ],
       "related": [
         {
-          "label": "Heat",
-          "href": "/biomes"
+          "label": "Compare outdoor crops",
+          "href": "/farming/crop-guide"
         },
         {
-          "label": "Low wood",
-          "href": "/biomes"
+          "label": "Calculate food until harvest",
+          "href": "/farming/winter-food-calculator"
         },
         {
-          "label": "Soil",
-          "href": "/biomes"
+          "label": "Plan a freezer",
+          "href": "/base-building/freezer-design"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "datePublished": "2026-05-24",
+      "scope": "Unmodded Desert, outdoor crops at normal yield. Illustrative estimates from the listed community references. Extreme Desert excluded.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · Arable land, wildlife, wood and climate",
+          "url": "https://rimworldwiki.com/wiki/Desert"
+        },
+        {
+          "label": "RimWorld Wiki · Sand and soil fertility",
+          "url": "https://rimworldwiki.com/wiki/Terrain"
+        },
+        {
+          "label": "RimWorld Wiki · Rice growth and yield",
+          "url": "https://rimworldwiki.com/wiki/Rice_plant"
+        },
+        {
+          "label": "RimWorld Wiki · Potato growth and yield",
+          "url": "https://rimworldwiki.com/wiki/Potato_plant"
+        },
+        {
+          "label": "RimWorld Wiki · Construction, fuel and temperature limit",
+          "url": "https://rimworldwiki.com/wiki/Passive_cooler"
+        },
+        {
+          "label": "RimWorld Wiki · Power, enclosure and hot side",
+          "url": "https://rimworldwiki.com/wiki/Cooler"
+        }
       ]
     },
     {

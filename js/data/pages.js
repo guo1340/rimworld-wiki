@@ -3769,73 +3769,63 @@
       "category": "biomes",
       "id": "temperate-forest",
       "title": "Temperate Forest",
-      "summary": "Temperate forest is forgiving enough to teach the game without removing danger.",
+      "summary": "With five good growing days left, the same rice crop can mature on rich soil and miss the deadline on ordinary soil. Pick the clearing before you sow.",
       "facts": [
-        "Weather",
-        "Growing season",
-        "Wood",
-        "Animals",
-        "Beginner difficulty"
+        "Rice takes about 3.96 days on rich soil.",
+        "Allow about 5.54 days on ordinary soil.",
+        "These growth times exclude sowing and harvesting."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Temperate forest is forgiving enough to teach the game without removing danger.</p>"
+          "h": "Keep the best clearing for the last sowing",
+          "body": "<p>Temperate forest gives you trees for building and fertile clearings for crops. Before laying out a workshop, inspect the open ground near your food store. If one clearing has rich soil and another has ordinary soil, try putting the workshop beside the rich patch so it stays available for a late crop.</p><p>Draw a separate growing zone around the rich tiles. That lets you plant a small block of rice without committing a grower to the surrounding slower ground. Check for trees that still need cutting before you count the space as ready.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Compare three plots against a five-day window",
+          "body": "<p>Suppose a rice plant has just been sown. You expect five days of suitable conditions and want half a day for harvesting and hauling. That leaves 4.50 days for growth. The following times include the plant’s nightly rest.</p><ul><li><strong>Rich soil at 140% fertility.</strong> About 3.96 days to maturity leaves 0.54 days beyond your work allowance.</li><li><strong>Ordinary soil at 100%.</strong> About 5.54 days to maturity misses the growth deadline by 1.04 days.</li><li><strong>Stony soil at 70%.</strong> About 7.91 days to maturity misses it by 3.41 days.</li></ul><p>The margin belongs to each plant. If the last row goes in a day after the first, even the rich plot misses your planned cutoff for that row. Start with the area your grower can finish today.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Weather",
-            "Growing season",
-            "Wood",
-            "Animals",
-            "Beginner difficulty"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "What to count for winter",
+          "body": "<p>Inspect a rice plant when the weather turns. A reduced temperature multiplier means the ideal calendar is too optimistic. Keep the unharvested rice out of your <a href=\"/farming/winter-food-calculator/\">winter food calculation</a> and check how long your existing stock will last.</p><p>If you have six suitable days instead of five, ordinary soil looks close. But six minus your half-day allowance leaves 5.50 days, still a little short of 5.54. Treat any harvest from that patch as extra food.</p>"
         }
       ],
       "related": [
         {
-          "label": "Weather",
-          "href": "/biomes"
+          "label": "Compare crops",
+          "href": "/farming/crop-guide"
         },
         {
-          "label": "Growing season",
-          "href": "/biomes"
+          "label": "Soil fertility",
+          "href": "/farming/soil-fertility"
         },
         {
-          "label": "Wood",
-          "href": "/biomes"
+          "label": "Winter food calculator",
+          "href": "/farming/winter-food-calculator"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "RimWorld base game, outdoor rice with suitable light and temperature. The five-day window and half-day work allowance are examples. Times use rounded growth estimates.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · Wood and fertile clearings",
+          "url": "https://rimworldwiki.com/wiki/Temperate_forest"
+        },
+        {
+          "label": "RimWorld Wiki · Soil fertility and temperature effects",
+          "url": "https://rimworldwiki.com/wiki/Plants"
+        },
+        {
+          "label": "RimWorld Wiki · Growth including nightly rest",
+          "url": "https://rimworldwiki.com/wiki/Rice_plant"
+        },
+        {
+          "label": "RimWorld Wiki · Choosing crops by zone",
+          "url": "https://rimworldwiki.com/wiki/Growing_zone"
+        }
       ]
     },
     {
@@ -3986,73 +3976,63 @@
       "category": "biomes",
       "id": "jungle",
       "title": "Jungle",
-      "summary": "Jungle gives growth and disease in equal measure.",
+      "summary": "On a tropical rainforest map, decide which colonists to protect before your penoxycyline runs low. Count the next three rounds and leave a backup doctor available.",
       "facts": [
-        "Disease",
-        "Fertility",
-        "Animals",
-        "Heat",
-        "Vegetation"
+        "Rainforest disease events average 35 days apart.",
+        "Penoxycyline blocks three diseases.",
+        "Each crafted dose costs two neutroamine."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Jungle gives growth and disease in equal measure.</p>"
+          "h": "Read the biome name on the world map",
+          "body": "<p>This guide covers tropical rainforest. The dense vegetation and long growing opportunities make it tempting to put everyone to work clearing land. Before sending your only doctor away, check who would tend the colony if that pawn came down with malaria.</p><p>The rainforest has a mean interval of 35 days between disease events, compared with 50 in temperate forest. Those figures describe averages. You can still have a second outbreak while the first group is recovering.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Which jobs would stop if someone got sick?",
+          "body": "<p>Suppose one pawn handles most tending and another is your only dependable cook. If you have limited stock, consider covering those two first. Set up a second colonist to tend patients and have someone ready to take over meals. If several people can cook but only one can grow your next crop, change your second choice.</p><p>While active, penoxycyline prevents malaria, sleeping sickness and plague. It does nothing for flu, wound infections or an illness already under way. If the alert has already fired, check who actually got sick and arrange care for them.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Disease",
-            "Fertility",
-            "Animals",
-            "Heat",
-            "Vegetation"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Can eight doses cover four colonists?",
+          "body": "<p>Plan for 15 days, starting with nobody protected. Use a five-day schedule. Give the first round on day 1 and repeat on days 6 and 11. Day 16 starts the next budget.</p><ul><li><strong>Four colonists.</strong> Three rounds take 12 doses. Your eight cover the first two rounds. You need four more by day 11.</li><li><strong>Two priority colonists.</strong> Three rounds take six doses, leaving two. You can cover one more round for the same pair on day 16 if nothing else uses that stock.</li></ul><p>If you have researched Penoxycyline production and built a drug lab, crafting the four missing doses costs eight neutroamine. Check that stock before committing to the larger group. Recount after a missed dose or a change in the roster.</p>"
         }
       ],
       "related": [
         {
-          "label": "Disease",
-          "href": "/biomes"
+          "label": "Compare temperate forest",
+          "href": "/biomes/temperate-forest"
         },
         {
-          "label": "Fertility",
-          "href": "/biomes"
+          "label": "Disease guide",
+          "href": "/medical/disease-guide"
         },
         {
-          "label": "Animals",
-          "href": "/biomes"
+          "label": "Drug guide",
+          "href": "/medical/drug-guide"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "RimWorld base game, tropical rainforest. The example assumes on-time doses and no other use of the stock. Disease intervals are biome averages.",
+      "references": [
+        {
+          "label": "RimWorld Wiki · Rainforest conditions and disease events",
+          "url": "https://rimworldwiki.com/wiki/Tropical_rainforest"
+        },
+        {
+          "label": "RimWorld Wiki · Disease interval for comparison",
+          "url": "https://rimworldwiki.com/wiki/Temperate_forest"
+        },
+        {
+          "label": "RimWorld Wiki · Prevention, timing and crafting",
+          "url": "https://rimworldwiki.com/wiki/Penoxycyline"
+        },
+        {
+          "label": "RimWorld Wiki · Malaria and existing cases",
+          "url": "https://rimworldwiki.com/wiki/Malaria"
+        }
       ]
     },
     {

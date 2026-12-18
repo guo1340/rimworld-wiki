@@ -380,7 +380,7 @@
       "title": "Temperate Forest",
       "sub": "Biomes",
       "href": "/biomes/temperate-forest",
-      "tags": "Temperate forest is forgiving enough to teach the game without removing danger. Weather Growing season Wood Animals Beginner difficulty Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "With five good growing days left, the same rice crop can mature on rich soil and miss the deadline on ordinary soil. Pick the clearing before you sow. Rice takes about 3.96 days on rich soil. Allow about 5.54 days on ordinary soil. These growth times exclude sowing and harvesting. Keep the best clearing for the last sowing Compare three plots against a five-day window What to count for winter"
     },
     {
       "title": "Desert Survival: First Harvest and Cooling",
@@ -398,7 +398,7 @@
       "title": "Jungle",
       "sub": "Biomes",
       "href": "/biomes/jungle",
-      "tags": "Jungle gives growth and disease in equal measure. Disease Fertility Animals Heat Vegetation Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "On a tropical rainforest map, decide which colonists to protect before your penoxycyline runs low. Count the next three rounds and leave a backup doctor available. Rainforest disease events average 35 days apart. Penoxycyline blocks three diseases. Each crafted dose costs two neutroamine. Read the biome name on the world map Which jobs would stop if someone got sick? Can eight doses cover four colonists?"
     },
     {
       "title": "Tundra Survival from Landing to the First Thaw",

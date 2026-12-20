@@ -4405,44 +4405,28 @@
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Mechanoids are immune to diplomacy and very interested in testing armor.</p>"
+          "h": "Treat the hive as a permanent enemy",
+          "body": "<p>A Mechanoid Hive is a permanently hostile faction composed entirely of deadly, autonomously intelligent mechanoids.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Do not expect listed hazards to stop them",
+          "body": "<p>Hive mechanoids do not eat and are immune to temperature extremes, pain, fire, toxic buildup, autobong smokeleaf clouds, Emi Dynamo, solar flares, and rot stink.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Mechs",
-            "Clusters",
-            "No negotiation",
-            "EMP",
-            "Heavy weapons"
-          ]
+          "h": "Read mech forces by unit role",
+          "body": "<p>Mechanoid forces are specialized by unit type, with units performing their own roles.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
+          "h": "Judge smaller mech raids as higher individual threats",
+          "body": "<p>Mech raids generally bring fewer total enemies than human raids, but each mechanoid is generally more dangerous than an individual human raider.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
+          "h": "Differentiate immediate mech raids from staged ones",
+          "body": "<p>The hive can attack with standard raids, breach raids, and water emerge raids. Breach and water emerge are immediate attacks, while other Mech Hive raids stage before attacking.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
         },
         {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Do not treat hostile mechs as tamable or convertible",
+          "body": "<p>Mechanitors can create allied mechanoids, but hostile ones cannot be tamed or converted. Friendly mechs left uncontrolled for too long may turn feral, join a mech hive, and cannot be re-converted.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
         }
       ],
       "related": [

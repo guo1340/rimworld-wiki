@@ -2499,44 +2499,28 @@
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Power grids fail when batteries, conduits and load growth are treated casually.</p>"
+          "h": "Idle appliances can keep drawing power",
+          "body": "<p>Generators produce watts, and appliances consume them to function. Most appliances still use power when not actively used unless they are manually switched off, though some use less while on stand-by.</p><p><a href=\"https://rimworldwiki.com/wiki/Power\">Source</a></p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Unstored surplus does nothing",
+          "body": "<p>Power exists only inside a power grid and needs something to transport it. Any output that is neither used nor stored is wasted.</p><p><a href=\"https://rimworldwiki.com/wiki/Power\">Source</a></p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Batteries",
-            "Conduits",
-            "Short circuits",
-            "Switches",
-            "Redundancy"
-          ]
+          "h": "Power transporters only link by touch",
+          "body": "<p>Power moves through conduits, waterproof conduits, power switches, batteries, and generators or their equivalents. These transporters connect and carry power only when they are directly adjacent.</p><p><a href=\"https://rimworldwiki.com/wiki/Power\">Source</a></p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
+          "h": "Appliances connect without carrying power",
+          "body": "<p>Appliances are distinct from power transporters. They do not transport power themselves, but they can connect to a power transport without direct adjacency.</p><p><a href=\"https://rimworldwiki.com/wiki/Power\">Source</a></p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
+          "h": "A switch controls its connected lines",
+          "body": "<p>A power switch toggles the power of the conduit lines connected to it. That lets one switch control several appliances at once.</p><p><a href=\"https://rimworldwiki.com/wiki/Power_switch\">Source</a></p>"
         },
         {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Powered lines and wet equipment can short circuit",
+          "body": "<p>Power conduits can randomly short circuit whenever they are powered. Many power buildings or appliances can also short circuit while in rain or snow.</p><p><a href=\"https://rimworldwiki.com/wiki/Power\">Source</a></p>"
         }
       ],
       "related": [

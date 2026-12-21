@@ -140,19 +140,19 @@
       "title": "Health System",
       "sub": "Colonists",
       "href": "/colonists/health-system",
-      "tags": "Health is a chain of injuries, infections, scars, consciousness and treatment quality. Injuries Scars Infections Diseases Bionics Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Open Health and separate immediate threats from lasting damage. A colonist can survive every wound yet still be unable to do yesterday’s job at the same speed. Overview shows injuries and care settings. Look at the affected capacity. Use Operations for replacement parts. Read the whole pawn before a single wound Trace lost work capacity Decide what needs an operation"
     },
     {
       "title": "Mood System",
       "sub": "Colonists",
       "href": "/colonists/mood-system",
-      "tags": "Mood management keeps colonies from turning ordinary hardship into social collapse. Expectations Beauty Recreation Food quality Relationships Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Open Needs and compare the blue mood bar with the white target marker. If the marker has moved up, your changes may already be working even while the colonist is still at risk of a break. The target reacts before the bar. Check recreation tolerance by kind. Look for the thought shared by several pawns. Follow one thought through a meal When the whole workshop is unhappy When more free time does little"
     },
     {
       "title": "Relationships",
       "sub": "Colonists",
       "href": "/colonists/relationships",
-      "tags": "Relationships create weddings, rivalries, social fights and mood cascades. Marriage Rivals Social fights Family Opinion Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Read both colonists’ Social tabs before trying to solve a feud. One pawn can see a friend where the other sees a rival. Check each opinion and the events behind it. Opinion is directional. Rejected romance affects both pawns. Grief can outlast the event. Trace an argument to the right person After a romance attempt After a family loss"
     },
     {
       "title": "Passions",
@@ -224,7 +224,7 @@
       "title": "Ranged Combat",
       "sub": "Combat",
       "href": "/combat/ranged-combat",
-      "tags": "Ranged combat rewards firing lanes, weapon range and clean retreats. Firing lines Sniper tactics Assault rifles Cover Focus fire Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Choose a firing position by looking from the target back toward your shooter. Put cover between them, keep the target visible and decide where to retreat before firing. Use corners for narrow approaches. Keep a second line behind the first. Leave room to retreat before melee. Match the weapon to the opening Test the firing angle Concentrate fire, then fall back"
     },
     {
       "title": "Raid Types and Where to Defend",
@@ -242,7 +242,7 @@
       "title": "Armor Guide",
       "sub": "Combat",
       "href": "/combat/armor-guide",
-      "tags": "Armor turns lethal hits into survivable injuries when matched to the threat. Flak Recon Marine Cataphract Armor penetration Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Start with the body part you need to protect. A strong vest can save a torso and still leave a shooter’s arms exposed. Compare the actual gear in your stockpile, including its quality. Check the helmet separately. Read Sharp, Blunt and Heat independently. Each covering layer gets its own check. Spend the first upgrade on a gap When to move into power armor Read penetration as a subtraction"
     },
     {
       "title": "Weapon Tier List",
@@ -260,7 +260,7 @@
       "title": "Research Tree",
       "sub": "Research",
       "href": "/research/research-tree",
-      "tags": "Research order decides when a colony becomes stable, rich or dangerously overextended. Early priorities Tech progression Industrial path Spacer tech DLC tech Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Select the thing you want to build and trace its prerequisites backward. If you already know the technology, check whether the selected project needs a different bench or an extra unlock. A project switch preserves progress. Researchers share the selected project. Starting faction changes research cost. Solve an early power problem Plan the jump to advanced manufacturing When clicking the project is not enough"
     },
     {
       "title": "Best Research Order",
@@ -272,7 +272,7 @@
       "title": "Research Bench Types",
       "sub": "Research",
       "href": "/research/research-benches",
-      "tags": "Research benches are bottlenecks; upgrade them when the colony can support the power and space. Simple bench Hi-tech bench Multi-analyzer Cleanliness Research speed Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Keep a simple bench for early projects. Upgrade when the project requires hi-tech equipment or your researcher has enough uninterrupted work to justify a powered bench. Simple base factor 75% Hi-tech base factor 100% One analyzer can serve several desks. Choose a bench for the next project Decide whether speed justifies the power Place the analyzer once"
     },
     {
       "title": "Power Basics",
@@ -284,13 +284,13 @@
       "title": "Solar Power",
       "sub": "Power",
       "href": "/power/solar-power",
-      "tags": "Solar is clean and predictable until night, eclipse or bad battery planning. Efficiency Day cycle Batteries Panels Backup Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Size solar for the hours after sunset. A panel that covers the whole base at noon can still leave the freezer powerless before dawn. Solar panel research Construction 6 100 steel and 3 components per generator Read the light before moving a panel Budget one night from stored energy Decide what can wait until daylight"
     },
     {
       "title": "Wind Turbines",
       "sub": "Power",
       "href": "/power/wind-turbines",
-      "tags": "Wind turbines need protected clear space more than they need optimism. Spacing Obstacles Variable output Battery support Fields Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Select the turbine and inspect the white rectangle on both sides. Clear blocked tiles before buying another turbine. When the entire row slows together, check wind speed. Electricity research Construction 4 100 steel and 2 components Reserve the air path Make the field do two jobs Separate wind changes from obstruction"
     },
     {
       "title": "Geothermal Power from Geyser to Grid",
@@ -302,7 +302,7 @@
       "title": "Chemfuel",
       "sub": "Power",
       "href": "/power/chemfuel",
-      "tags": "Chemfuel is portable power, mortar supply and a fire hazard in one resource. Generators Boomalopes Refining Storage Fire risk Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Use chemfuel for predictable output when a hauler can keep the tank filled. A lightly loaded generator burns fuel just as fast as one running at capacity. 1,000 W while operating 30 fuel per tank 4.5 fuel per day Choose a fuel supply you can maintain Plan the second delivery Protect the reserve"
     },
     {
       "title": "Power Grid Design for Overnight Outages",
@@ -350,13 +350,13 @@
       "title": "Disease Guide",
       "sub": "Medical",
       "href": "/medical/disease-guide",
-      "tags": "Disease survival is bed rest, medicine quality and doctor availability. Plague Flu Malaria Immunity gain Treatment quality Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "For flu, plague and malaria, compare disease severity with immunity more than once. A lead that is shrinking calls for attention, especially when malaria is already affecting Blood Filtration. Tending slows disease progression. Rest and food affect immunity gain. Parasites use a different recovery rule. Read two observations Decide who needs the first visit Know when the rule changes Prevent the next outbreak"
     },
     {
       "title": "Surgery",
       "sub": "Medical",
       "href": "/medical/surgery",
-      "tags": "Surgery success depends on doctor skill, cleanliness, medicine and bed quality. Success chance Cleanliness Medicine quality Bed quality Bionics Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Compare the surgeon and the bed separately before scheduling an operation. A skilled doctor with injured hands or a poor operating room can make an elective implant a bad bet today. Check the selected side. Review medicine permissions. Leave room for a failed operation. Check the bill against supplies Compare the doctors on duty Choose where to operate"
     },
     {
       "title": "Prosthetics",
@@ -368,13 +368,13 @@
       "title": "Drug Guide",
       "sub": "Medical",
       "href": "/medical/drug-guide",
-      "tags": "Drugs are tools, trade goods and addiction risks. Go-juice Yayo Smokeleaf Wake-up Policies Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Open Assign and inspect the drug policy before blaming the schedule. A colonist allowed recreational use can take a drug even when the scheduled mood condition is false. Check each permission separately. Scheduling cannot eliminate hard-drug risks. Health and traits can change the decision. Find the route that allowed a dose Review the cost of a mood boost Distinguish combat effects from missed sleep"
     },
     {
       "title": "Blood and Injury System",
       "sub": "Medical",
       "href": "/medical/blood-injury-system",
-      "tags": "Bleeding, pain and consciousness decide whether a pawn walks away or becomes cargo. Bleeding Pain Consciousness Tending Rescue Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Use the blood loss tooltip to choose who gets help first. A colonist on the ground may be in pain shock while someone still standing is bleeding from several wounds. Check the whole-body entry. Tend every bleeding wound. Recheck the patient after rescue. Read the deadline Tend in place or carry to cover Reopen Health before moving on"
     },
     {
       "title": "Temperate Forest",
@@ -410,25 +410,25 @@
       "title": "Empire",
       "sub": "Factions",
       "href": "/factions/empire",
-      "tags": "The Empire brings permits, titles, psycasts and political consequences. Royalty DLC Titles Permits Quests Tribute Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Send the noble who can actually open trade. The Empire checks the rank of the negotiator, and an imperial ship requires a higher title than a visiting caravan. Caravans and settlements require Knight or Dame. Trade ships require Baron or Baroness. Hostility disables permits. Choose who receives the honor Finish the promotion before leaving Weigh support against rebellion"
     },
     {
       "title": "Pirates",
       "sub": "Factions",
       "href": "/factions/pirates",
-      "tags": "Pirates are persistent raid pressure with little diplomatic value. Hostility Raid styles Gear Capture Threats Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Save diplomatic gifts for another faction. A standard pirate gang stays hostile. Spend the first moments of a raid checking weapons and protecting anyone working outside. Pirate goodwill stays at −100. Look for explosive weapons before grouping up. Check loyalty before assigning a warden. Read the raiders, not the technology label Pick a position that survives the first exchange Decide whom to capture"
     },
     {
       "title": "Tribals",
       "sub": "Factions",
       "href": "/factions/tribals",
-      "tags": "Tribals bring numbers, low armor and early raid pressure. Low tech Large raids Melee Diplomacy Prisoners Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Check whether the tribe can make peace, then count attackers. A large group carrying bows and spears can overwhelm a thin firing line before your guns win the exchange. Gentle starts neutral. Fierce can become friendly. Savage stays hostile. Decide if a gift can prevent another raid Split the archers from the rush Weigh a captive against a new ally"
     },
     {
       "title": "Outlanders",
       "sub": "Factions",
       "href": "/factions/outlanders",
-      "tags": "Outlanders are trade partners, allies and modern raid threats. Technology Diplomacy Trade Raids Allies Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Check the union’s name and current goodwill before deciding whether to trade or fortify. Even a hostile rough union can become a trading partner. Industrial weapons Civil starts neutral Rough starts hostile Identify a negotiable enemy Set a target for the first gift Keep an ally available"
     },
     {
       "title": "Mechanoid Hive",
@@ -440,19 +440,19 @@
       "title": "Insects",
       "sub": "Factions",
       "href": "/factions/insects",
-      "tags": "Insects turn mountain bases into a security question. Infestations Hives Melee swarms Heat tactics Bait rooms Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Check for hives before planning the fight. An infestation inside a mountain can grow if left alone. Bugs erupting around a deep drill attack immediately and leave no hive to clear. Keep three standing spots behind a doorway. Clear workers before hurting a bug. Inspect adjoining rooms for hives. Locate the dangerous rooms Make the insects fight through a door Decide whether heat is worth the risk"
     },
     {
       "title": "Cassandra Classic",
       "sub": "Storyteller AI",
       "href": "/storyteller-ai/cassandra-classic",
-      "tags": "Cassandra escalates pressure in a readable but relentless curve. Pacing Event frequency Threat growth Beginner value Pressure Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Choose Cassandra if you want recurring pressure and a reason to keep repairs moving. When the first serious incident hits, keep enough defenders and supplies for a possible second one. A major threat window can hold two events. A cycle lasts 10.6 days. Difficulty is a separate setting. Mark a window instead of a raid date Choose the first repair after a fight Change the setting that caused trouble"
     },
     {
       "title": "Phoebe Chillax",
       "sub": "Storyteller AI",
       "href": "/storyteller-ai/phoebe-chillax",
-      "tags": "Phoebe gives more breathing room, which can make rare threats feel sharper. Long gaps Recovery time Sudden danger Builder play Difficulty Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Pick Phoebe for more time between major threats. Check defenses after a building boom because the attack at the end of the lull can still hit as hard as Cassandra’s. One regular major threat per active window. The cycle spans 16 days. Quiet time can hide a growing equipment gap. Read the first two windows Use the break to test the new base When the next threat feels too large"
     },
     {
       "title": "Randy Random",
@@ -464,25 +464,25 @@
       "title": "Royalty DLC Guide",
       "sub": "DLC",
       "href": "/dlc/royalty",
-      "tags": "Royalty adds titles, psycasts, permits and Empire politics. Psycasts Titles Permits Empire quests Honor Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Choose whether you want imperial support or just a psycaster. A title brings obligations alongside its powers. A colonist with Natural meditation can pursue an anima tree link without court appointments. Plan a throne room before Acolyte. Match meditation to the pawn. Reserve honor for urgent permit use. Decide whether to accept the next title When a psychic ability is unavailable Spend a permit on a real problem"
     },
     {
       "title": "Ideology DLC Guide",
       "sub": "DLC",
       "href": "/dlc/ideology",
-      "tags": "Ideology changes what the colony believes is moral, beautiful or unforgivable. Memes Precepts Rituals Slavery Specialist roles Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Build the belief system around an ordinary week of meals, work and construction. A precept about cutting trees can matter more on the first day than a ritual you hope to hold later. Memes describe core beliefs. Precepts govern specific behaviors. Specialists give up other work. Try the first meal on paper Assign roles after checking the work roster Plan for the next arrival"
     },
     {
       "title": "Biotech DLC Guide",
       "sub": "DLC",
       "href": "/dlc/biotech",
-      "tags": "Biotech adds genes, children, xenotypes, pollution and controllable mechanoids. Genes Xenotypes Children Mechanoids Pollution Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Pick the problem you want Biotech to solve first. A colony short on haulers needs a mechanitor and a waste plan. A colony raising children needs time for learning before the next growth moment. A mechlink lets a colonist control friendly mechs. Unfrozen wastepacks can leak pollution. Implanted xenogenes do not pass to children. Before starting another mech Reserve frozen storage for waste Check the next growth moment Separate ancestry from implants"
     },
     {
       "title": "Anomaly DLC Guide",
       "sub": "DLC",
       "href": "/dlc/anomaly",
-      "tags": "Anomaly adds entities, containment, rituals and darker event chains. Entities Containment Rituals Dark events Research Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Check your storyteller settings before looking for a monolith. Ambient Horror omits it. In a standard monolith game, set up study work and a containment site before advancing the threat. Inactive does not mean incident-free. Dark Study is a work assignment. Strong walls and doors improve containment. Choose when to investigate When the research tree stalls Build a cell before taking a captive Respond to the kind of threat"
     },
     {
       "title": "Best DLC Purchase Order",
@@ -494,7 +494,7 @@
       "title": "Vanilla Expanded",
       "sub": "Mods",
       "href": "/mods/vanilla-expanded",
-      "tags": "Vanilla Expanded is a family of mods that broadens RimWorld without abandoning its feel. Content scope Compatibility Performance Beginner friendliness Combinations Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Choose a single Vanilla Expanded module that changes a routine you already enjoy. For a colony with milk piling up, try the cooking module and its cheese press before changing farming, factions or combat. Check each module’s requirements. The framework supplies shared code. Test new recipes on a copy of the colony. Follow the required items Try a kitchen decision before adding more Find the module that changed behavior"
     },
     {
       "title": "Combat Extended",
@@ -506,7 +506,7 @@
       "title": "RimHUD",
       "sub": "Mods",
       "href": "/mods/rimhud",
-      "tags": "RimHUD improves pawn readability without changing colony balance. Interface Pawn panels Compatibility Performance Beginner value Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Try RimHUD if selecting a pawn still leaves you opening several tabs to spot trouble. Start with its integrated display and switch to a floating panel if the extra information crowds the map. Select a character or creature. Hover over the panel for the gear icon. Use a copied save to check other interface mods. Install one copy Fit the panel to your screen Check the warning against the pawn"
     },
     {
       "title": "Hospitality",
@@ -518,7 +518,7 @@
       "title": "Performance Fish",
       "sub": "Mods",
       "href": "/mods/performance-fish",
-      "tags": "Performance mods help large modlists survive their own ambition. Performance Compatibility Large colonies Modlists Testing Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Check the package before trying to fix a slow colony. The original Performance Fish manifest linked below lists RimWorld 1.4 and 1.5. For a newer game, stop unless the exact build you plan to use explicitly supports it. Check About.xml on the installed build. Preserve the original save and mod list. Compare simulation speed separately from drawing speed. Check the dependency chain Run a useful comparison Isolate a regression"
     },
     {
       "title": "Best Mods for Beginners",

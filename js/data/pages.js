@@ -628,219 +628,181 @@
       "category": "colonists",
       "id": "health-system",
       "title": "Health System",
-      "summary": "Health is a chain of injuries, infections, scars, consciousness and treatment quality.",
+      "summary": "Open Health and separate immediate threats from lasting damage. A colonist can survive every wound yet still be unable to do yesterday’s job at the same speed.",
       "facts": [
-        "Injuries",
-        "Scars",
-        "Infections",
-        "Diseases",
-        "Bionics"
+        "Overview shows injuries and care settings.",
+        "Look at the affected capacity.",
+        "Use Operations for replacement parts."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Health is a chain of injuries, infections, scars, consciousness and treatment quality.</p>"
+          "h": "Read the whole pawn before a single wound",
+          "body": "<p>First check for active bleeding and the blood loss estimate. Next look for infection or another advancing disease. A wound that has been tended can still become infected. If there are several infections, compare immunity against the worst one, since the infections can advance at different speeds.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Trace lost work capacity",
+          "body": "<p>Suppose an injured crafter works poorly after a raid. Inspect the arm and Manipulation, then look at pain and Consciousness. An arm injury can reduce Manipulation directly. Pain also lowers Consciousness and can impair several tasks at once. Reassess after the acute injury heals before deciding on a replacement.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Injuries",
-            "Scars",
-            "Infections",
-            "Diseases",
-            "Bionics"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Decide what needs an operation",
+          "body": "<p>An ordinary injury scar can leave a permanent penalty and ongoing pain. Compare the remaining capacity with what the pawn actually does. A missing leg on a frequent traveler is a clearer case for a bionic leg than a slight scar on a mostly stationary worker. Schedule the correct side in Operations and review the surgeon’s condition first.</p>"
         }
       ],
       "related": [
         {
-          "label": "Injuries",
-          "href": "/colonists"
+          "label": "Blood and Injury System",
+          "href": "/medical/blood-injury-system/"
         },
         {
-          "label": "Scars",
-          "href": "/colonists"
+          "label": "Disease Guide",
+          "href": "/medical/disease-guide/"
         },
         {
-          "label": "Infections",
-          "href": "/colonists"
+          "label": "Surgery",
+          "href": "/medical/surgery/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – Overview, capacities and Operations",
+          "url": "https://rimworldwiki.com/wiki/Health"
+        },
+        {
+          "label": "RimWorld Wiki – wounds, bleeding, pain and scars",
+          "url": "https://rimworldwiki.com/wiki/Injury"
+        },
+        {
+          "label": "RimWorld Wiki – infection risk after tending",
+          "url": "https://rimworldwiki.com/wiki/Infection"
+        },
+        {
+          "label": "RimWorld Wiki – leg replacement requirements",
+          "url": "https://rimworldwiki.com/wiki/Bionic_leg"
+        },
+        {
+          "label": "RimWorld Wiki – surgeon and operation modifiers",
+          "url": "https://rimworldwiki.com/wiki/Medical_Surgery_Success_Chance"
+        }
       ]
     },
     {
       "category": "colonists",
       "id": "mood-system",
       "title": "Mood System",
-      "summary": "Mood management keeps colonies from turning ordinary hardship into social collapse.",
+      "summary": "Open Needs and compare the blue mood bar with the white target marker. If the marker has moved up, your changes may already be working even while the colonist is still at risk of a break.",
       "facts": [
-        "Expectations",
-        "Beauty",
-        "Recreation",
-        "Food quality",
-        "Relationships"
+        "The target reacts before the bar.",
+        "Check recreation tolerance by kind.",
+        "Look for the thought shared by several pawns."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Mood management keeps colonies from turning ordinary hardship into social collapse.</p>"
+          "h": "Follow one thought through a meal",
+          "body": "<p>Suppose a hungry pawn finishes eating. The hunger penalty disappears immediately from the target while current mood takes time to catch up. A fine meal can also give a +5 thought for a day. Repeating the meal does not stack another +5, so inspect what is still dragging the target down.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "When the whole workshop is unhappy",
+          "body": "<p>Look for a recurring penalty from the surroundings. Filth, clutter and furnishings within view affect perceived beauty. Clean the area workers actually see and check their beauty need again. When only one worker is struggling, compare expectations and recent social losses before rebuilding the room.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Expectations",
-            "Beauty",
-            "Recreation",
-            "Food quality",
-            "Relationships"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "When more free time does little",
+          "body": "<p>Hover over Recreation. If the pawn already has time but shows high tolerance to one activity, add another kind. For example, try cerebral play alongside dexterity play instead of another copy of the same game. Wealthier colonies shed tolerance more slowly, so an old routine may stop meeting the need.</p>"
         }
       ],
       "related": [
         {
-          "label": "Expectations",
-          "href": "/colonists"
+          "label": "Relationships",
+          "href": "/colonists/relationships/"
         },
         {
-          "label": "Beauty",
-          "href": "/colonists"
-        },
-        {
-          "label": "Recreation",
-          "href": "/colonists"
+          "label": "Drug Guide",
+          "href": "/medical/drug-guide/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – Needs, thoughts and recovery",
+          "url": "https://rimworldwiki.com/wiki/Mood"
+        },
+        {
+          "label": "RimWorld Wiki – meal thought",
+          "url": "https://rimworldwiki.com/wiki/Fine_meal"
+        },
+        {
+          "label": "RimWorld Wiki – visible environment",
+          "url": "https://rimworldwiki.com/wiki/Beauty"
+        },
+        {
+          "label": "RimWorld Wiki – tolerance and variety",
+          "url": "https://rimworldwiki.com/wiki/Recreation"
+        }
       ]
     },
     {
       "category": "colonists",
       "id": "relationships",
       "title": "Relationships",
-      "summary": "Relationships create weddings, rivalries, social fights and mood cascades.",
+      "summary": "Read both colonists’ Social tabs before trying to solve a feud. One pawn can see a friend where the other sees a rival. Check each opinion and the events behind it.",
       "facts": [
-        "Marriage",
-        "Rivals",
-        "Social fights",
-        "Family",
-        "Opinion"
+        "Opinion is directional.",
+        "Rejected romance affects both pawns.",
+        "Grief can outlast the event."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Relationships create weddings, rivalries, social fights and mood cascades.</p>"
+          "h": "Trace an argument to the right person",
+          "body": "<p>Imagine a cook with +30 opinion of the builder while the builder has −35 toward the cook. Those values put them in different relationship categories. Check the builder’s negative entries first. Low opinion can lead to insults and a social fight, with injuries on both sides. If incidents recur, try different work areas and monitor whether the arguments stop.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "After a romance attempt",
+          "body": "<p>A rejection can hurt both opinions. For an established couple, check whether they want to share a bed and assign an appropriate double sleeping place. An accepted marriage proposal leads to engagement and a later ceremony. Confirm who is actually partnered before rearranging bedrooms.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Marriage",
-            "Rivals",
-            "Social fights",
-            "Family",
-            "Opinion"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "After a family loss",
+          "body": "<p>Check the relatives listed in Social, then inspect each affected colonist’s Needs. A loss can produce grief in a relative while someone who considered the same person a rival may react very differently. If several people are unhappy, match the names in their thoughts before assuming a shared problem with food or recreation.</p>"
         }
       ],
       "related": [
         {
-          "label": "Marriage",
-          "href": "/colonists"
+          "label": "Mood System",
+          "href": "/colonists/mood-system/"
         },
         {
-          "label": "Rivals",
-          "href": "/colonists"
-        },
-        {
-          "label": "Social fights",
-          "href": "/colonists"
+          "label": "Health System",
+          "href": "/colonists/health-system/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded PC game, ordinary social relations. Check any Ideology rules affecting couples.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – opinion, relatives and couples",
+          "url": "https://rimworldwiki.com/wiki/Social"
+        },
+        {
+          "label": "RimWorld Wiki – Needs, thoughts and recovery",
+          "url": "https://rimworldwiki.com/wiki/Mood"
+        },
+        {
+          "label": "RimWorld Wiki – family and rival reactions",
+          "url": "https://rimworldwiki.com/wiki/Thoughts"
+        }
       ]
     },
     {
@@ -1795,73 +1757,59 @@
       "category": "combat",
       "id": "ranged-combat",
       "title": "Ranged Combat",
-      "summary": "Ranged combat rewards firing lanes, weapon range and clean retreats.",
+      "summary": "Choose a firing position by looking from the target back toward your shooter. Put cover between them, keep the target visible and decide where to retreat before firing.",
       "facts": [
-        "Firing lines",
-        "Sniper tactics",
-        "Assault rifles",
-        "Cover",
-        "Focus fire"
+        "Use corners for narrow approaches.",
+        "Keep a second line behind the first.",
+        "Leave room to retreat before melee."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Ranged combat rewards firing lanes, weapon range and clean retreats.</p>"
+          "h": "Match the weapon to the opening",
+          "body": "<p>Give a sniper rifle to someone watching a long, open approach. Its slow single shots are a poor fit for a fight that starts at the door. For a lane that bends around buildings, use an assault rifle where its three-shot bursts can keep working as enemies close.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Test the firing angle",
+          "body": "<p>Draft a shooter and position them adjacent to a wall corner. They can lean out from the edge, but a solid wall across the lane blocks fire. If enemies can approach from either side, use a barricade or sandbags for a wider field of fire. Recheck the angle when an enemy moves around your flank.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Firing lines",
-            "Sniper tactics",
-            "Assault rifles",
-            "Cover",
-            "Focus fire"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Concentrate fire, then fall back",
+          "body": "<p>For example, if one enemy is rushing the corner while a second hangs back, assign shooters with a clear view to the runner. Move the exposed shooter behind the second line while the others cover that approach. Once tied up in melee, that shooter cannot keep firing. Avoid placing the fallback so the enemy can use your abandoned cover against you.</p>"
         }
       ],
       "related": [
         {
-          "label": "Firing lines",
-          "href": "/combat"
+          "label": "Armor Guide",
+          "href": "/combat/armor-guide/"
         },
         {
-          "label": "Sniper tactics",
-          "href": "/combat"
-        },
-        {
-          "label": "Assault rifles",
-          "href": "/combat"
+          "label": "Hold a doorway",
+          "href": "/combat/melee-combat/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – draft orders, firing and melee",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        },
+        {
+          "label": "RimWorld Wiki – corners and barricades",
+          "url": "https://rimworldwiki.com/wiki/Cover"
+        },
+        {
+          "label": "RimWorld Wiki – long-range shots",
+          "url": "https://rimworldwiki.com/wiki/Sniper_rifle"
+        },
+        {
+          "label": "RimWorld Wiki – burst fire",
+          "url": "https://rimworldwiki.com/wiki/Assault_rifle"
+        }
       ]
     },
     {
@@ -2024,73 +1972,67 @@
       "category": "combat",
       "id": "armor-guide",
       "title": "Armor Guide",
-      "summary": "Armor turns lethal hits into survivable injuries when matched to the threat.",
+      "summary": "Start with the body part you need to protect. A strong vest can save a torso and still leave a shooter’s arms exposed. Compare the actual gear in your stockpile, including its quality.",
       "facts": [
-        "Flak",
-        "Recon",
-        "Marine",
-        "Cataphract",
-        "Armor penetration"
+        "Check the helmet separately.",
+        "Read Sharp, Blunt and Heat independently.",
+        "Each covering layer gets its own check."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Armor turns lethal hits into survivable injuries when matched to the threat.</p>"
+          "h": "Spend the first upgrade on a gap",
+          "body": "<p>A flak vest protects the torso and neck against threats such as bullets but leaves limbs uncovered. Pair it with suitable outerwear and check head protection separately. A flak helmet covers the head and ears. The marine helmet also lists the eyes, nose and jaw.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "When to move into power armor",
+          "body": "<p>Recon armor adds arm and leg coverage. It occupies both middle and outer layers, so compare it against the vest and outer garment together. At comparable quality, marine armor improves protection over recon at a movement cost. Royalty adds cataphract armor for heavier protection with a mobility penalty.</p><p>For a doorway defender who can hold position, I’d prioritize coverage. For a rescuer who has to cross a field, check the movement cost before handing over the heaviest suit.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Flak",
-            "Recon",
-            "Marine",
-            "Cataphract",
-            "Armor penetration"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Read penetration as a subtraction",
+          "body": "<p>Imagine a covered spot with 100% Sharp armor facing a sharp hit with 30% penetration. The effective rating is 70%. On a 0–100 roll, 20 deflects it, 50 halves it and 90 gets through. Remaining damage can face another covering layer. Adding the two armor ratings together would give the wrong answer.</p>"
         }
       ],
       "related": [
         {
-          "label": "Flak",
-          "href": "/combat"
+          "label": "Ranged Combat",
+          "href": "/combat/ranged-combat/"
         },
         {
-          "label": "Recon",
-          "href": "/combat"
-        },
-        {
-          "label": "Marine",
-          "href": "/combat"
+          "label": "Health System",
+          "href": "/colonists/health-system/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "PC, unmodded combat. Cataphract equipment requires Royalty. Hypothetical single-hit example.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – vest coverage",
+          "url": "https://rimworldwiki.com/wiki/Flak_vest"
+        },
+        {
+          "label": "RimWorld Wiki – helmet comparison",
+          "url": "https://rimworldwiki.com/wiki/Armor"
+        },
+        {
+          "label": "RimWorld Wiki – vest and outerwear comparison",
+          "url": "https://rimworldwiki.com/wiki/Recon_armor"
+        },
+        {
+          "label": "RimWorld Wiki – protection and quality",
+          "url": "https://rimworldwiki.com/wiki/Marine_armor"
+        },
+        {
+          "label": "RimWorld Wiki – Royalty heavy armor",
+          "url": "https://rimworldwiki.com/wiki/Cataphract_armor"
+        },
+        {
+          "label": "RimWorld Wiki – penetration and armor rolls",
+          "url": "https://rimworldwiki.com/wiki/Damage"
+        }
       ]
     },
     {
@@ -2243,73 +2185,67 @@
       "category": "research",
       "id": "research-tree",
       "title": "Research Tree",
-      "summary": "Research order decides when a colony becomes stable, rich or dangerously overextended.",
+      "summary": "Select the thing you want to build and trace its prerequisites backward. If you already know the technology, check whether the selected project needs a different bench or an extra unlock.",
       "facts": [
-        "Early priorities",
-        "Tech progression",
-        "Industrial path",
-        "Spacer tech",
-        "DLC tech"
+        "A project switch preserves progress.",
+        "Researchers share the selected project.",
+        "Starting faction changes research cost."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Research order decides when a colony becomes stable, rich or dangerously overextended.</p>"
+          "h": "Solve an early power problem",
+          "body": "<p>For a wind-powered colony losing electricity during lulls, follow Electricity to Battery. Both can be researched at a simple bench. If Electricity is already known, Battery alone costs New Arrivals 400 research points against 800 for New Tribes. That gap changes how much work you can expect to finish before expanding.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Plan the jump to advanced manufacturing",
+          "body": "<p>If you want to manufacture components, work backward from Fabrication. It needs Multi-analyzer research and a hi-tech bench linked to the built analyzer. Microelectronics unlocks the hi-tech bench. Once the bench is running, check the Multi-analyzer project for any outstanding prerequisites. Reserve space for the analyzer before filling the lab with benches.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Early priorities",
-            "Tech progression",
-            "Industrial path",
-            "Spacer tech",
-            "DLC tech"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "When clicking the project is not enough",
+          "body": "<p>Confirm someone is assigned Research and can reach an eligible bench. A second researcher at a second bench contributes to the same project. You can switch projects without erasing completed work. With expansions enabled, look for a missing techprint on certain Royalty projects or a mechanoid chip on certain Biotech projects. Another desk cannot satisfy an item requirement.</p>"
         }
       ],
       "related": [
         {
-          "label": "Early priorities",
-          "href": "/research"
+          "label": "Research Bench Types",
+          "href": "/research/research-benches/"
         },
         {
-          "label": "Tech progression",
-          "href": "/research"
+          "label": "Wind Turbines",
+          "href": "/power/wind-turbines/"
         },
         {
-          "label": "Industrial path",
-          "href": "/research"
+          "label": "Biotech DLC Guide",
+          "href": "/dlc/biotech/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded PC research. Core projects, plus specific Royalty and Biotech unlock examples.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – project costs, dependencies and unlocks",
+          "url": "https://rimworldwiki.com/wiki/Research"
+        },
+        {
+          "label": "RimWorld Wiki – assignment and limits",
+          "url": "https://rimworldwiki.com/wiki/Simple_research_bench"
+        },
+        {
+          "label": "RimWorld Wiki – upgrade and power",
+          "url": "https://rimworldwiki.com/wiki/Hi-tech_research_bench"
+        },
+        {
+          "label": "RimWorld Wiki – distance and shared links",
+          "url": "https://rimworldwiki.com/wiki/Multi-analyzer"
+        },
+        {
+          "label": "RimWorld Wiki – storage during generation gaps",
+          "url": "https://rimworldwiki.com/wiki/Power"
+        }
       ]
     },
     {
@@ -2416,73 +2352,59 @@
       "category": "research",
       "id": "research-benches",
       "title": "Research Bench Types",
-      "summary": "Research benches are bottlenecks; upgrade them when the colony can support the power and space.",
+      "summary": "Keep a simple bench for early projects. Upgrade when the project requires hi-tech equipment or your researcher has enough uninterrupted work to justify a powered bench.",
       "facts": [
-        "Simple bench",
-        "Hi-tech bench",
-        "Multi-analyzer",
-        "Cleanliness",
-        "Research speed"
+        "Simple base factor 75%",
+        "Hi-tech base factor 100%",
+        "One analyzer can serve several desks."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Research benches are bottlenecks; upgrade them when the colony can support the power and space.</p>"
+          "h": "Choose a bench for the next project",
+          "body": "<p>A simple bench can take you through Microelectronics. Assign Research and select a project before diagnosing a silent desk. If you have two available researchers and an eligible early project, a second simple bench lets both work on it. A second desk alone does nothing for a lone researcher.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Decide whether speed justifies the power",
+          "body": "<p>With the same researcher and other modifiers equal, going from a 75% base factor to 100% yields <strong>one third more progress per hour</strong>. The same work takes three quarters of the original time. Clean the room before comparing speeds, since cleanliness changes the multiplier. The hi-tech bench draws 250 W and stops without power.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Simple bench",
-            "Hi-tech bench",
-            "Multi-analyzer",
-            "Cleanliness",
-            "Research speed"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Place the analyzer once",
+          "body": "<p>A multi-analyzer links to hi-tech benches within eight tiles measured center to center. Put it between desks and confirm each link. A simple bench cannot use it, and a second analyzer will not stack on the same desk. Budget 200 W for the analyzer. A pair of hi-tech desks sharing one therefore needs 700 W before lights or other loads.</p>"
         }
       ],
       "related": [
         {
-          "label": "Simple bench",
-          "href": "/research"
+          "label": "Research Tree",
+          "href": "/research/research-tree/"
         },
         {
-          "label": "Hi-tech bench",
-          "href": "/research"
-        },
-        {
-          "label": "Multi-analyzer",
-          "href": "/research"
+          "label": "Solar Power",
+          "href": "/power/solar-power/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – assignment and limits",
+          "url": "https://rimworldwiki.com/wiki/Simple_research_bench"
+        },
+        {
+          "label": "RimWorld Wiki – upgrade and power",
+          "url": "https://rimworldwiki.com/wiki/Hi-tech_research_bench"
+        },
+        {
+          "label": "RimWorld Wiki – distance and shared links",
+          "url": "https://rimworldwiki.com/wiki/Multi-analyzer"
+        },
+        {
+          "label": "RimWorld Wiki – base rates and room cleanliness",
+          "url": "https://rimworldwiki.com/wiki/Research_Speed_Factor"
+        }
       ]
     },
     {
@@ -2546,146 +2468,114 @@
       "category": "power",
       "id": "solar-power",
       "title": "Solar Power",
-      "summary": "Solar is clean and predictable until night, eclipse or bad battery planning.",
+      "summary": "Size solar for the hours after sunset. A panel that covers the whole base at noon can still leave the freezer powerless before dawn.",
       "facts": [
-        "Efficiency",
-        "Day cycle",
-        "Batteries",
-        "Panels",
-        "Backup"
+        "Solar panel research",
+        "Construction 6",
+        "100 steel and 3 components per generator"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Solar is clean and predictable until night, eclipse or bad battery planning.</p>"
+          "h": "Read the light before moving a panel",
+          "body": "<p>An unroofed generator produces up to <strong>1,700 W</strong> at full daylight and 850 W at half daylight. Output falls to zero at night or during an eclipse. A sun lamp cannot restart it. If neighboring panels disagree, check for roof tiles covering part of the weaker panel. Rain, fog and snow alone do not explain a drop.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Budget one night from stored energy",
+          "body": "<p>Suppose essential loads draw 900 W for 12 hours with no generation. That takes 900 × 12 ÷ 24 = <strong>450 watt-days</strong>. One full standard battery holds 600 watt-days, enough for that window with 150 left before self-discharge. An empty battery adds no protection.</p><p>At 50% charging efficiency, replacing just those 450 watt-days requires 900 watt-days of surplus generation. Budget extra for battery losses. A second battery will not fix a daily energy deficit.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Efficiency",
-            "Day cycle",
-            "Batteries",
-            "Panels",
-            "Backup"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Decide what can wait until daylight",
+          "body": "<p>Run the smelter while generation exceeds demand and check the battery again near dusk. If it never recovers, defer more work or add another supply. A fuel generator can bridge an eclipse if it has fuel. A solar flare disables electrical devices regardless of charge.</p>"
         }
       ],
       "related": [
         {
-          "label": "Efficiency",
-          "href": "/power"
+          "label": "Chemfuel",
+          "href": "/power/chemfuel/"
         },
         {
-          "label": "Day cycle",
-          "href": "/power"
+          "label": "Wind Turbines",
+          "href": "/power/wind-turbines/"
         },
         {
-          "label": "Batteries",
-          "href": "/power"
+          "label": "Plan overnight battery capacity",
+          "href": "/power/power-grid-design/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – panel cost, light and weather",
+          "url": "https://rimworldwiki.com/wiki/Solar_generator"
+        },
+        {
+          "label": "RimWorld Wiki – battery capacity and charging losses",
+          "url": "https://rimworldwiki.com/wiki/Power"
+        },
+        {
+          "label": "RimWorld Wiki – backup generator",
+          "url": "https://rimworldwiki.com/wiki/Chemfuel_powered_generator"
+        },
+        {
+          "label": "RimWorld Wiki – solar flare shutdown",
+          "url": "https://rimworldwiki.com/wiki/Events#Solar_flare"
+        }
       ]
     },
     {
       "category": "power",
       "id": "wind-turbines",
       "title": "Wind Turbines",
-      "summary": "Wind turbines need protected clear space more than they need optimism.",
+      "summary": "Select the turbine and inspect the white rectangle on both sides. Clear blocked tiles before buying another turbine. When the entire row slows together, check wind speed.",
       "facts": [
-        "Spacing",
-        "Obstacles",
-        "Variable output",
-        "Battery support",
-        "Fields"
+        "Electricity research",
+        "Construction 4",
+        "100 steel and 2 components"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Wind turbines need protected clear space more than they need optimism.</p>"
+          "h": "Reserve the air path",
+          "body": "<p>The highlighted <strong>7 × 18</strong> rectangle shows the space to protect. Two turbines can share clear ground, but keep each machine out of the other’s wind path. Put the perimeter wall beyond the rectangle and check that its roof does not extend into the lane.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Make the field do two jobs",
+          "body": "<p>Use the open strip for crops other than trees, or place solar panels there. Both keep tall trees from taking over useful ground. A roof above a low object can still block the wind. If you want an empty maintenance path, artificial flooring also discourages tree growth.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Spacing",
-            "Obstacles",
-            "Variable output",
-            "Battery support",
-            "Fields"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Separate wind changes from obstruction",
+          "body": "<p>At 100% wind an unobstructed machine supplies 2,300 W. Half that wind gives 1,150 W. Against a hypothetical 1,500 W load you go from 800 W spare to a 350 W deficit even though the layout is unchanged.</p><p>A blocked tile costs 20% of available output. Five can stop the machine. Compare nearby turbines at the same moment and clear trees or roof tiles from the weaker one. If both are clear but demand still exceeds generation, a charged battery can carry a short lull.</p>"
         }
       ],
       "related": [
         {
-          "label": "Spacing",
-          "href": "/power"
+          "label": "Solar Power",
+          "href": "/power/solar-power/"
         },
         {
-          "label": "Obstacles",
-          "href": "/power"
-        },
-        {
-          "label": "Variable output",
-          "href": "/power"
+          "label": "Chemfuel",
+          "href": "/power/chemfuel/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – construction, wind path and output",
+          "url": "https://rimworldwiki.com/wiki/Wind_turbine"
+        },
+        {
+          "label": "RimWorld Wiki – drawing on storage",
+          "url": "https://rimworldwiki.com/wiki/Power"
+        }
       ]
     },
     {
@@ -2763,73 +2653,55 @@
       "category": "power",
       "id": "chemfuel",
       "title": "Chemfuel",
-      "summary": "Chemfuel is portable power, mortar supply and a fire hazard in one resource.",
+      "summary": "Use chemfuel for predictable output when a hauler can keep the tank filled. A lightly loaded generator burns fuel just as fast as one running at capacity.",
       "facts": [
-        "Generators",
-        "Boomalopes",
-        "Refining",
-        "Storage",
-        "Fire risk"
+        "1,000 W while operating",
+        "30 fuel per tank",
+        "4.5 fuel per day"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Chemfuel is portable power, mortar supply and a fire hazard in one resource.</p>"
+          "h": "Choose a fuel supply you can maintain",
+          "body": "<p>At a biofuel refinery, 70 wood makes 35 chemfuel. That is an easy batch to count when timber is abundant. If you keep tame adult boomalopes, a handler can milk either sex for fuel. Check actual deliveries before relying on the herd, since handler yield and the animal’s condition affect supply.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Plan the second delivery",
+          "body": "<p>After Electricity research, a Construction 6 builder needs 100 steel and 3 components for the generator. One full tank lasts 30 ÷ 4.5, or <strong>6⅔ days</strong> of uninterrupted operation. Seven days cost 31.5 fuel, so one wood batch covers the week but the tank cannot hold the whole batch. Keep a hauler available for a top-up.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Generators",
-            "Boomalopes",
-            "Refining",
-            "Storage",
-            "Fire risk"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Protect the reserve",
+          "body": "<p>Store spare fuel apart from the generator, beds and the main warehouse. A damaged generator can explode and burning chemfuel can spread fire to nearby stock. Keep the route short enough for hauling without stacking the reserve against the machine.</p><p>For a standby unit, switch the generator itself off between outages. Reducing the load alone saves no fuel. During a solar flare it can still burn fuel while electrical equipment is offline.</p>"
         }
       ],
       "related": [
         {
-          "label": "Generators",
-          "href": "/power"
+          "label": "Solar Power",
+          "href": "/power/solar-power/"
         },
         {
-          "label": "Boomalopes",
-          "href": "/power"
-        },
-        {
-          "label": "Refining",
-          "href": "/power"
+          "label": "Wind Turbines",
+          "href": "/power/wind-turbines/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – wood refining, milking and ignition",
+          "url": "https://rimworldwiki.com/wiki/Chemfuel"
+        },
+        {
+          "label": "RimWorld Wiki – building and refueling",
+          "url": "https://rimworldwiki.com/wiki/Chemfuel_powered_generator"
+        },
+        {
+          "label": "RimWorld Wiki – fuel use during a flare",
+          "url": "https://rimworldwiki.com/wiki/Events#Solar_flare"
+        }
       ]
     },
     {
@@ -3384,146 +3256,134 @@
       "category": "medical",
       "id": "disease-guide",
       "title": "Disease Guide",
-      "summary": "Disease survival is bed rest, medicine quality and doctor availability.",
+      "summary": "For flu, plague and malaria, compare disease severity with immunity more than once. A lead that is shrinking calls for attention, especially when malaria is already affecting Blood Filtration.",
       "facts": [
-        "Plague",
-        "Flu",
-        "Malaria",
-        "Immunity gain",
-        "Treatment quality"
+        "Tending slows disease progression.",
+        "Rest and food affect immunity gain.",
+        "Parasites use a different recovery rule."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Disease survival is bed rest, medicine quality and doctor availability.</p>"
+          "h": "Read two observations",
+          "body": "<p>Imagine severity rises from 50% to 65% while immunity moves from 55% to 67%. The lead shrinks from five percentage points to two. Recheck the next tend, bed rest and food deliveries. This comparison shows direction, not the time left. Tending slows progression in these diseases. Immunity builds separately.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Decide who needs the first visit",
+          "body": "<p>Plague progresses rapidly without care. If two otherwise similar patients have just fallen ill with plague and flu, prioritize the plague case and arrange treatment for the flu patient as well. Flu can still kill. For malaria, keep checking Blood Filtration because the disease itself can slow further immunity gain.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Plague",
-            "Flu",
-            "Malaria",
-            "Immunity gain",
-            "Treatment quality"
-          ]
+          "h": "Know when the rule changes",
+          "body": "<p>Gut worms and muscle parasites require cumulative tend quality instead. Four treatments at 80% add to 320%, clearing the 300% requirement. A third identical treatment would leave the total at just 240%.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Prevent the next outbreak",
+          "body": "<p>Penoxycyline can prevent malaria, sleeping sickness and plague while protection lasts. It cannot reverse an existing case and does not cover flu or wound infections. Keep checking new injuries even when the colony has preventive medicine.</p>"
         }
       ],
       "related": [
         {
-          "label": "Plague",
-          "href": "/medical"
+          "label": "Blood and Injury System",
+          "href": "/medical/blood-injury-system/"
         },
         {
-          "label": "Flu",
-          "href": "/medical"
-        },
-        {
-          "label": "Malaria",
-          "href": "/medical"
+          "label": "Health System",
+          "href": "/colonists/health-system/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC. Human colonist disease mechanics and hypothetical progress readings.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – illness progression and cumulative treatment",
+          "url": "https://rimworldwiki.com/wiki/Disease"
+        },
+        {
+          "label": "RimWorld Wiki – rest, food and filtration",
+          "url": "https://rimworldwiki.com/wiki/Immunity_Gain_Speed"
+        },
+        {
+          "label": "RimWorld Wiki – urgent progression",
+          "url": "https://rimworldwiki.com/wiki/Plague"
+        },
+        {
+          "label": "RimWorld Wiki – flu risks",
+          "url": "https://rimworldwiki.com/wiki/Flu"
+        },
+        {
+          "label": "RimWorld Wiki – declining filtration",
+          "url": "https://rimworldwiki.com/wiki/Malaria"
+        },
+        {
+          "label": "RimWorld Wiki – prevention only",
+          "url": "https://rimworldwiki.com/wiki/Penoxycyline"
+        }
       ]
     },
     {
       "category": "medical",
       "id": "surgery",
       "title": "Surgery",
-      "summary": "Surgery success depends on doctor skill, cleanliness, medicine and bed quality.",
+      "summary": "Compare the surgeon and the bed separately before scheduling an operation. A skilled doctor with injured hands or a poor operating room can make an elective implant a bad bet today.",
       "facts": [
-        "Success chance",
-        "Cleanliness",
-        "Medicine quality",
-        "Bed quality",
-        "Bionics"
+        "Check the selected side.",
+        "Review medicine permissions.",
+        "Leave room for a failed operation."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Surgery success depends on doctor skill, cleanliness, medicine and bed quality.</p>"
+          "h": "Check the bill against supplies",
+          "body": "<p>Open Health, then Operations. For a bionic leg, select the damaged side. The same implant works on either leg and replaces the whole limb. Installation requires Medical 5 and two units of herbal medicine or better. Confirm that the part is available and the patient’s care policy allows the medicine you intend to spend. Other operations can have different minimums.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Compare the doctors on duty",
+          "body": "<p>Inspect <strong>Medical Surgery Success Chance</strong>. Medical skill matters, but Sight and Manipulation affect this stat too. Compare the injured expert with the healthy backup instead of assigning by skill alone. For an elective procedure, wait if the best candidate is still recovering.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Success chance",
-            "Cleanliness",
-            "Medicine quality",
-            "Bed quality",
-            "Bionics"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Choose where to operate",
+          "body": "<p>Inspect the bed’s <strong>Surgery Success Chance Factor</strong> after cleaning the room and restoring light. Bed type, quality, connected facilities and the surroundings all contribute. Compare the actual beds before moving the patient.</p><p>The bed modifies the surgeon’s chance along with medicine potency and the operation’s difficulty. Even an impressive surgeon stat cannot guarantee success. Keep medical supplies available afterward and check the patient’s Health tab for the outcome.</p>"
         }
       ],
       "related": [
         {
-          "label": "Success chance",
-          "href": "/medical"
+          "label": "Health System",
+          "href": "/colonists/health-system/"
         },
         {
-          "label": "Cleanliness",
-          "href": "/medical"
-        },
-        {
-          "label": "Medicine quality",
-          "href": "/medical"
+          "label": "Blood and Injury System",
+          "href": "/medical/blood-injury-system/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – Overview, capacities and Operations",
+          "url": "https://rimworldwiki.com/wiki/Health"
+        },
+        {
+          "label": "RimWorld Wiki – leg replacement requirements",
+          "url": "https://rimworldwiki.com/wiki/Bionic_leg"
+        },
+        {
+          "label": "RimWorld Wiki – doctor duties, medicine and operations",
+          "url": "https://rimworldwiki.com/wiki/Doctoring"
+        },
+        {
+          "label": "RimWorld Wiki – surgeon and operation modifiers",
+          "url": "https://rimworldwiki.com/wiki/Medical_Surgery_Success_Chance"
+        },
+        {
+          "label": "RimWorld Wiki – bed and room factors",
+          "url": "https://rimworldwiki.com/wiki/Surgery_Success_Chance_Factor"
+        }
       ]
     },
     {
@@ -3589,146 +3449,122 @@
       "category": "medical",
       "id": "drug-guide",
       "title": "Drug Guide",
-      "summary": "Drugs are tools, trade goods and addiction risks.",
+      "summary": "Open Assign and inspect the drug policy before blaming the schedule. A colonist allowed recreational use can take a drug even when the scheduled mood condition is false.",
       "facts": [
-        "Go-juice",
-        "Yayo",
-        "Smokeleaf",
-        "Wake-up",
-        "Policies"
+        "Check each permission separately.",
+        "Scheduling cannot eliminate hard-drug risks.",
+        "Health and traits can change the decision."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Drugs are tools, trade goods and addiction risks.</p>"
+          "h": "Find the route that allowed a dose",
+          "body": "<p>The addiction, recreation and scheduling boxes each provide a way to take the item. Within a schedule the conditions work together. If you want a mood threshold to govern ordinary use, review the other permissions too. Frequency counts from the last use, including an unscheduled one.</p><p>Even a restrictive policy has exceptions. Check for a binge or a chemical interest or fascination trait if a pawn ignores the expected rule.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Review the cost of a mood boost",
+          "body": "<p>Smokeleaf can raise mood and recreation but slows movement and lowers Consciousness. For a colonist whose Consciousness is already impaired, the drop can be fatal. Yayo also improves mood, but carries addiction and overdose risks. Look for the original mood penalty before scheduling either as a routine fix.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Go-juice",
-            "Yayo",
-            "Smokeleaf",
-            "Wake-up",
-            "Policies"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Distinguish combat effects from missed sleep",
+          "body": "<p>Go-juice reduces pain and improves combat performance. Wake-up restores Rest and increases work speed. Both carry addiction and overdose risks, and Wake-up also brings a heart attack risk. I’d keep them off routine schedules. Before removing access for an already addicted colonist, check the Health tab and plan for withdrawal.</p>"
         }
       ],
       "related": [
         {
-          "label": "Go-juice",
-          "href": "/medical"
+          "label": "Mood System",
+          "href": "/colonists/mood-system/"
         },
         {
-          "label": "Yayo",
-          "href": "/medical"
-        },
-        {
-          "label": "Smokeleaf",
-          "href": "/medical"
+          "label": "Health System",
+          "href": "/colonists/health-system/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "In-game policies for ordinary human colonists in unmodded RimWorld on PC. No dependency genes or real-world use.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – drug policy logic",
+          "url": "https://rimworldwiki.com/wiki/Assign"
+        },
+        {
+          "label": "RimWorld Wiki – traits and withdrawal",
+          "url": "https://rimworldwiki.com/wiki/Drugs"
+        },
+        {
+          "label": "RimWorld Wiki – mood and consciousness",
+          "url": "https://rimworldwiki.com/wiki/Smokeleaf_joint"
+        },
+        {
+          "label": "RimWorld Wiki – mood versus risk",
+          "url": "https://rimworldwiki.com/wiki/Yayo"
+        },
+        {
+          "label": "RimWorld Wiki – combat effects",
+          "url": "https://rimworldwiki.com/wiki/Go-juice"
+        },
+        {
+          "label": "RimWorld Wiki – rest and side effects",
+          "url": "https://rimworldwiki.com/wiki/Wake-up"
+        }
       ]
     },
     {
       "category": "medical",
       "id": "blood-injury-system",
       "title": "Blood and Injury System",
-      "summary": "Bleeding, pain and consciousness decide whether a pawn walks away or becomes cargo.",
+      "summary": "Use the blood loss tooltip to choose who gets help first. A colonist on the ground may be in pain shock while someone still standing is bleeding from several wounds.",
       "facts": [
-        "Bleeding",
-        "Pain",
-        "Consciousness",
-        "Tending",
-        "Rescue"
+        "Check the whole-body entry.",
+        "Tend every bleeding wound.",
+        "Recheck the patient after rescue."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Bleeding, pain and consciousness decide whether a pawn walks away or becomes cargo.</p>"
+          "h": "Read the deadline",
+          "body": "<p>Pause and compare the estimated time until death under blood loss for each casualty. The rate reflects the open wounds. Blood loss reaching 100% is fatal. Pain can lower Consciousness and cause collapse on its own, so being downed is a poor way to rank who is bleeding fastest.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Tend in place or carry to cover",
+          "body": "<p>If a patient has little time and the area is secure, draft a pawn capable of Caring and tend there. Field treatment uses medicine carried by the responder. If none is available, they can tend without it. That stops bleeding from the wound treated, but medicine can let a doctor address several injuries together.</p><p>If the location is still exposed, another drafted colonist can carry the downed patient to safety while a doctor moves to meet them. Even a carrier incapable of Caring can help with that move.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Bleeding",
-            "Pain",
-            "Consciousness",
-            "Tending",
-            "Rescue"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Reopen Health before moving on",
+          "body": "<p>Check for additional bleeding wounds after the first treatment. Stopping a wound does not mean every other cut has been treated. Once the bleeding is controlled, move recovery to a clean room and monitor the treated injuries for infection.</p>"
         }
       ],
       "related": [
         {
-          "label": "Bleeding",
-          "href": "/medical"
+          "label": "Health System",
+          "href": "/colonists/health-system/"
         },
         {
-          "label": "Pain",
-          "href": "/medical"
-        },
-        {
-          "label": "Consciousness",
-          "href": "/medical"
+          "label": "Disease Guide",
+          "href": "/medical/disease-guide/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – wounds, bleeding, pain and scars",
+          "url": "https://rimworldwiki.com/wiki/Injury"
+        },
+        {
+          "label": "RimWorld Wiki – field tending and rescue",
+          "url": "https://rimworldwiki.com/wiki/Drafting"
+        },
+        {
+          "label": "RimWorld Wiki – infection risk after tending",
+          "url": "https://rimworldwiki.com/wiki/Infection"
+        }
       ]
     },
     {
@@ -4101,292 +3937,232 @@
       "category": "factions",
       "id": "empire",
       "title": "Empire",
-      "summary": "The Empire brings permits, titles, psycasts and political consequences.",
+      "summary": "Send the noble who can actually open trade. The Empire checks the rank of the negotiator, and an imperial ship requires a higher title than a visiting caravan.",
       "facts": [
-        "Royalty DLC",
-        "Titles",
-        "Permits",
-        "Quests",
-        "Tribute"
+        "Caravans and settlements require Knight or Dame.",
+        "Trade ships require Baron or Baroness.",
+        "Hostility disables permits."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>The Empire brings permits, titles, psycasts and political consequences.</p>"
+          "h": "Choose who receives the honor",
+          "body": "<p>Pick a colonist capable of Social who can travel with your caravans. Give them honor rewards from imperial quests. When a tribute collector visits, the person who trades gold or prisoners receives the honor. If your best negotiator hands over gold on behalf of another colonist, the honor goes to the negotiator.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Finish the promotion before leaving",
+          "body": "<p>The first honor point grants Freeholder automatically. Later promotions need a bestowing ceremony. Novice has no throne room requirement. From Acolyte, prepare the assigned room for the next title and keep it compliant through the ceremony.</p><p>A Knight at home cannot unlock a deal at a distant imperial settlement. Include the title holder in the caravan and let them initiate the trade. For an incoming ship, check for Baron or Baroness instead.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Royalty DLC",
-            "Titles",
-            "Permits",
-            "Quests",
-            "Tribute"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Weigh support against rebellion",
+          "body": "<p>Acolyte and higher titles open permits. Reusing one during cooldown costs honor. Before attacking the Empire for equipment, check which rescues or military responses rely on those permits. Hostility leaves existing titles in place but suspends access until relations recover.</p>"
         }
       ],
       "related": [
         {
-          "label": "Royalty DLC",
-          "href": "/factions"
+          "label": "Royalty DLC Guide",
+          "href": "/dlc/royalty/"
         },
         {
-          "label": "Titles",
-          "href": "/factions"
-        },
-        {
-          "label": "Permits",
-          "href": "/factions"
+          "label": "Outlanders",
+          "href": "/factions/outlanders/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "RimWorld on PC with Royalty enabled, unmodded.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – trade rank and negotiator",
+          "url": "https://rimworldwiki.com/wiki/Empire"
+        },
+        {
+          "label": "RimWorld Wiki – honor, ceremonies, demands and permits",
+          "url": "https://rimworldwiki.com/wiki/Titles"
+        },
+        {
+          "label": "Ludeon Studios – Royalty",
+          "url": "https://rimworldgame.com/royalty/"
+        }
       ]
     },
     {
       "category": "factions",
       "id": "pirates",
       "title": "Pirates",
-      "summary": "Pirates are persistent raid pressure with little diplomatic value.",
+      "summary": "Save diplomatic gifts for another faction. A standard pirate gang stays hostile. Spend the first moments of a raid checking weapons and protecting anyone working outside.",
       "facts": [
-        "Hostility",
-        "Raid styles",
-        "Gear",
-        "Capture",
-        "Threats"
+        "Pirate goodwill stays at −100.",
+        "Look for explosive weapons before grouping up.",
+        "Check loyalty before assigning a warden."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Pirates are persistent raid pressure with little diplomatic value.</p>"
+          "h": "Read the raiders, not the technology label",
+          "body": "<p>Pirates have a spacer technology rating, but their equipment can resemble industrial outlanders. Inspect the approaching group for guns, close fighters and incendiary launchers. A shooter with a short-range weapon presents a different threat from someone who can set the entrance on fire.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Pick a position that survives the first exchange",
+          "body": "<p>Bring workers back before enemies reach the doorway. Put shooters near wall corners and choose a second firing position beyond the first. Against incendiaries, keep defenders away from wooden stores. If someone rushes the corner, move the shooter while another colonist still has a clear shot.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Hostility",
-            "Raid styles",
-            "Gear",
-            "Capture",
-            "Threats"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Decide whom to capture",
+          "body": "<p>An enclosed prison with a free prisoner bed or sleeping spot lets you take a downed survivor. Check their skills and loyalty before committing a warden. Ordinary recruitment cannot turn an unwaveringly loyal prisoner. Releasing a captive will not change the gang’s locked goodwill.</p>"
         }
       ],
       "related": [
         {
-          "label": "Hostility",
-          "href": "/factions"
+          "label": "Outlanders",
+          "href": "/factions/outlanders/"
         },
         {
-          "label": "Raid styles",
-          "href": "/factions"
+          "label": "Ranged Combat",
+          "href": "/combat/ranged-combat/"
         },
         {
-          "label": "Gear",
-          "href": "/factions"
+          "label": "Blood and Injury System",
+          "href": "/medical/blood-injury-system/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded PC game, ordinary pirate gangs and standard recruitment. Special factions and DLC conversion methods excluded.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – gang relations and equipment",
+          "url": "https://rimworldwiki.com/wiki/Pirates"
+        },
+        {
+          "label": "RimWorld Wiki – positioning and fallback",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        },
+        {
+          "label": "RimWorld Wiki – ignition risk",
+          "url": "https://rimworldwiki.com/wiki/Fire"
+        },
+        {
+          "label": "RimWorld Wiki – capture and loyalty",
+          "url": "https://rimworldwiki.com/wiki/Prisoner"
+        }
       ]
     },
     {
       "category": "factions",
       "id": "tribals",
       "title": "Tribals",
-      "summary": "Tribals bring numbers, low armor and early raid pressure.",
+      "summary": "Check whether the tribe can make peace, then count attackers. A large group carrying bows and spears can overwhelm a thin firing line before your guns win the exchange.",
       "facts": [
-        "Low tech",
-        "Large raids",
-        "Melee",
-        "Diplomacy",
-        "Prisoners"
+        "Gentle starts neutral.",
+        "Fierce can become friendly.",
+        "Savage stays hostile."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Tribals bring numbers, low armor and early raid pressure.</p>"
+          "h": "Decide if a gift can prevent another raid",
+          "body": "<p>A fierce tribe starts hostile but can return to neutral once goodwill reaches zero. If the faction is savage, keep your gift. Its relations cannot improve. Ideology also has permanently hostile cannibal tribes and initially neutral nudist tribes. Check the specific faction in a world with extra variants.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Split the archers from the rush",
+          "body": "<p>Use cover facing the bow users and keep a narrow approach available for the melee group. Give several shooters the same approaching target if it is about to reach your line. Once a spear carrier gets adjacent, the engaged shooter loses the chance to keep firing. Have a second position ready in case numbers force a retreat.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Low tech",
-            "Large raids",
-            "Melee",
-            "Diplomacy",
-            "Prisoners"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Weigh a captive against a new ally",
+          "body": "<p>A tribal recruit can take substantial warden effort. Check resistance and loyalty before reserving a cell. If the prisoner belongs to a fierce tribe you hope to trade with, release can gain goodwill instead. An allied tribe can provide trade opportunities, but you cannot request emergency military aid from it by comms console.</p>"
         }
       ],
       "related": [
         {
-          "label": "Low tech",
-          "href": "/factions"
+          "label": "Outlanders",
+          "href": "/factions/outlanders/"
         },
         {
-          "label": "Large raids",
-          "href": "/factions"
-        },
-        {
-          "label": "Melee",
-          "href": "/factions"
+          "label": "Ranged Combat",
+          "href": "/combat/ranged-combat/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "PC, standard tribes. Cannibal and nudist variants require Ideology.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – tribe types and large raids",
+          "url": "https://rimworldwiki.com/wiki/Tribes"
+        },
+        {
+          "label": "RimWorld Wiki – weapons, recruitment and alliances",
+          "url": "https://rimworldwiki.com/wiki/Factions"
+        },
+        {
+          "label": "RimWorld Wiki – focus and fallback",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        },
+        {
+          "label": "RimWorld Wiki – warden options",
+          "url": "https://rimworldwiki.com/wiki/Prisoner"
+        }
       ]
     },
     {
       "category": "factions",
       "id": "outlanders",
       "title": "Outlanders",
-      "summary": "Outlanders are trade partners, allies and modern raid threats.",
+      "summary": "Check the union’s name and current goodwill before deciding whether to trade or fortify. Even a hostile rough union can become a trading partner.",
       "facts": [
-        "Technology",
-        "Diplomacy",
-        "Trade",
-        "Raids",
-        "Allies"
+        "Industrial weapons",
+        "Civil starts neutral",
+        "Rough starts hostile"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Outlanders are trade partners, allies and modern raid threats.</p>"
+          "h": "Identify a negotiable enemy",
+          "body": "<p>Outlanders can field guns much like pirates. If the faction is hostile, prepare cover against gunfire even if you intend to make peace. The opportunity comes after the fight, when you can improve relations with a union that attacked you.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Set a target for the first gift",
+          "body": "<p>A hostile union needs to reach <strong>0 goodwill</strong> for neutrality. Compare the gift preview against the gap. For example, starting at −12, a preview of +9 still leaves −3. Releasing a prisoner can help close the gap, but check the actual change. Save ordinary trading for when relations permit it.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Technology",
-            "Diplomacy",
-            "Trade",
-            "Raids",
-            "Allies"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Keep an ally available",
+          "body": "<p>From neutral, +75 goodwill earns an alliance. Allied outlanders can answer requests for specific traders and emergency military support through a comms console. Calling for help costs goodwill. Rough unions also drift downward when relations are well above their natural range, so recheck their status before counting on aid.</p>"
         }
       ],
       "related": [
         {
-          "label": "Technology",
-          "href": "/factions"
+          "label": "Pirates",
+          "href": "/factions/pirates/"
         },
         {
-          "label": "Diplomacy",
-          "href": "/factions"
-        },
-        {
-          "label": "Trade",
-          "href": "/factions"
+          "label": "Tribals",
+          "href": "/factions/tribals/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – union types and equipment",
+          "url": "https://rimworldwiki.com/wiki/Outlanders"
+        },
+        {
+          "label": "RimWorld Wiki – diplomatic thresholds and support",
+          "url": "https://rimworldwiki.com/wiki/Factions"
+        },
+        {
+          "label": "RimWorld Wiki – cover under fire",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        }
       ]
     },
     {
@@ -4450,219 +4226,177 @@
       "category": "factions",
       "id": "insects",
       "title": "Insects",
-      "summary": "Insects turn mountain bases into a security question.",
+      "summary": "Check for hives before planning the fight. An infestation inside a mountain can grow if left alone. Bugs erupting around a deep drill attack immediately and leave no hive to clear.",
       "facts": [
-        "Infestations",
-        "Hives",
-        "Melee swarms",
-        "Heat tactics",
-        "Bait rooms"
+        "Keep three standing spots behind a doorway.",
+        "Clear workers before hurting a bug.",
+        "Inspect adjoining rooms for hives."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Insects turn mountain bases into a security question.</p>"
+          "h": "Locate the dangerous rooms",
+          "body": "<p>For a random infestation, the center needs overhead mountain, temperature above −17 °C and a colony structure within 30 tiles. A fully enclosed single tile cannot serve as the center. Dark areas deep inside the mountain are attractive, so a separate warm, dark cavern can draw risk away from bedrooms.</p><p>Treat a lure room as a preference, never a guarantee. Hives can appear beyond the eligible center, even across walls. Quests can use different placement rules.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Make the insects fight through a door",
+          "body": "<p>Move civilians out of the approach before the first shot. Hurting one insect can provoke the entire group. Leave a one-tile doorway clear and put three melee defenders side by side immediately behind it, with shooters farther back. The opening limits how many attackers can reach the defenders together.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Infestations",
-            "Hives",
-            "Melee swarms",
-            "Heat tactics",
-            "Bait rooms"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Decide whether heat is worth the risk",
+          "body": "<p>A prepared burn room can work, but indoor fire can heat the entire room and spread to supplies. Avoid improvising one in occupied quarters. After the fight, search the adjacent tunnels for surviving hives. They can reproduce and release more insects, so finish clearing them before restoring normal work.</p>"
         }
       ],
       "related": [
         {
-          "label": "Infestations",
-          "href": "/factions"
+          "label": "Ranged Combat",
+          "href": "/combat/ranged-combat/"
         },
         {
-          "label": "Hives",
-          "href": "/factions"
+          "label": "Armor Guide",
+          "href": "/combat/armor-guide/"
         },
         {
-          "label": "Melee swarms",
-          "href": "/factions"
+          "label": "Arrange melee defenders",
+          "href": "/combat/melee-combat/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – center rules, hive behavior and chokepoints",
+          "url": "https://rimworldwiki.com/wiki/Infestation"
+        },
+        {
+          "label": "RimWorld Wiki – indoor fire hazards",
+          "url": "https://rimworldwiki.com/wiki/Fire"
+        }
       ]
     },
     {
       "category": "storyteller-ai",
       "id": "cassandra-classic",
       "title": "Cassandra Classic",
-      "summary": "Cassandra escalates pressure in a readable but relentless curve.",
+      "summary": "Choose Cassandra if you want recurring pressure and a reason to keep repairs moving. When the first serious incident hits, keep enough defenders and supplies for a possible second one.",
       "facts": [
-        "Pacing",
-        "Event frequency",
-        "Threat growth",
-        "Beginner value",
-        "Pressure"
+        "A major threat window can hold two events.",
+        "A cycle lasts 10.6 days.",
+        "Difficulty is a separate setting."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Cassandra escalates pressure in a readable but relentless curve.</p>"
+          "h": "Mark a window instead of a raid date",
+          "body": "<p>The regular major-threat cycle starts on day 11. It spans 4.6 active days followed by six inactive days. The next window therefore opens on day 21.6. The active phase can contain one or two major threats. This schedule does not predict the exact attack time or cover every event in the game.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Choose the first repair after a fight",
+          "body": "<p>If the first attack opens a wall and ruins the dining room, close the breach and restore a covered position first. Keep a second defender near the entrance while the injured recover. Save the dining room rebuild or a long trip for a less exposed moment.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Pacing",
-            "Event frequency",
-            "Threat growth",
-            "Beginner value",
-            "Pressure"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Change the setting that caused trouble",
+          "body": "<p>If defenders cannot cope with a single attack, check difficulty and compare colony growth with equipment. Wealth and pawn points both feed the threat calculation. If individual fights feel fair but the next one interrupts recovery, try Phoebe for longer gaps. Both settings can be changed mid-game.</p>"
         }
       ],
       "related": [
         {
-          "label": "Pacing",
-          "href": "/storyteller-ai"
+          "label": "Phoebe Chillax",
+          "href": "/storyteller-ai/phoebe-chillax/"
         },
         {
-          "label": "Event frequency",
-          "href": "/storyteller-ai"
-        },
-        {
-          "label": "Threat growth",
-          "href": "/storyteller-ai"
+          "label": "Ranged Combat",
+          "href": "/combat/ranged-combat/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard unmodded PC major-threat scheduling with threats enabled. Excludes quests, custom incidents and wealth-independent scaling.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – major threat cycle",
+          "url": "https://rimworldwiki.com/wiki/Cassandra_Classic"
+        },
+        {
+          "label": "RimWorld Wiki – threat size factors",
+          "url": "https://rimworldwiki.com/wiki/Raid_points"
+        },
+        {
+          "label": "RimWorld Wiki – changing storyteller and difficulty",
+          "url": "https://rimworldwiki.com/wiki/AI_Storytellers"
+        },
+        {
+          "label": "RimWorld Wiki – major threat intervals",
+          "url": "https://rimworldwiki.com/wiki/Phoebe_Chillax"
+        },
+        {
+          "label": "RimWorld Wiki – covered firing positions",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        }
       ]
     },
     {
       "category": "storyteller-ai",
       "id": "phoebe-chillax",
       "title": "Phoebe Chillax",
-      "summary": "Phoebe gives more breathing room, which can make rare threats feel sharper.",
+      "summary": "Pick Phoebe for more time between major threats. Check defenses after a building boom because the attack at the end of the lull can still hit as hard as Cassandra’s.",
       "facts": [
-        "Long gaps",
-        "Recovery time",
-        "Sudden danger",
-        "Builder play",
-        "Difficulty"
+        "One regular major threat per active window.",
+        "The cycle spans 16 days.",
+        "Quiet time can hide a growing equipment gap."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Phoebe gives more breathing room, which can make rare threats feel sharper.</p>"
+          "h": "Read the first two windows",
+          "body": "<p>The first active period runs from day 13 to day 21, followed by eight days off. The next active period starts on day 29. One major threat can arrive early in one window and late in the next. Do not count 16 days forward from the last alarm and assume that marks the next attack.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Use the break to test the new base",
+          "body": "<p>Suppose a new workshop and extra colonists arrived during the quiet stretch. Open History and check wealth in Statistics. Compare the new population with the number of equipped defenders and walk the route from the workshop to cover. Colony wealth and pawn points both contribute to raid strength. A longer interval does not remove those inputs.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Long gaps",
-            "Recovery time",
-            "Sudden danger",
-            "Builder play",
-            "Difficulty"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "When the next threat feels too large",
+          "body": "<p>A manhunter pack and enemies dropping into the center of the colony can demand different responses even at similar points. If the pace suits you, keep Phoebe and adjust difficulty. Switch to Cassandra if you prefer more frequent pressure and less time between defensive tests.</p>"
         }
       ],
       "related": [
         {
-          "label": "Long gaps",
-          "href": "/storyteller-ai"
+          "label": "Cassandra Classic",
+          "href": "/storyteller-ai/cassandra-classic/"
         },
         {
-          "label": "Recovery time",
-          "href": "/storyteller-ai"
-        },
-        {
-          "label": "Sudden danger",
-          "href": "/storyteller-ai"
+          "label": "Armor Guide",
+          "href": "/combat/armor-guide/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard unmodded PC major-threat scheduling with threats enabled. Excludes quests, custom incidents and wealth-independent scaling.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – major threat intervals",
+          "url": "https://rimworldwiki.com/wiki/Phoebe_Chillax"
+        },
+        {
+          "label": "RimWorld Wiki – threat size factors",
+          "url": "https://rimworldwiki.com/wiki/Raid_points"
+        },
+        {
+          "label": "RimWorld Wiki – changing storyteller and difficulty",
+          "url": "https://rimworldwiki.com/wiki/AI_Storytellers"
+        },
+        {
+          "label": "RimWorld Wiki – major threat cycle",
+          "url": "https://rimworldwiki.com/wiki/Cassandra_Classic"
+        }
       ]
     },
     {
@@ -4721,292 +4455,232 @@
       "category": "dlc",
       "id": "royalty",
       "title": "Royalty DLC Guide",
-      "summary": "Royalty adds titles, psycasts, permits and Empire politics.",
+      "summary": "Choose whether you want imperial support or just a psycaster. A title brings obligations alongside its powers. A colonist with Natural meditation can pursue an anima tree link without court appointments.",
       "facts": [
-        "Psycasts",
-        "Titles",
-        "Permits",
-        "Empire quests",
-        "Honor"
+        "Plan a throne room before Acolyte.",
+        "Match meditation to the pawn.",
+        "Reserve honor for urgent permit use."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Royalty adds titles, psycasts, permits and Empire politics.</p>"
+          "h": "Decide whether to accept the next title",
+          "body": "<p>Use imperial quests to earn honor for the intended noble. Advancing beyond Freeholder involves a bestower. Before chasing Acolyte, review the throne room, clothing and bedroom expectations. A conceited noble can refuse work that a small crew needs. Check those restrictions before promoting your only capable worker in a job.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "When a psychic ability is unavailable",
+          "body": "<p>Check whether the pawn knows the specific power and has sufficient psylink level. Then inspect psyfocus and neural heat. Schedule compatible meditation to restore focus and allow heat to dissipate between casts. A cool room cannot solve neural heat.</p><p>For a different route, use a pawn with Natural meditation at the anima tree. Grow anima grass and use the linking ritual. The resulting psychic link does not itself grant an imperial title.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Psycasts",
-            "Titles",
-            "Permits",
-            "Empire quests",
-            "Honor"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Spend a permit on a real problem",
+          "body": "<p>Compare the options unlocked at your rank. If the colony struggles to hold a breach, favor reinforcements. For long trips, consider a shuttle when available. Check cooldowns before accepting another dangerous quest. An early repeat costs honor, and a permit cannot be relied on during hostility with the Empire.</p>"
         }
       ],
       "related": [
         {
-          "label": "Psycasts",
-          "href": "/dlc"
+          "label": "Empire",
+          "href": "/factions/empire/"
         },
         {
-          "label": "Titles",
-          "href": "/dlc"
-        },
-        {
-          "label": "Permits",
-          "href": "/dlc"
+          "label": "Ideology DLC Guide",
+          "href": "/dlc/ideology/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "RimWorld on PC with Royalty enabled, unmodded.",
+      "references": [
+        {
+          "label": "Ludeon Studios – Royalty",
+          "url": "https://rimworldgame.com/royalty/"
+        },
+        {
+          "label": "RimWorld Wiki – honor, ceremonies, demands and permits",
+          "url": "https://rimworldwiki.com/wiki/Titles"
+        },
+        {
+          "label": "RimWorld Wiki – link levels, meditation and neural heat",
+          "url": "https://rimworldwiki.com/wiki/Psycasts"
+        }
       ]
     },
     {
       "category": "dlc",
       "id": "ideology",
       "title": "Ideology DLC Guide",
-      "summary": "Ideology changes what the colony believes is moral, beautiful or unforgivable.",
+      "summary": "Build the belief system around an ordinary week of meals, work and construction. A precept about cutting trees can matter more on the first day than a ritual you hope to hold later.",
       "facts": [
-        "Memes",
-        "Precepts",
-        "Rituals",
-        "Slavery",
-        "Specialist roles"
+        "Memes describe core beliefs.",
+        "Precepts govern specific behaviors.",
+        "Specialists give up other work."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Ideology changes what the colony believes is moral, beautiful or unforgivable.</p>"
+          "h": "Try the first meal on paper",
+          "body": "<p>Choose your memes, then read the precepts they produce. If your opening plan relies on a large vegetable field, compare that plan with the Rancher preference for livestock. Check how followers regard nutrient paste and whether cutting trees upsets them. Adjust permitted rules or change your food and shelter plans before landing.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Assign roles after checking the work roster",
+          "body": "<p>A leader can encourage the group and support combat. A moral guide can counsel an unhappy believer and convert others. A specialist gains a skill advantage and a related ability but loses access to some work. If the candidate also covers a critical job, inspect what would be disabled before assigning the role.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Memes",
-            "Precepts",
-            "Rituals",
-            "Slavery",
-            "Specialist roles"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Plan for the next arrival",
+          "body": "<p>Read the outcome options of a ritual before building a venue. A party might attract a recruit, but that possibility is a poor substitute for a staffed work schedule. When someone joins, check their beliefs and decide whether to accommodate differences or pursue conversion. Examine each belief system’s stance on slavery before assuming everyone shares the same reaction.</p>"
         }
       ],
       "related": [
         {
-          "label": "Memes",
-          "href": "/dlc"
+          "label": "Mood System",
+          "href": "/colonists/mood-system/"
         },
         {
-          "label": "Precepts",
-          "href": "/dlc"
+          "label": "Royalty DLC Guide",
+          "href": "/dlc/royalty/"
         },
         {
-          "label": "Rituals",
-          "href": "/dlc"
+          "label": "Biotech DLC Guide",
+          "href": "/dlc/biotech/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "PC game with Ideology enabled. Examples depend on the chosen beliefs.",
+      "references": [
+        {
+          "label": "Ludeon Studios – beliefs, roles and rituals",
+          "url": "https://rimworldgame.com/ideology/"
+        }
       ]
     },
     {
       "category": "dlc",
       "id": "biotech",
       "title": "Biotech DLC Guide",
-      "summary": "Biotech adds genes, children, xenotypes, pollution and controllable mechanoids.",
+      "summary": "Pick the problem you want Biotech to solve first. A colony short on haulers needs a mechanitor and a waste plan. A colony raising children needs time for learning before the next growth moment.",
       "facts": [
-        "Genes",
-        "Xenotypes",
-        "Children",
-        "Mechanoids",
-        "Pollution"
+        "A mechlink lets a colonist control friendly mechs.",
+        "Unfrozen wastepacks can leak pollution.",
+        "Implanted xenogenes do not pass to children."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Biotech adds genes, children, xenotypes, pollution and controllable mechanoids.</p>"
+          "h": "Before starting another mech",
+          "body": "<p>Choose a colonist to install the mechlink and check their spare bandwidth before starting gestation. For a harvest that sits in the field, choose a hauling worker before adding another combat unit. A mechanitor must start gestation and handle repairs. If a mech falls out of control, check whether its controller died or lost bandwidth.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Reserve frozen storage for waste",
+          "body": "<p>Plan where the toxic wastepacks will go before expanding the machines. Unfrozen packs deteriorate and can pollute nearby ground. Check for packs piling up outside the freezer during a busy season. If storage is already full, address that bottleneck before increasing production.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Genes",
-            "Xenotypes",
-            "Children",
-            "Mechanoids",
-            "Pollution"
-          ]
+          "h": "Check the next growth moment",
+          "body": "<p>At ages 7, 10 and 13, learning affects the range of choices for traits and passions. If the child has little time to learn, make room for activities such as lessons, watching work and nature running. A growth vat accelerates development at the cost of opportunities for a richer childhood.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Separate ancestry from implants",
+          "body": "<p>When choosing a xenotype for a family, inspect the actual gene list. Germline genes can be inherited. Implanted xenogenes may override conflicting inherited traits in the parent but do not pass down. If you want to recreate an implanted trait, look for the gene through trade, quests or extraction.</p>"
         }
       ],
       "related": [
         {
-          "label": "Genes",
-          "href": "/dlc"
+          "label": "Relationships",
+          "href": "/colonists/relationships/"
         },
         {
-          "label": "Xenotypes",
-          "href": "/dlc"
+          "label": "Surgery",
+          "href": "/medical/surgery/"
         },
         {
-          "label": "Children",
-          "href": "/dlc"
+          "label": "Troubleshoot cold storage",
+          "href": "/guides/efficient-freezer-setups/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "RimWorld on PC with Biotech enabled.",
+      "references": [
+        {
+          "label": "Ludeon Studios – children, genes, mechs and pollution",
+          "url": "https://rimworldgame.com/biotech/"
+        },
+        {
+          "label": "RimWorld Wiki – mechlink and control limits",
+          "url": "https://rimworldwiki.com/wiki/Mechanitor"
+        },
+        {
+          "label": "RimWorld Wiki – growth ages and choices",
+          "url": "https://rimworldwiki.com/wiki/Children"
+        },
+        {
+          "label": "RimWorld Wiki – inherited and implanted genes",
+          "url": "https://rimworldwiki.com/wiki/Genes"
+        }
       ]
     },
     {
       "category": "dlc",
       "id": "anomaly",
       "title": "Anomaly DLC Guide",
-      "summary": "Anomaly adds entities, containment, rituals and darker event chains.",
+      "summary": "Check your storyteller settings before looking for a monolith. Ambient Horror omits it. In a standard monolith game, set up study work and a containment site before advancing the threat.",
       "facts": [
-        "Entities",
-        "Containment",
-        "Rituals",
-        "Dark events",
-        "Research"
+        "Inactive does not mean incident-free.",
+        "Dark Study is a work assignment.",
+        "Strong walls and doors improve containment."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Anomaly adds entities, containment, rituals and darker event chains.</p>"
+          "h": "Choose when to investigate",
+          "body": "<p>A fallen monolith can coexist with incidents such as shambler assaults even before activation. Investigating and continuing past the warning starts a more dangerous sequence. Wait until you can spare a colonist to study and others to respond. Later attunement can open harder encounters, so avoid advancing just because the option appears.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "When the research tree stalls",
+          "body": "<p>Open Work and assign <strong>Dark Study</strong>. In the monolith scenario, start with the monolith. Research Entity containment to unlock the holding platform. After securing a suitable downed entity, give your researcher a route to it for further study.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Entities",
-            "Containment",
-            "Rituals",
-            "Dark events",
-            "Research"
-          ]
+          "h": "Build a cell before taking a captive",
+          "body": "<p>Put the platform behind strong walls and a sturdy door. Compared with a holding spot, the platform improves containment and study speed. Check escape risk again before harvesting resources from an entity. A cell that worked for study may be less secure after extraction.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Respond to the kind of threat",
+          "body": "<p>An unseen hunter calls for investigation of its samples to learn detection. A cultist ritual outside the base can instead require an immediate response to prevent abduction or summoning. Your own psychic rituals can also bring dangerous effects such as blood rain. Read the outcome before starting one during another crisis.</p>"
         }
       ],
       "related": [
         {
-          "label": "Entities",
-          "href": "/dlc"
+          "label": "Research Tree",
+          "href": "/research/research-tree/"
         },
         {
-          "label": "Containment",
-          "href": "/dlc"
-        },
-        {
-          "label": "Rituals",
-          "href": "/dlc"
+          "label": "Insects",
+          "href": "/factions/insects/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "RimWorld on PC with Anomaly. Progression advice assumes the standard monolith scenario.",
+      "references": [
+        {
+          "label": "Ludeon Studios – entities and rituals",
+          "url": "https://rimworldgame.com/anomaly/"
+        },
+        {
+          "label": "RimWorld Wiki – scenario, attunement and Dark Study",
+          "url": "https://rimworldwiki.com/wiki/Void_monolith"
+        },
+        {
+          "label": "RimWorld Wiki – research and capture sequence",
+          "url": "https://rimworldwiki.com/wiki/Holding_platform"
+        }
       ]
     },
     {
@@ -5113,73 +4787,55 @@
       "category": "mods",
       "id": "vanilla-expanded",
       "title": "Vanilla Expanded",
-      "summary": "Vanilla Expanded is a family of mods that broadens RimWorld without abandoning its feel.",
+      "summary": "Choose a single Vanilla Expanded module that changes a routine you already enjoy. For a colony with milk piling up, try the cooking module and its cheese press before changing farming, factions or combat.",
       "facts": [
-        "Content scope",
-        "Compatibility",
-        "Performance",
-        "Beginner friendliness",
-        "Combinations"
+        "Check each module’s requirements.",
+        "The framework supplies shared code.",
+        "Test new recipes on a copy of the colony."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Vanilla Expanded is a family of mods that broadens RimWorld without abandoning its feel.</p>"
+          "h": "Follow the required items",
+          "body": "<p>Open Vanilla Cooking Expanded and check its required items. It lists Vanilla Expanded Framework. The framework in turn lists Harmony. Check the supported game versions of all three and enable the dependencies with the cooking module. Keep recommendations separate from required items. Other modules may have different needs.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Try a kitchen decision before adding more",
+          "body": "<p>The cooking module lets milk become cheese in a press, with quality and value increasing as it ages. Decide whether you can set milk aside for that long. For a second check, try the grilled meals. Freezing removes their filling effect, so a kitchen that sends every plate to frozen storage may miss their main advantage.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Content scope",
-            "Compatibility",
-            "Performance",
-            "Beginner friendliness",
-            "Combinations"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Find the module that changed behavior",
+          "body": "<p>Keep a copy of the original save and a record of the active list. Test the kitchen first, then add one other module and repeat the same tasks. Compare available recipes, errors and the time needed for a busy shift. If trouble appears, return to the untouched copy with the last working list before investigating overlaps.</p>"
         }
       ],
       "related": [
         {
-          "label": "Content scope",
-          "href": "/mods"
+          "label": "Performance Fish",
+          "href": "/mods/performance-fish/"
         },
         {
-          "label": "Compatibility",
-          "href": "/mods"
-        },
-        {
-          "label": "Performance",
-          "href": "/mods"
+          "label": "RimHUD",
+          "href": "/mods/rimhud/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "PC Workshop modules. Example uses Vanilla Cooking Expanded. Compatibility depends on the exact installed releases.",
+      "references": [
+        {
+          "label": "Vanilla Expanded – creator collection",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1884025115"
+        },
+        {
+          "label": "Vanilla Expanded Framework – requirements",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013"
+        },
+        {
+          "label": "Vanilla Cooking Expanded – recipes and dependencies",
+          "url": "https://steamcommunity.com/workshop/filedetails/?id=2134308519"
+        }
       ]
     },
     {
@@ -5266,73 +4922,63 @@
       "category": "mods",
       "id": "rimhud",
       "title": "RimHUD",
-      "summary": "RimHUD improves pawn readability without changing colony balance.",
+      "summary": "Try RimHUD if selecting a pawn still leaves you opening several tabs to spot trouble. Start with its integrated display and switch to a floating panel if the extra information crowds the map.",
       "facts": [
-        "Interface",
-        "Pawn panels",
-        "Compatibility",
-        "Performance",
-        "Beginner value"
+        "Select a character or creature.",
+        "Hover over the panel for the gear icon.",
+        "Use a copied save to check other interface mods."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>RimHUD improves pawn readability without changing colony balance.</p>"
+          "h": "Install one copy",
+          "body": "<p>Use the creator’s Workshop listing for Steam, or extract the GitHub release into the RimWorld Mods folder for a manual install. Check the package against your game version before enabling it. For a first trial, leave other inspection-panel replacements out so you can see what RimHUD itself changes.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Fit the panel to your screen",
+          "body": "<p>Select a colonist and hover over the panel. Click the gear for options. Resize the integrated inspect pane or dock the floating window away from your other controls. The creator designed the display for 1600 × 900 and above. At a lower resolution, adjust the font and test a long pawn name before settling on the layout.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Interface",
-            "Pawn panels",
-            "Compatibility",
-            "Performance",
-            "Beginner value"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Check the warning against the pawn",
+          "body": "<p>Try a colonist who already needs tending and compare the indicator with Health. For a mental warning, open Needs and inspect the mood target. If warnings disappear or panels overlap only after another interface mod returns, record both versions and a screenshot. Compare selection responsiveness in the same busy colony before deciding to keep both.</p>"
         }
       ],
       "related": [
         {
-          "label": "Interface",
-          "href": "/mods"
+          "label": "Health System",
+          "href": "/colonists/health-system/"
         },
         {
-          "label": "Pawn panels",
-          "href": "/mods"
+          "label": "Mood System",
+          "href": "/colonists/mood-system/"
         },
         {
-          "label": "Compatibility",
-          "href": "/mods"
+          "label": "Performance Fish",
+          "href": "/mods/performance-fish/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "PC RimHUD setup. Check your installed release and other UI mods. Layout checks are suggestions, with no performance guarantee.",
+      "references": [
+        {
+          "label": "Jaxe – RimHUD features and installation",
+          "url": "https://github.com/Jaxe-Dev/RimHUD"
+        },
+        {
+          "label": "Steam Workshop – display options",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027"
+        },
+        {
+          "label": "RimWorld Wiki – checking injuries",
+          "url": "https://rimworldwiki.com/wiki/Health"
+        },
+        {
+          "label": "RimWorld Wiki – reading the target",
+          "url": "https://rimworldwiki.com/wiki/Mood"
+        }
       ]
     },
     {
@@ -5415,73 +5061,55 @@
       "category": "mods",
       "id": "performance-fish",
       "title": "Performance Fish",
-      "summary": "Performance mods help large modlists survive their own ambition.",
+      "summary": "Check the package before trying to fix a slow colony. The original Performance Fish manifest linked below lists RimWorld 1.4 and 1.5. For a newer game, stop unless the exact build you plan to use explicitly supports it.",
       "facts": [
-        "Performance",
-        "Compatibility",
-        "Large colonies",
-        "Modlists",
-        "Testing"
+        "Check About.xml on the installed build.",
+        "Preserve the original save and mod list.",
+        "Compare simulation speed separately from drawing speed."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Performance mods help large modlists survive their own ambition.</p>"
+          "h": "Check the dependency chain",
+          "body": "<p>For the original package, verify Harmony, Prepatcher and Fishery. Its metadata places Performance Fish after those dependencies and Core. Fishery is the supporting library. Installing it alone gives you no Performance Fish settings. The project lists conflicts including RimThreaded and Better GC. Check both the package and its documentation before testing.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Run a useful comparison",
+          "body": "<p>Save a copy of a busy colony and record the active mods. Compare two runs on the same map, at the same zoom and game speed, starting from that copy. Keep shared dependencies fixed where possible. First check frame rate while paused. Then time the same in-game interval while running. A smoother camera alone cannot tell you whether the simulation advanced faster.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Performance",
-            "Compatibility",
-            "Large colonies",
-            "Modlists",
-            "Testing"
-          ]
-        },
-        {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Isolate a regression",
+          "body": "<p>Use the settings descriptions to identify a patch related to the symptom. Change one switch and replay the same interval. If a job fails only in the patched run, keep the original save untouched and record the patch, game version and steps. Retain the change only when the gain repeats without new errors.</p>"
         }
       ],
       "related": [
         {
-          "label": "Performance",
-          "href": "/mods"
+          "label": "RimHUD",
+          "href": "/mods/rimhud/"
         },
         {
-          "label": "Compatibility",
-          "href": "/mods"
-        },
-        {
-          "label": "Large colonies",
-          "href": "/mods"
+          "label": "Vanilla Expanded",
+          "href": "/mods/vanilla-expanded/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Original bbradson Performance Fish PC package and its linked main-branch metadata. Forks may differ. Proposed test, no measured speedup.",
+      "references": [
+        {
+          "label": "Performance Fish – upstream package manifest",
+          "url": "https://raw.githubusercontent.com/bbradson/Performance-Fish/main/About/About.xml"
+        },
+        {
+          "label": "Performance Fish – maintainer notes",
+          "url": "https://github.com/bbradson/Performance-Fish"
+        },
+        {
+          "label": "Fishery – library role",
+          "url": "https://github.com/bbradson/Fishery"
+        }
       ]
     },
     {

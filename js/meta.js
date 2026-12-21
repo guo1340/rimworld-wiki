@@ -51,7 +51,7 @@
       ogType = 'article';
     } else if (info.kind === 'info') {
       title = info.page.title + ' | ' + S.titleSuffix;
-      description = clip(info.page.body);
+      description = clip(info.page.description || info.page.body);
     } else if (info.kind === 'unknown') {
       title = 'Colony Record Missing | ' + S.titleSuffix;
     }

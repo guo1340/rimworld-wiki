@@ -536,13 +536,13 @@
       "title": "Best Defensive Layouts",
       "sub": "Guides",
       "href": "/guides/best-defensive-layouts",
-      "tags": "The best RimWorld defensive layout is layered: a controlled main entrance, fallback firing positions, fire safety, breach response, and a plan for raids that ignore your favorite killbox. Layered defense Killbox limits Breach response Drop pod fallback Mech cluster tools Overview Why It Matters Practical Uses Strengths Weaknesses Community Opinions Common Mistakes Recommendations Related Articles"
+      "tags": "Plan a RimWorld entrance, a fallback for a breached wall and a route around a drop pod landing. Check each firing position against the angle of attack. Check the firing angle Leave a route back Plan for a side breach Rally outside the landing room Start with a north gate Give a breach its own firing line Plan for pods inside the workshop Walk the layout before expanding it"
     },
     {
       "title": "Wealth Control Guide",
       "sub": "Guides",
       "href": "/guides/wealth-control-guide",
-      "tags": "Wealth control is the advanced version of wealth management: deliberately choosing which value belongs in the colony and which value should be sold, spent, burned, gifted, or delayed. Useful wealth Vanity wealth Stockpile audits Trade timing Raid readiness Overview Why It Matters Practical Uses Strengths Weaknesses Community Opinions Common Mistakes Recommendations Related Articles"
+      "tags": "Compare trade and construction in RimWorld. Use the Statistics tab to see why an expensive building can lower the wealth your storyteller counts. Items count in full Buildings count at half value Track one map Compare net changes Record a baseline before spending Compare two uses of the same surplus Find the break-even building value Check what the change buys you"
     },
     {
       "title": "Advanced Killbox Design for Mixed Weapons and Breaches",
@@ -614,7 +614,7 @@
       "title": "Contact",
       "sub": "Site Info",
       "href": "/contact",
-      "tags": " Use this page to report corrections, suggest guide topics, request removals or ask about the RimWorld Wiki project.  Email   contact@gamewikihub.com   What to include   The page URL or title.  What information is wrong, missing or outdated.  A source, screenshot, patch note or clear explanation when available.   Official support  For official support, purchases, bug reports or account issues, contact Ludeon Studios or the relevant platform support channel. "
+      "tags": "RimWorld guide corrections, calculator errors, privacy questions, removals, contact@gamewikihub.com, QQ Mail"
     }
   ]
 });

@@ -139,7 +139,9 @@
     },
     "contact": {
       "title": "Contact",
-      "body": "<p>Use this page to report corrections, suggest guide topics, request removals or ask about the RimWorld Wiki project.</p><h3>Email</h3><p><a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a></p><h3>What to include</h3><ul><li>The page URL or title.</li><li>What information is wrong, missing or outdated.</li><li>A source, screenshot, patch note or clear explanation when available.</li></ul><h3>Official support</h3><p>For official support, purchases, bug reports or account issues, contact Ludeon Studios or the relevant platform support channel.</p>"
+      "body": "<p>Email <a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a> to reach the owner of this independent RimWorld guide site. For game purchases or account problems, use the support channel of the store where you bought the game.</p><h3>Report a guide error</h3><p>Use the guide title and game version as the subject. Paste the page link and the sentence or calculation you want us to check. Then describe what happened in your game, including relevant expansions, settings or mods. A link to a patch note is helpful if you have one.</p><p>For a calculator report, include the values you entered, the result shown and the result you expected. You can leave out your save file and any identifying screenshots.</p><h3>Privacy questions and removal requests</h3><p>Use the same address. Identify the page or earlier message and tell us what you want changed. Please leave out passwords, payment details and private documents.</p><p>Messages forward to a private QQ Mail inbox that only the site owner currently accesses. Mail may be kept indefinitely, subject to the provider’s retention practices. See the <a href=\"/privacy-policy/\">site privacy policy</a> and <a href=\"https://gamewikihub.com/privacy-policy\">network privacy policy</a> for more detail.</p>",
+      "lastUpdated": "2026-12-21",
+      "description": "Email GameWikiHub about a RimWorld guide correction, a removal or a privacy question. See which game details help us reproduce a problem."
     }
   }
 });

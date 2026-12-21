@@ -5290,168 +5290,101 @@
       "category": "guides",
       "id": "best-defensive-layouts",
       "title": "Best Defensive Layouts",
-      "summary": "The best RimWorld defensive layout is layered: a controlled main entrance, fallback firing positions, fire safety, breach response, and a plan for raids that ignore your favorite killbox.",
+      "summary": "Plan a RimWorld entrance, a fallback for a breached wall and a route around a drop pod landing. Check each firing position against the angle of attack.",
       "facts": [
-        "Layered defense",
-        "Killbox limits",
-        "Breach response",
-        "Drop pod fallback",
-        "Mech cluster tools"
+        "Check the firing angle",
+        "Leave a route back",
+        "Plan for a side breach",
+        "Rally outside the landing room"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>RimWorld defense is not one building. It is a set of answers. A classic killbox can destroy many standard raids, but breachers, sappers, drop pods, infestations, mech clusters, manhunters, and sieges all ask different questions. The best defensive layout gives you a strong preferred fight without assuming every enemy will politely use it.</p><p>Think in layers: outer warning and walls, a controlled approach, a main firing position, emergency doors, internal fallback points, hospital access, fire control, and tools for enemies who refuse the main route.</p>"
+          "h": "Start with a north gate",
+          "body": "<p>Suppose your workshop faces the north gate, the hospital sits to the west and the bedrooms run along the east wall. Put the first firing line between the workshop and the gate. Leave a way for defenders to withdraw around the west side of the workshop. Keep the route to the hospital behind them.</p><p>Start with sandbags or barricades directly north of the shooters. A wall across the whole front can block their shots. Low cover lets them fire over it, but it protects them best against fire coming straight at it. Trace a shot from each side of the gate. If the line from the east passes beside your cover, try a short return along the east edge.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Defense layout decides whether raids are controlled fights or colony-wide emergencies. Poor layouts let enemies choose the engagement: melee raiders reach shooters, fires spread through corridors, breached walls expose bedrooms, and injured pawns crawl too far from the hospital.</p><p>A strong layout buys time. Time lets doctors rescue, shooters reposition, melee blockers hold doors, and animals or turrets absorb pressure when things get ugly.</p>"
+          "h": "Give a breach its own firing line",
+          "body": "<p>Breach raiders can break through a wall with specialized tools. Imagine the east bedroom wall opens while everyone is watching the gate. The attackers now face the side of the north firing line.</p><p>Use the passage between the workshop and the bedrooms as a second position. Place cover on the <strong>east</strong> side of that passage so defenders can face the damaged rooms. Keep a sightline to the bedroom exits. If the workshop blocks the view, move the position to its corner. Choose the rally tile before adding more walls.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>The practical defensive core is a main approach that slows enemies and exposes them to focused fire. Use cover for colonists, remove cover from raiders, keep turrets separated so explosions do not chain, and add doors that let colonists reposition without walking through the kill zone.</p><p>Then build the anti-cheese layer: internal barricades, strong doors, firefoam near vulnerable areas, melee-blocking chokepoints, and a secondary fallback room. If you play mountain bases, include infestation response zones. If you rely on outer walls, include breach teams with grenades, EMPs, melee blockers, and short-range weapons.</p>"
+          "h": "Plan for pods inside the workshop",
+          "body": "<p>Drop pods can deliver raiders inside the perimeter. In this example, treat the workshop and its exits as occupied. Gather defenders on the hospital side, behind cover facing the workshop. Check whether anyone in the bedrooms can go around the building without crossing a workshop exit.</p><p>If the only route runs through the landing room, add a way around the south side. When that costs too much space, mark a separate shelter for the east group and wait for a clear route before moving them.</p>"
         },
         {
-          "h": "Strengths",
-          "list": [
-            "Layered defense handles more raid types than a single killbox.",
-            "Fallback positions reduce colony wipes when the main entrance fails.",
-            "Good hospital proximity turns injuries into recovery instead of deaths.",
-            "Controlled firing lines make weaker weapons and lower-skill shooters more effective."
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "list": [
-            "More layers require more materials, doors, planning, and maintenance.",
-            "Overbuilt defenses add wealth and can increase raid pressure.",
-            "Killboxes can reduce drama for players who prefer open, cinematic fights.",
-            "Breachers, drop pods, and infestations still require active tactics."
-          ]
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community opinion on killboxes is divided. Some players see them as practical engineering in a brutal survival game. Others avoid them because they feel too mechanical or make standard raids predictable. The useful middle ground is to build a defensible entrance without letting it become your only plan.</p><p>Recent discussions often focus on non-killbox defense, breach behavior, and whether killboxes still work against modern raid types. The answer is that controlled entrances remain powerful, but they are no longer a complete defense package by themselves.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building one beautiful killbox and no internal fallback positions.",
-            "Putting turrets close enough that one explosion damages the whole defense.",
-            "Giving raiders cover while colonists stand exposed.",
-            "Forgetting firefoam, stone construction, or safe battery placement.",
-            "Ignoring breachers and sappers until they enter the bedroom wing.",
-            "Placing the hospital so far from combat that bleeding pawns die in transit.",
-            "Letting wealth-heavy defenses outpace medicine, armor, and pawn training."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>For most colonies, build a modest controlled entrance first, not an enormous wealth-heavy fortress. Add barricades or walls for colonist cover, slow the approach, keep the kill area clear of enemy cover, and maintain doors for safe repositioning. Once raids diversify, add internal defensive rooms and breach response kits.</p><p>If you dislike killboxes, use strongpoints instead: layered walls, corner bunkers, fallback courtyards, melee door blocks, and overlapping fields of fire. The goal is not to copy a single design. The goal is to make every raid fight on terms you prepared for.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Continue with <a href=\"/base-building/killboxes\">Killboxes</a>, <a href=\"/combat/raid-types\">Raid Types</a>, <a href=\"/combat/mechanoids\">Mechanoids</a>, <a href=\"/combat/armor-guide\">Armor Guide</a>, <a href=\"/combat/weapon-tier-list\">Weapon Tier List</a>, and <a href=\"/guides/wealth-control-guide\">Wealth Control Guide</a>.</p>"
+          "h": "Walk the layout before expanding it",
+          "body": "<p>Pick a defender at the gate and a patient in the east bedrooms. Trace both paths to the hospital for each attack above. If they cross the likely firing lane, move the rally point or change the route. If both routes work and a flank remains exposed, spend the next materials on angled cover.</p><p>This floor plan gives you places to move when an approach fails. Enemy routes can vary. For an enemy that stops outside to set up mortars, use the <a href=\"/combat/raid-types/\">raid type guide</a> before committing to the gate.</p>"
         }
       ],
       "related": [
-        {
-          "label": "Killboxes",
-          "href": "/base-building/killboxes"
-        },
         {
           "label": "Raid Types",
           "href": "/combat/raid-types"
         },
         {
-          "label": "Mechanoids",
-          "href": "/combat/mechanoids"
+          "label": "Killboxes",
+          "href": "/base-building/killboxes"
+        },
+        {
+          "label": "Wealth Control Guide",
+          "href": "/guides/wealth-control-guide"
         },
         {
           "label": "Armor Guide",
           "href": "/combat/armor-guide"
         },
         {
-          "label": "Weapon Tier List",
-          "href": "/combat/weapon-tier-list"
-        },
-        {
-          "label": "Wealth Control Guide",
-          "href": "/guides/wealth-control-guide"
+          "label": "Mechanoids",
+          "href": "/combat/mechanoids"
         }
       ],
-      "sources": [
-        "communityWiki",
-        "officialSite",
-        "steam",
-        "ludeonForum"
+      "scope": "RimWorld PC 1.7 · Unmodded home defense. Illustrative floor plan for an entrance attack, a breach and a pod landing.",
+      "lastUpdated": "2026-12-21",
+      "references": [
+        {
+          "label": "Ludeon Studios · Update 1.7",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "Ludeon Studios · Breach raids in Update 1.3",
+          "url": "https://ludeon.com/blog/2021/07/announcing-update-1-3-and-the-ideology-expansion/"
+        },
+        {
+          "label": "RimWorld Wiki · Cover and firing angles",
+          "url": "https://rimworldwiki.com/wiki/Cover"
+        },
+        {
+          "label": "RimWorld Wiki · Raider strategies and arrival modes",
+          "url": "https://rimworldwiki.com/wiki/Raider"
+        }
       ]
     },
     {
       "category": "guides",
       "id": "wealth-control-guide",
       "title": "Wealth Control Guide",
-      "summary": "Wealth control is the advanced version of wealth management: deliberately choosing which value belongs in the colony and which value should be sold, spent, burned, gifted, or delayed.",
+      "summary": "Compare trade and construction in RimWorld. Use the Statistics tab to see why an expensive building can lower the wealth your storyteller counts.",
       "facts": [
-        "Useful wealth",
-        "Vanity wealth",
-        "Stockpile audits",
-        "Trade timing",
-        "Raid readiness"
+        "Items count in full",
+        "Buildings count at half value",
+        "Track one map",
+        "Compare net changes"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Wealth control is not poverty roleplay. It is the discipline of keeping the colony's visible value aligned with what the colony can actually defend. A mature colony should be wealthy. The problem is becoming wealthy in the wrong places: stockpiles, vanity floors, unused animals, poor-quality loot, and buildings that do not solve a survival problem.</p><p>The strongest colonies turn wealth into capability. Components become turrets and fabrication. Silver becomes medicine, skill trainers, armor, and bionics. Plasteel becomes gear. Spare drugs become trade leverage. Everything else gets questioned.</p>"
+          "h": "Record a baseline before spending",
+          "body": "<p>Open <strong>History → Statistics</strong> on your colony map. Write down the wealth listed for items, people and animals, and buildings. Compare the same categories again after a trade or a building project. If you recruit someone or finish several projects between readings, you will have more than one change to explain.</p><p>For normal wealth scaling, add item wealth and creature wealth to half of building wealth. This gives you <strong>storyteller wealth</strong>. For example, 12,000 in items, 8,000 in people and animals and 20,000 in buildings add up to 40,000 on the map. The storyteller counts 12,000 + 8,000 + 10,000 = <strong>30,000</strong>.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld's raid pressure is partly an economic conversation with the storyteller. If your colony displays the value of a fortress but fights like a camp, the next raid may expose that mismatch. Wealth control prevents that mismatch.</p><p>This matters most during transitions: early to mid-game, mid-game to fabrication, tribal to electricity, or any moment after a big trade windfall. Players often lose colonies immediately after they think they are finally rich.</p>"
+          "h": "Compare two uses of the same surplus",
+          "body": "<p>Suppose you can spare 2,000 in materials. Try each option separately from the same starting colony. These are hypothetical readings, so use your own item and building values in a real save.</p><ul><li><strong>Trade.</strong> The outgoing materials are worth 2,000 and the incoming supplies add 1,600 in item wealth. Items fall to 11,600. The other categories stay fixed. Storyteller wealth falls by 400 to <strong>29,600</strong>.</li><li><strong>Build.</strong> The materials leave storage and the finished structure adds 3,000 in building wealth. Items fall to 10,000 and buildings rise to 23,000. The map total rises to 41,000, yet the storyteller counts 10,000 + 8,000 + 11,500 = <strong>29,500</strong>.</li></ul><p>The building wins by just 100 on this measure. If your clinic needs medicine today and the new room would sit empty, I would take the trade.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Use wealth control whenever the colony receives a large loot haul, finishes a big construction phase, or starts producing trade goods. Sort items into three groups: survival assets, trade assets, and dead wealth. Survival assets stay. Trade assets leave soon. Dead wealth gets sold, gifted, burned, smelted, caravanned away, or turned into something useful.</p><p>Good survival assets include quality weapons, armor, medicine, components, trained combat animals you can feed, and infrastructure that protects pawns. Dead wealth includes tainted apparel, bad weapons, excessive textiles, giant decorative projects, and animals kept only because they reproduced.</p>"
+          "h": "Find the break-even building value",
+          "body": "<p>Double the item wealth you expect to use up. In this example, adding 4,000 in building wealth would cancel out the 2,000 drop in items. A more valuable finished building would raise storyteller wealth. This shortcut assumes every other category stays the same.</p>"
         },
         {
-          "h": "Strengths",
-          "list": [
-            "Reduces sudden raid spikes from stockpile bloat.",
-            "Makes trade caravans and orbital traders much more valuable.",
-            "Encourages defense upgrades before luxury upgrades.",
-            "Improves performance and storage clarity by reducing item clutter."
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "list": [
-            "Strict wealth control can feel gamey if you prefer natural colony storytelling.",
-            "Destroying or dumping items feels bad until you understand the raid-pressure tradeoff.",
-            "Some valuable mood investments are worth keeping, so not all beauty is waste.",
-            "DLC, mods, and difficulty settings can change how aggressive you need to be."
-          ]
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Veterans frequently recommend stockpile audits, smaller bases, and spending silver quickly. The community is split on how far to take it. Some players min-max wealth so heavily that early rooms stay ugly and inventories stay razor thin. Others treat wealth management as a soft guideline and accept more dramatic raids.</p><p>The practical middle ground is best for most players: do not hoard useless wealth, but do invest in mood and quality of life when those investments prevent breaks, improve work speed, or support long-term survival.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Selling loot and leaving the silver in storage instead of buying useful upgrades.",
-            "Building expensive beauty before the defense plan catches up.",
-            "Keeping huge herds through winter because slaughtering feels inefficient.",
-            "Letting low-quality crafted goods pile up while waiting for a perfect trader.",
-            "Confusing colony wealth with colony strength.",
-            "Ignoring pawn wealth from bionics, armor, and animals when difficulty rises."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>Run a wealth audit after every major raid and trader visit. Smelt or sell bad weapons. Burn tainted apparel. Keep only purposeful animals. Convert spare silver into medicine, components, psychic shock lances, armor, and skill improvements. If you are about to build luxury rooms, first ask whether your defenses can handle the raid those rooms help buy.</p><p>Once your combat systems are mature, relax. RimWorld is more fun when the colony has character. The point is not to avoid wealth forever; it is to avoid being rich in ways that do not help when the siren starts.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>This guide should be read with <a href=\"/getting-started/wealth-management\">Wealth Management</a>, <a href=\"/combat/raid-types\">Raid Types</a>, <a href=\"/guides/best-defensive-layouts\">Best Defensive Layouts</a>, <a href=\"/base-building/storage-systems\">Storage Systems</a>, and <a href=\"/research/best-research-order\">Best Research Order</a>.</p>"
+          "h": "Check what the change buys you",
+          "body": "<p>Before the next project, name one problem from the last raid. If defenders lost their firing position when a side wall broke, sketch a <a href=\"/guides/best-defensive-layouts/\">second line of cover</a>. If treatment stalled, reserve supplies before trading away anything useful.</p><p>Wealth is only one input to raid points. Pawn strength, difficulty, the starting factor and adaptation also matter. A difference of 100 in wealth cannot tell you how many attackers will arrive.</p>"
         }
       ],
       "related": [
@@ -5460,31 +5393,37 @@
           "href": "/getting-started/wealth-management"
         },
         {
-          "label": "Raid Types",
-          "href": "/combat/raid-types"
-        },
-        {
           "label": "Best Defensive Layouts",
           "href": "/guides/best-defensive-layouts"
+        },
+        {
+          "label": "Raid Types",
+          "href": "/combat/raid-types"
         },
         {
           "label": "Storage Systems",
           "href": "/base-building/storage-systems"
         },
         {
-          "label": "Best Research Order",
-          "href": "/research/best-research-order"
-        },
-        {
-          "label": "Beginner Guide",
-          "href": "/getting-started/beginner-guide"
+          "label": "Armor Guide",
+          "href": "/combat/armor-guide"
         }
       ],
-      "sources": [
-        "communityWiki",
-        "officialSite",
-        "steam",
-        "ludeonForum"
+      "scope": "RimWorld PC 1.7 · One unmodded colony map with wealth scaling. Hypothetical changes, excluding custom wealth-independent progression.",
+      "lastUpdated": "2026-12-21",
+      "references": [
+        {
+          "label": "Ludeon Studios · Update 1.7",
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "label": "RimWorld Wiki · Raid points and storyteller wealth",
+          "url": "https://rimworldwiki.com/wiki/Raid_points"
+        },
+        {
+          "label": "RimWorld Wiki · Wealth management",
+          "url": "https://rimworldwiki.com/wiki/Wealth_management"
+        }
       ]
     },
     {

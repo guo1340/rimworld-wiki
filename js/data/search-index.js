@@ -248,13 +248,13 @@
       "title": "Weapon Tier List",
       "sub": "Combat",
       "href": "/combat/weapon-tier-list",
-      "tags": "Weapons should be judged by range, DPS, armor penetration and colony economy. Early game Mid game End game Crafting quality Specialists Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "When components are scarce, give every shooter a useful weapon before upgrading your best one. For a colony making its own guns, I rank the heavy SMG first for cheap indoor defense and the assault rifle first for an outdoor line. Ranked by crafting priority. Use the machining table for the first three options. Reserve advanced components for a specific upgrade. S tier for the first production run S tier for the main line A tier for selective replacement B tier for mass production, S for one corner"
     },
     {
       "title": "Turrets",
       "sub": "Combat",
       "href": "/combat/turrets",
-      "tags": "Turrets are support tools, not substitutes for a trained defense plan. Mini turrets Uranium slug Autocannon Power Explosion risk Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Place the turret by measuring the nearest point an enemy can reach unseen. An autocannon can cover the far end of a corridor and still fail to shoot a raider who appears eight tiles away. Mini-turret draws 80 W. Autocannon and uranium slug turrets each draw 150 W. Keep colonists clear of both crossfire and explosions. Choose a firing lane Leave space for a failure Budget for the next raid Why a loaded turret stays silent"
     },
     {
       "title": "Research Tree",
@@ -560,31 +560,31 @@
       "title": "Mid-Game Survival Guide",
       "sub": "Guides",
       "href": "/guides/mid-game-survival",
-      "tags": "Mid-game survival is about avoiding wealth spikes while building real defenses. Research Armor Hospital Power Trade Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Before expanding the workshop, check whether the colony could treat a casualty, defend the hospital and keep food cold during the same raid. Spend the next components on whichever job fails first. Check wealth under History and Statistics. Budget armor and medicine together. Measure the power deficit after dark. Turn surplus goods into a specific upgrade Decide what the next five components should buy Test a night without surplus generation Keep a route to the patient"
     },
     {
       "title": "End-Game Colony Guide",
       "sub": "Guides",
       "href": "/guides/end-game-colony",
-      "tags": "End-game colonies survive by redundancy, specialists and raid-specific answers. Spacer tech Marine armor Mechs Ship launch DLC threats Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "If you want the base-game ship ending, treat the reactor switch as a commitment to 15 days of attacks. Delay activation until you can repair one defensive position while fighting from another. The reactor can start before the ship is complete. Reserve one ship casket per traveler. Check Show launch report before loading the crew. Protect the materials that finish the ship Make two teams for the reactor window Prepare for both people and machines Check the ship before boarding"
     },
     {
       "title": "How to Survive Randy Random",
       "sub": "Guides",
       "href": "/guides/randy-random-survival",
-      "tags": "Randy survival means preparing for event clusters without assuming fairness. Stockpiles Medical backup Defense redundancy Fire safety Bad timing Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "After a Randy raid, leave enough people awake and equipped to handle a second emergency. A quiet week and two attacks close together both fit his timing. Randy has no regular on/off cycle. Quest incidents can run separately. Check the backup medic before sending a caravan. Read the size of a raid without trusting the calendar Spend the first quiet hours on a second response Prepare for a fire during recovery Decide whether to take a timed quest"
     },
     {
       "title": "Best Traits Tier List",
       "sub": "Guides",
       "href": "/guides/best-traits-tier-list",
-      "tags": "Traits should be ranked by job value, mood impact and colony risk. Industrious Jogger Tough Chemical interest Pyromaniac Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "For a small starting colony, I rank Tough first for a front-line defender, Industrious for a busy workshop and Sanguine for a colonist who must stay steady under pressure. Check work restrictions before breaking a tie. S tier for a role can be average in another job. A speed bonus cannot unlock disabled work. Review fire and drug risks against the rest of the crew. S tier when the role matches A tier for travel, training or a mood cushion Conditional picks for a larger crew Break a tie between two recruits"
     },
     {
       "title": "Best Weapons Tier List",
       "sub": "Guides",
       "href": "/guides/best-weapons-tier-list",
-      "tags": "Weapon tiers change by target, range, armor and production quality. Assault rifle Charge rifle Sniper rifle Heavy SMG Melee weapons Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "For guns already in your armory, measure the lane first. At 30 tiles the assault rifle can engage and the charge rifle cannot. Move the fight to 25 tiles against armor and I would swap them. Ranked by combat assignment. Compare weapons of the same quality. Keep a melee option for a breached door. S tier for an outdoor firing line S tier against armor inside 27 tiles A tier for corridors, S when the approach is short Give the doorway a separate ranking"
     },
     {
       "title": "Patch Notes for RimWorld 1.7 and 1.6",

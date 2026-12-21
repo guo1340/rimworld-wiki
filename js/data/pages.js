@@ -2039,146 +2039,138 @@
       "category": "combat",
       "id": "weapon-tier-list",
       "title": "Weapon Tier List",
-      "summary": "Weapons should be judged by range, DPS, armor penetration and colony economy.",
+      "summary": "When components are scarce, give every shooter a useful weapon before upgrading your best one. For a colony making its own guns, I rank the heavy SMG first for cheap indoor defense and the assault rifle first for an outdoor line.",
       "facts": [
-        "Early game",
-        "Mid game",
-        "End game",
-        "Crafting quality",
-        "Specialists"
+        "Ranked by crafting priority.",
+        "Use the machining table for the first three options.",
+        "Reserve advanced components for a specific upgrade."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Weapons should be judged by range, DPS, armor penetration and colony economy.</p>"
+          "h": "S tier for the first production run",
+          "body": "<p>After Gunsmithing, a <strong>bolt-action rifle</strong> takes 60 steel, three components and Crafting 5. It fires slowly but reaches 36.9 tiles. Give the first one to a defender watching an open field.</p><p>After Gas operation, a <strong>heavy SMG</strong> costs 75 steel and four components at Crafting 5. I prefer its three-shot burst for closer defenses. Its 22.9-tile reach matters when deciding whether to make a second one.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "S tier for the main line",
+          "body": "<p>After Precision rifling, an <strong>assault rifle</strong> costs 60 steel and seven components at Crafting 6. Its 30.9-tile reach and bursts make it my default once the colony can supply the parts.</p><p>Consider two new defenders and a stock of seven components. A bolt-action rifle and heavy SMG need all seven and 135 steel. One assault rifle spends the same components but only 60 steel. Make the pair if both defenders lack guns and you have enough steel. Make the rifle if you already have a spare gun and need another long firing lane covered.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Early game",
-            "Mid game",
-            "End game",
-            "Crafting quality",
-            "Specialists"
-          ]
+          "h": "A tier for selective replacement",
+          "body": "<p>A <strong>charge rifle</strong> moves production to the fabrication bench after Pulse charged munitions. Each needs Crafting 7, 50 plasteel and two advanced components. Its armor penetration makes it a good upgrade against protected targets, but the shorter reach means I would keep assault rifles on open ground.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "B tier for mass production, S for one corner",
+          "body": "<p>A <strong>chain shotgun</strong> has strong close-range damage per second, but the 12.9-tile limit means no damage at all while an enemy stays beyond it. Build one for a planned short approach. Check the quality on existing guns first. Better quality can improve accuracy, and masterwork weapons also gain damage and penetration.</p>"
         }
       ],
       "related": [
         {
-          "label": "Early game",
-          "href": "/combat"
+          "label": "Best Weapons Tier List",
+          "href": "/guides/best-weapons-tier-list/"
         },
         {
-          "label": "Mid game",
-          "href": "/combat"
+          "label": "Check research prerequisites",
+          "href": "/research/research-tree/"
         },
         {
-          "label": "End game",
-          "href": "/combat"
+          "label": "Plan a firing line",
+          "href": "/combat/ranged-combat/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "RimWorld PC, unmodded core weapons at normal quality unless stated. Priorities for a colony crafting from scratch with the required workstations.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – long-range starter",
+          "url": "https://rimworldwiki.com/wiki/Bolt-action_rifle"
+        },
+        {
+          "label": "RimWorld Wiki – short-range production option",
+          "url": "https://rimworldwiki.com/wiki/Heavy_SMG"
+        },
+        {
+          "label": "RimWorld Wiki – general rifle",
+          "url": "https://rimworldwiki.com/wiki/Assault_rifle"
+        },
+        {
+          "label": "RimWorld Wiki – armor penetration and production",
+          "url": "https://rimworldwiki.com/wiki/Charge_rifle"
+        },
+        {
+          "label": "RimWorld Wiki – short-range burst role",
+          "url": "https://rimworldwiki.com/wiki/Chain_shotgun"
+        },
+        {
+          "label": "RimWorld Wiki – how item quality changes weapons",
+          "url": "https://rimworldwiki.com/wiki/Quality"
+        }
       ]
     },
     {
       "category": "combat",
       "id": "turrets",
       "title": "Turrets",
-      "summary": "Turrets are support tools, not substitutes for a trained defense plan.",
+      "summary": "Place the turret by measuring the nearest point an enemy can reach unseen. An autocannon can cover the far end of a corridor and still fail to shoot a raider who appears eight tiles away.",
       "facts": [
-        "Mini turrets",
-        "Uranium slug",
-        "Autocannon",
-        "Power",
-        "Explosion risk"
+        "Mini-turret draws 80 W.",
+        "Autocannon and uranium slug turrets each draw 150 W.",
+        "Keep colonists clear of both crossfire and explosions."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Turrets are support tools, not substitutes for a trained defense plan.</p>"
+          "h": "Choose a firing lane",
+          "body": "<p>A mini-turret reaches 28.9 tiles. Try one where a bend forces enemies to come close. An autocannon covers out to 32.9 tiles but cannot hit inside 8.9. The uranium slug turret reaches 45.9 tiles and is suited to armored targets, but has an 11.9-tile blind radius.</p><p>For the two large turrets, measure from the lower-left tile. At ten tiles an autocannon can fire and the slug turret cannot. At 40 tiles only the slug turret reaches. Check the line of sight and put a second firing position where it can cover the blind area without pointing through your defenders.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Leave space for a failure",
+          "body": "<p>A turret badly damaged in battle may hiss and spark before exploding. Keep the fallback position clear of a 3.9-tile blast radius around a mini-turret and 5.9 tiles from the lower-left tile of either large turret. A wall inside the blast can suffer heavy damage. Avoid clustering several turrets against the same doorway.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Mini turrets",
-            "Uranium slug",
-            "Autocannon",
-            "Power",
-            "Explosion risk"
-          ]
+          "h": "Budget for the next raid",
+          "body": "<p>Two minis plus one autocannon draw <strong>310 W</strong>. For a full reload of each at default settings, reserve 80 steel per mini after 60 rounds and 180 steel for the autocannon after 90 rounds. That is 340 steel if all three need service. A slug turret uses 60 uranium after 30 shots instead.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Why a loaded turret stays silent",
+          "body": "<p>Check power, ammunition and the target’s distance. Blind smoke can block targeting and EMP can disable the turret temporarily. Manhunting animals count as enemies, but a predator hunting a colonist for food does not trigger the same automatic response. Keep a drafted defender available.</p>"
         }
       ],
       "related": [
         {
-          "label": "Mini turrets",
-          "href": "/combat"
+          "label": "Best Weapons Tier List",
+          "href": "/guides/best-weapons-tier-list/"
         },
         {
-          "label": "Uranium slug",
-          "href": "/combat"
-        },
-        {
-          "label": "Autocannon",
-          "href": "/combat"
+          "label": "Check grid capacity",
+          "href": "/power/power-grid-design/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Base-game RimWorld PC turrets, default reload settings and straight unobstructed firing lanes.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – automated defense types",
+          "url": "https://rimworldwiki.com/wiki/Turret"
+        },
+        {
+          "label": "RimWorld Wiki – close coverage and maintenance",
+          "url": "https://rimworldwiki.com/wiki/Mini-turret"
+        },
+        {
+          "label": "RimWorld Wiki – autocannon limits",
+          "url": "https://rimworldwiki.com/wiki/Autocannon_turret"
+        },
+        {
+          "label": "RimWorld Wiki – slug range and ammunition",
+          "url": "https://rimworldwiki.com/wiki/Uranium_slug_turret"
+        }
       ]
     },
     {
@@ -5679,365 +5671,403 @@
       "category": "guides",
       "id": "mid-game-survival",
       "title": "Mid-Game Survival Guide",
-      "summary": "Mid-game survival is about avoiding wealth spikes while building real defenses.",
+      "summary": "Before expanding the workshop, check whether the colony could treat a casualty, defend the hospital and keep food cold during the same raid. Spend the next components on whichever job fails first.",
       "facts": [
-        "Research",
-        "Armor",
-        "Hospital",
-        "Power",
-        "Trade"
+        "Check wealth under History and Statistics.",
+        "Budget armor and medicine together.",
+        "Measure the power deficit after dark."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Mid-game survival is about avoiding wealth spikes while building real defenses.</p>"
+          "h": "Turn surplus goods into a specific upgrade",
+          "body": "<p>Open History and read the wealth breakdown in Statistics. Standard raids scale in part with wealth and colonists. The storyteller counts half the building value alongside items and creatures. A warehouse full of goods can add pressure even when the shooting line looks unchanged.</p><p>Choose a shopping list before the next trade. Check visiting traders for components and sell surplus items they accept. Trading itself is no guarantee of a smaller raid. Your goal is to have equipment you can use when the next one arrives.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Decide what the next five components should buy",
+          "body": "<p>After Flak armor research, five flak vests at a machining table cost five components, 300 steel and 150 cloth. Each protects the torso and neck, leaving the head and limbs to other gear. If the firing line is already dressed, consider a hospital bed instead. The bed also takes five components, plus 80 steel and 40 units of ordinary metallic building material, Hospital bed research and Construction 8.</p><p>Compare your actual needs. A colony treating frequent injuries can use the bed’s medical bonuses. A colony sending five unprotected defenders into gunfire should start with vests.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Research",
-            "Armor",
-            "Hospital",
-            "Power",
-            "Trade"
-          ]
+          "h": "Test a night without surplus generation",
+          "body": "<p>Suppose the grid runs 800 W short for 12 hours. Covering that gap takes 400 watt-days. One full battery holds 600 watt-days, leaving 200 before self-discharge. Replacing the 400 spent requires 800 watt-days of surplus at 50% charging efficiency. Check the charge at dusk again. If it keeps falling, add generation or shift optional work into daylight.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Keep a route to the patient",
+          "body": "<p>Select a second defender who can provide care if the doctor falls. Pick a covered route back to the hospital and a fallback position away from the beds. A drafted pawn can carry a casualty even if they cannot tend one. Split those jobs if the best medic is on the wrong side of the fight.</p>"
         }
       ],
       "related": [
         {
-          "label": "Research",
-          "href": "/guides"
+          "label": "Weapon Tier List",
+          "href": "/combat/weapon-tier-list/"
         },
         {
-          "label": "Armor",
-          "href": "/guides"
+          "label": "End-Game Colony Guide",
+          "href": "/guides/end-game-colony/"
         },
         {
-          "label": "Hospital",
-          "href": "/guides"
+          "label": "Triage a downed defender",
+          "href": "/medical/blood-injury-system/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "PC RimWorld, ordinary building materials and standard wealth-based raids. Example assumes no aborted crafts and a constant overnight deficit.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – wealth and threat scaling",
+          "url": "https://rimworldwiki.com/wiki/Raid_points"
+        },
+        {
+          "label": "RimWorld Wiki – buying from visiting traders",
+          "url": "https://rimworldwiki.com/wiki/Trade"
+        },
+        {
+          "label": "RimWorld Wiki – sources of components",
+          "url": "https://rimworldwiki.com/wiki/Component"
+        },
+        {
+          "label": "RimWorld Wiki – recipe and body coverage",
+          "url": "https://rimworldwiki.com/wiki/Flak_vest"
+        },
+        {
+          "label": "RimWorld Wiki – materials and medical effects",
+          "url": "https://rimworldwiki.com/wiki/Hospital_bed"
+        },
+        {
+          "label": "RimWorld Wiki – battery capacity and losses",
+          "url": "https://rimworldwiki.com/wiki/Power"
+        },
+        {
+          "label": "RimWorld Wiki – carrying and tending",
+          "url": "https://rimworldwiki.com/wiki/Drafting"
+        },
+        {
+          "label": "RimWorld Wiki – covered retreat",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        }
       ]
     },
     {
       "category": "guides",
       "id": "end-game-colony",
       "title": "End-Game Colony Guide",
-      "summary": "End-game colonies survive by redundancy, specialists and raid-specific answers.",
+      "summary": "If you want the base-game ship ending, treat the reactor switch as a commitment to 15 days of attacks. Delay activation until you can repair one defensive position while fighting from another.",
       "facts": [
-        "Spacer tech",
-        "Marine armor",
-        "Mechs",
-        "Ship launch",
-        "DLC threats"
+        "The reactor can start before the ship is complete.",
+        "Reserve one ship casket per traveler.",
+        "Check Show launch report before loading the crew."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>End-game colonies survive by redundancy, specialists and raid-specific answers.</p>"
+          "h": "Protect the materials that finish the ship",
+          "body": "<p>For a home-built ship, secure a persona core for the ship computer core and complete Machine persuasion. The computer also requires four advanced components. A suit of marine armor uses four more once Marine armor research and a fabrication bench are available. With just four on hand, reserve them for the computer unless the colony needs the suit to survive the launch sequence. The helmet is separate.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Make two teams for the reactor window",
+          "body": "<p>Select the reactor only when your stores and defenses are ready. Activation takes 15 days even if the other parts are already complete. Keep packaged survival meals indoors as a reserve because they do not rot but can deteriorate outside. Put medicine within reach of a backup caregiver and let builders repair damage while another group holds cover. Preserve opportunities to sleep and recover between fights.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Spacer tech",
-            "Marine armor",
-            "Mechs",
-            "Ship launch",
-            "DLC threats"
-          ]
+          "h": "Prepare for both people and machines",
+          "body": "<p>Against human shooters, keep a second covered position in case the first is lost. Against mechanoids, use EMP grenades to make an opening and have conventional weapons ready to exploit it. EMP stuns susceptible machines without dealing physical damage. Mechanoids temporarily adapt, and friendly turrets caught nearby can also go offline.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Check the ship before boarding",
+          "body": "<p>Connect three engines, the reactor, the computer core, the sensor cluster, a structural beam and the ship cryptosleep caskets. Each casket needs a beam connection. Select a part and run <strong>Show launch report</strong> to find missing connections.</p><p>The game requires at least one occupied ship casket. For six colonists and a pet, plan seven. Animals must be downed to be carried into a casket. Check the passenger list carefully. Colonists left behind can continue the colony after launch.</p>"
         }
       ],
       "related": [
         {
-          "label": "Spacer tech",
-          "href": "/guides"
+          "label": "Mid-Game Survival Guide",
+          "href": "/guides/mid-game-survival/"
         },
         {
-          "label": "Marine armor",
-          "href": "/guides"
+          "label": "Turrets",
+          "href": "/combat/turrets/"
         },
         {
-          "label": "Mechs",
-          "href": "/guides"
+          "label": "Plan medical support",
+          "href": "/medical/surgery/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded PC RimWorld, home-built ship ending. DLC-specific endings have different requirements.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – connected parts and passengers",
+          "url": "https://rimworldwiki.com/wiki/Ship"
+        },
+        {
+          "label": "RimWorld Wiki – activation and timing",
+          "url": "https://rimworldwiki.com/wiki/Ship_reactor"
+        },
+        {
+          "label": "RimWorld Wiki – navigation component",
+          "url": "https://rimworldwiki.com/wiki/Ship_computer_core"
+        },
+        {
+          "label": "RimWorld Wiki – competing equipment cost",
+          "url": "https://rimworldwiki.com/wiki/Marine_armor"
+        },
+        {
+          "label": "RimWorld Wiki – shelf life and deterioration",
+          "url": "https://rimworldwiki.com/wiki/Packaged_survival_meal"
+        },
+        {
+          "label": "RimWorld Wiki – temporary disabling effects",
+          "url": "https://rimworldwiki.com/wiki/EMP_grenades"
+        },
+        {
+          "label": "RimWorld Wiki – fallback cover",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        },
+        {
+          "label": "RimWorld Wiki – survivors after launch",
+          "url": "https://rimworldwiki.com/wiki/Endings"
+        }
       ]
     },
     {
       "category": "guides",
       "id": "randy-random-survival",
       "title": "How to Survive Randy Random",
-      "summary": "Randy survival means preparing for event clusters without assuming fairness.",
+      "summary": "After a Randy raid, leave enough people awake and equipped to handle a second emergency. A quiet week and two attacks close together both fit his timing.",
       "facts": [
-        "Stockpiles",
-        "Medical backup",
-        "Defense redundancy",
-        "Fire safety",
-        "Bad timing"
+        "Randy has no regular on/off cycle.",
+        "Quest incidents can run separately.",
+        "Check the backup medic before sending a caravan."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Randy survival means preparing for event clusters without assuming fairness.</p>"
+          "h": "Read the size of a raid without trusting the calendar",
+          "body": "<p>For ordinary raids, Randy can multiply the underlying points by 0.5 to 1.5. A hypothetical 800-point raid can become 400 to 1,200 points before other relevant adjustments. That is a budget for the attack, not a raider count. Quest threats use separate rules. A small first wave gives you little information about the next one.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Spend the first quiet hours on a second response",
+          "body": "<p>Before hauling captured gear, check bleeding colonists and choose a second covered firing position. If the doctor goes down, draft a nearby colonist to carry them. A responder capable of Caring can tend in the field, with carried medicine or without it. Make sure someone can do that job before committing your other capable colonists to a trip.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Stockpiles",
-            "Medical backup",
-            "Defense redundancy",
-            "Fire safety",
-            "Bad timing"
-          ]
+          "h": "Prepare for a fire during recovery",
+          "body": "<p>Put some packaged survival meals indoors away from the kitchen. They do not rot, but can deteriorate outdoors. Use stone walls where a fire could reach both stashes. Check the Home area around each store and confirm that a capable firefighter can enter both under their allowed area.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Decide whether to take a timed quest",
+          "body": "<p>Imagine your best shooter is resting, the first firing position is damaged and a quest offers another fight. If you cannot name the defender, the medic and the position you will use for that fight, let the offer go. Randy’s ordinary events can overlap the job you chose to accept.</p>"
         }
       ],
       "related": [
         {
-          "label": "Stockpiles",
-          "href": "/guides"
+          "label": "Mid-Game Survival Guide",
+          "href": "/guides/mid-game-survival/"
         },
         {
-          "label": "Medical backup",
-          "href": "/guides"
-        },
-        {
-          "label": "Defense redundancy",
-          "href": "/guides"
+          "label": "Best Traits Tier List",
+          "href": "/guides/best-traits-tier-list/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded PC RimWorld with Randy Random and ordinary hostile incidents enabled. Example excludes quest and scripted attacks.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – irregular incidents and clusters",
+          "url": "https://rimworldwiki.com/wiki/Randy_Random"
+        },
+        {
+          "label": "RimWorld Wiki – ordinary and quest threat budgets",
+          "url": "https://rimworldwiki.com/wiki/Raid_points"
+        },
+        {
+          "label": "RimWorld Wiki – fallback positions",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        },
+        {
+          "label": "RimWorld Wiki – field treatment and rescue",
+          "url": "https://rimworldwiki.com/wiki/Drafting"
+        },
+        {
+          "label": "RimWorld Wiki – emergency food",
+          "url": "https://rimworldwiki.com/wiki/Packaged_survival_meal"
+        },
+        {
+          "label": "RimWorld Wiki – stone fire barriers",
+          "url": "https://rimworldwiki.com/wiki/Fire"
+        },
+        {
+          "label": "RimWorld Wiki – Home and allowed areas",
+          "url": "https://rimworldwiki.com/wiki/Firefighting"
+        }
       ]
     },
     {
       "category": "guides",
       "id": "best-traits-tier-list",
       "title": "Best Traits Tier List",
-      "summary": "Traits should be ranked by job value, mood impact and colony risk.",
+      "summary": "For a small starting colony, I rank Tough first for a front-line defender, Industrious for a busy workshop and Sanguine for a colonist who must stay steady under pressure. Check work restrictions before breaking a tie.",
       "facts": [
-        "Industrious",
-        "Jogger",
-        "Tough",
-        "Chemical interest",
-        "Pyromaniac"
+        "S tier for a role can be average in another job.",
+        "A speed bonus cannot unlock disabled work.",
+        "Review fire and drug risks against the rest of the crew."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Traits should be ranked by job value, mood impact and colony risk.</p>"
+          "h": "S tier when the role matches",
+          "body": "<p><strong>Tough</strong> halves the incoming damage multiplier. I give it the most weight on a defender who holds a doorway. It still leaves a reason to wear armor.</p><p><strong>Industrious</strong> adds 35% Global Work Speed. That affects tasks such as cooking, construction and making weapons. The social cost matters in a small crew. An Industrious pawn can have a poor opinion of a Lazy or Slothful coworker.</p><p><strong>Sanguine</strong> supplies a permanent +12 mood thought. It is especially appealing when one colonist must keep working through recurring setbacks.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "A tier for travel, training or a mood cushion",
+          "body": "<p><strong>Jogger</strong> adds 0.4 cells per second to Move Speed. I would take it over a workbench bonus for a hauler crossing the map, but reverse that choice for a smith with steel beside the bench. <strong>Fast learner</strong> adds 75% to Global Learning Factor, useful for a recruit who has time to grow into a second job. <strong>Optimist</strong> offers a smaller permanent mood bonus of +6.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Industrious",
-            "Jogger",
-            "Tough",
-            "Chemical interest",
-            "Pyromaniac"
-          ]
+          "h": "Conditional picks for a larger crew",
+          "body": "<p><strong>Chemical interest</strong> creates an extra need and can override ordinary recreational drug permissions. If you rely on a strict policy, review item access before recruiting. <strong>Pyromaniac</strong> ranks last for my wood-built starter base. That colonist cannot fight fires and can start fires independently of an extreme mental break.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Break a tie between two recruits",
+          "body": "<p>Suppose both candidates can cook but your only other firefighter is frequently away. One cook has Industrious and Pyromaniac. The other has Optimist and can fight fires. I would hire the second until the colony has another dependable responder. The missing job matters more here than the faster stove.</p>"
         }
       ],
       "related": [
         {
-          "label": "Industrious",
-          "href": "/guides"
+          "label": "How to Survive Randy Random",
+          "href": "/guides/randy-random-survival/"
         },
         {
-          "label": "Jogger",
-          "href": "/guides"
+          "label": "Read an individual mood problem",
+          "href": "/colonists/mood-system/"
         },
         {
-          "label": "Tough",
-          "href": "/guides"
+          "label": "Review a drug policy",
+          "href": "/medical/drug-guide/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Base-game PC RimWorld, small human colony without gene overrides. Rankings reflect suggested roles, with no universal score.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – trait effects and conflicts",
+          "url": "https://rimworldwiki.com/wiki/Traits"
+        },
+        {
+          "label": "RimWorld Wiki – jobs affected by work speed",
+          "url": "https://rimworldwiki.com/wiki/Global_Work_Speed"
+        },
+        {
+          "label": "RimWorld Wiki – damage multiplier",
+          "url": "https://rimworldwiki.com/wiki/Incoming_Damage_Multiplier"
+        },
+        {
+          "label": "RimWorld Wiki – recreation policy exceptions",
+          "url": "https://rimworldwiki.com/wiki/Drugs"
+        },
+        {
+          "label": "RimWorld Wiki – work eligibility",
+          "url": "https://rimworldwiki.com/wiki/Work"
+        }
       ]
     },
     {
       "category": "guides",
       "id": "best-weapons-tier-list",
       "title": "Best Weapons Tier List",
-      "summary": "Weapon tiers change by target, range, armor and production quality.",
+      "summary": "For guns already in your armory, measure the lane first. At 30 tiles the assault rifle can engage and the charge rifle cannot. Move the fight to 25 tiles against armor and I would swap them.",
       "facts": [
-        "Assault rifle",
-        "Charge rifle",
-        "Sniper rifle",
-        "Heavy SMG",
-        "Melee weapons"
+        "Ranked by combat assignment.",
+        "Compare weapons of the same quality.",
+        "Keep a melee option for a breached door."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Weapon tiers change by target, range, armor and production quality.</p>"
+          "h": "S tier for an outdoor firing line",
+          "body": "<p>The <strong>assault rifle</strong> reaches 30.9 tiles and fires three shots. Choose it when enemies can stop beyond the charge rifle’s 27.9-tile reach. Give a <strong>sniper rifle</strong> the specialist slot for a clear 40-tile approach. It reaches 44.9 tiles, but its slow single shots drop it below the burst weapons once the fight closes.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "S tier against armor inside 27 tiles",
+          "body": "<p>The <strong>charge rifle</strong> has 35% armor penetration versus 16% for an assault rifle. Against a hypothetical covered body part with 80% Sharp armor, that leaves effective armor of 45% versus 64% on that layer. Those values describe the armor check after a hit. Neither is the chance of hitting the target.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Assault rifle",
-            "Charge rifle",
-            "Sniper rifle",
-            "Heavy SMG",
-            "Melee weapons"
-          ]
+          "h": "A tier for corridors, S when the approach is short",
+          "body": "<p>At ten tiles, a <strong>chain shotgun</strong> can deliver three shots of 18 base damage, or 54 if all hit before armor. A <strong>heavy SMG</strong> delivers three of 12, or 36. That comparison measures one burst, not damage per second. At 18 tiles the shotgun is already out of range, while the SMG still works.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Give the doorway a separate ranking",
+          "body": "<p>For a blocker fighting an armored enemy at arm’s length, I favor a uranium mace when the enemy’s Blunt protection is weaker than its Sharp protection. A shooter engaged in melee cannot keep firing. Put the blocker in front and keep a clear firing angle for the others.</p><p>Finally compare the actual item cards. A high-quality gun can change the accuracy comparison even between two copies of the same model.</p>"
         }
       ],
       "related": [
         {
-          "label": "Assault rifle",
-          "href": "/guides"
+          "label": "Weapon Tier List",
+          "href": "/combat/weapon-tier-list/"
         },
         {
-          "label": "Charge rifle",
-          "href": "/guides"
+          "label": "Interpret armor rolls",
+          "href": "/combat/armor-guide/"
         },
         {
-          "label": "Sniper rifle",
-          "href": "/guides"
+          "label": "Place the blocker",
+          "href": "/combat/melee-combat/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Base-game RimWorld on PC, standard normal-quality weapons and clear straight lanes. Matchups assume weapons already available.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – normal-quality ranged stats",
+          "url": "https://rimworldwiki.com/wiki/Weapons"
+        },
+        {
+          "label": "RimWorld Wiki – general rifle",
+          "url": "https://rimworldwiki.com/wiki/Assault_rifle"
+        },
+        {
+          "label": "RimWorld Wiki – armor penetration and production",
+          "url": "https://rimworldwiki.com/wiki/Charge_rifle"
+        },
+        {
+          "label": "RimWorld Wiki – single-shot specialist",
+          "url": "https://rimworldwiki.com/wiki/Sniper_rifle"
+        },
+        {
+          "label": "RimWorld Wiki – corridor bursts",
+          "url": "https://rimworldwiki.com/wiki/Chain_shotgun"
+        },
+        {
+          "label": "RimWorld Wiki – short-range production option",
+          "url": "https://rimworldwiki.com/wiki/Heavy_SMG"
+        },
+        {
+          "label": "RimWorld Wiki – blunt damage option",
+          "url": "https://rimworldwiki.com/wiki/Mace"
+        },
+        {
+          "label": "RimWorld Wiki – armor penetration rules",
+          "url": "https://rimworldwiki.com/wiki/Damage"
+        },
+        {
+          "label": "RimWorld Wiki – adjacent fighting",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        },
+        {
+          "label": "RimWorld Wiki – how item quality changes weapons",
+          "url": "https://rimworldwiki.com/wiki/Quality"
+        }
       ]
     },
     {

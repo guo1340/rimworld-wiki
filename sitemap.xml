@@ -9,7 +9,7 @@
   <url><loc>https://rimworld.gamewikihub.com/base-building/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/combat/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/research/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rimworld.gamewikihub.com/power/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rimworld.gamewikihub.com/power/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/farming/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/medical/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/biomes/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -17,7 +17,7 @@
   <url><loc>https://rimworld.gamewikihub.com/storyteller-ai/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/dlc/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/mods/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rimworld.gamewikihub.com/guides/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rimworld.gamewikihub.com/guides/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/updates/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/getting-started/beginner-guide/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/getting-started/starting-scenarios/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -52,7 +52,7 @@
   <url><loc>https://rimworld.gamewikihub.com/power/power-basics/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/power/solar-power/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/power/wind-turbines/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimworld.gamewikihub.com/power/geothermal/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimworld.gamewikihub.com/power/geothermal/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/power/chemfuel/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/power/power-grid-design/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/farming/crop-guide/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -90,7 +90,7 @@
   <url><loc>https://rimworld.gamewikihub.com/mods/hospitality/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/mods/performance-fish/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/mods/best-mods/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rimworld.gamewikihub.com/guides/best-starter-base-designs/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rimworld.gamewikihub.com/guides/best-starter-base-designs/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/guides/best-defensive-layouts/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/guides/wealth-control-guide/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rimworld.gamewikihub.com/guides/advanced-killbox-designs/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>

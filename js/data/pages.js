@@ -2691,74 +2691,72 @@
     {
       "category": "power",
       "id": "geothermal",
-      "title": "Geothermal",
-      "summary": "Geothermal is stable power with placement and defense problems.",
+      "title": "Geothermal Power from Geyser to Grid",
+      "summary": "Choose a steam geyser your builders can reach safely. A working generator supplies 3,600 W day and night, but you still need a connected grid, repair access and a way for heat to escape.",
       "facts": [
-        "Steam geysers",
-        "Defensive placement",
-        "Long conduits",
-        "Walls",
-        "Grid value"
+        "Research Geothermal power.",
+        "Assign a builder with Construction 8 or higher.",
+        "Reserve 340 steel and 8 components before wiring."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Geothermal is stable power with placement and defense problems.</p>"
+          "h": "Compare two geysers before you build",
+          "body": "<p>Check the <strong>6 × 6</strong> generator footprint over each steam geyser. It needs terrain that supports heavy structures. Changing weather does not vary the 3,600 W output. A solar flare can still shut the grid down. Look at the route a repairer would have to walk during a raid, then count the new conduit tiles back to your grid.</p><p>Suppose the exposed site needs 12 hidden conduits and a site inside the perimeter needs 28. Each hidden conduit costs 2 steel. Including the generator, the first site needs 340 + 24 = <strong>364 steel</strong> and the second needs 340 + 56 = <strong>396 steel</strong>. Both require 8 components. Those totals exclude walls, doors and any other construction.</p><p>I’d spend the extra 32 steel for the protected route if it keeps a repairer out of the line of fire. If both paths are equally safe, take the shorter run. Hidden conduit takes longer to build than ordinary cable, but raiders cannot target it and it won’t short circuit.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Build a yard that can vent heat",
+          "body": "<p>Mark the yard with <strong>Remove roof area</strong> before closing the walls so builders leave the sky open. A generator still lets the geyser heat the space. In some climates, roofing a tight enclosure can make the generator itself catch fire.</p><p>Try an 8 × 8 interior inside stone walls. Centering the 6 × 6 machine leaves a one-tile walkway on each side. Put a door toward the colony so a builder can get inside for breakdowns or fires. Walls discourage ordinary attacks, but breachers and sappers can still cut through them.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Steam geysers",
-            "Defensive placement",
-            "Long conduits",
-            "Walls",
-            "Grid value"
-          ]
+          "h": "Will another freezer overload the grid?",
+          "body": "<p>Assume this generator is the only supply and everything else on the grid draws 3,250 W. You have 350 W left. An active cooler draws 200 W, so one leaves <strong>150 W spare</strong>. Two cooling at the same time need 400 W, putting you <strong>50 W short</strong>.</p><p>A charged battery can cover a temporary shortfall. If the deficit persists, stored energy runs down. Check demand while both coolers are working before relying on them to protect the harvest.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Trace a blackout from the appliance",
+          "body": "<ol><li><strong>One appliance is off.</strong> Check its connection. Most appliances can reach a power line up to six tiles away. A connection line alone does not guarantee enough generation.</li><li><strong>A whole branch is off.</strong> Follow the conduits back to the generator. Neighboring conduit tiles must touch. Look for a missing segment or an open switch separating two grids.</li><li><strong>Everything is off.</strong> Check for a solar flare before rebuilding. A flare stops electrical equipment even with charged batteries. Otherwise inspect the generator for a breakdown, then compare working supply with demand.</li></ol>"
         }
       ],
       "related": [
         {
-          "label": "Steam geysers",
-          "href": "/power"
+          "href": "/power/power-grid-design/",
+          "label": "Check battery runtime during a deficit"
         },
         {
-          "label": "Defensive placement",
-          "href": "/power"
-        },
-        {
-          "label": "Long conduits",
-          "href": "/power"
+          "href": "/guides/efficient-freezer-setups/",
+          "label": "Check a powered freezer that stays warm"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game. The two conduit routes and the starting grid load are examples.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – site, cost, output, heat and defense",
+          "url": "https://rimworldwiki.com/wiki/Geothermal_generator"
+        },
+        {
+          "label": "RimWorld Wiki – steel cost, connections and protection",
+          "url": "https://rimworldwiki.com/wiki/Hidden_conduit"
+        },
+        {
+          "label": "RimWorld Wiki – automatic roofing and removal areas",
+          "url": "https://rimworldwiki.com/wiki/Roof"
+        },
+        {
+          "label": "RimWorld Wiki – grid connections, switches and stored energy",
+          "url": "https://rimworldwiki.com/wiki/Power"
+        },
+        {
+          "label": "RimWorld Wiki – active cooling load",
+          "url": "https://rimworldwiki.com/wiki/Cooler"
+        },
+        {
+          "label": "RimWorld Wiki – electrical shutdowns during solar flares",
+          "url": "https://rimworldwiki.com/wiki/Events#Solar_flare"
+        }
       ]
     },
     {
@@ -5581,73 +5579,87 @@
       "category": "guides",
       "id": "best-starter-base-designs",
       "title": "Best Starter Base Designs",
-      "summary": "Starter bases should be small, fire-safe and easy to defend.",
+      "summary": "Start with one roofed barracks beside the fields. Add an attached kitchen for short walks, or leave a firebreak and build a separate food store if the colony is mostly wood.",
       "facts": [
-        "Core rooms",
-        "Freezer",
-        "Barracks",
-        "Storage",
-        "Defense line"
+        "Keep the beds off the hauling route.",
+        "Reserve an outside wall for cooler exhaust.",
+        "Leave two clear tiles across a firebreak."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Starter bases should be small, fire-safe and easy to defend.</p>"
+          "h": "Lay out the first night’s shelter",
+          "body": "<p>On a wooded temperate map, pick a spot beside plantable ground with room to build on two sides. Try a <strong>9 × 9 interior</strong> with three beds against the west wall, supplies along the east wall and a door facing the fields to the south. Keep a clear path down the middle. Wood gets everyone under cover quickly, but a fire in this room threatens the beds and supplies together.</p><p>Make an indoor stockpile for items that deteriorate outside. Check that the roof is complete. Reserve the ground just north of the shelter for future bedrooms and the east side of the building free for food storage. Rotate the plan if your fields lie elsewhere.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>RimWorld turns small planning gaps into colony stories. This topic matters because it affects survival, work speed, raid readiness, mood stability or long-term colony growth.</p>"
+          "h": "Choose where to put the second building",
+          "body": "<p><strong>Attached rooms for a short food run.</strong> Share the east wall with a food store and give the store its own south door from the fields. Put the kitchen just north of the store with an internal door between them. Now the harvest can go straight indoors and the cook can collect ingredients without crossing the barracks. Leave the outer east wall clear for a cooler. Replace the shared wooden wall with stone when you have blocks.</p><p><strong>Detached food store for a fire gap.</strong> If the harvest and the beds would otherwise share a long wooden wall, move the whole kitchen and store two tiles farther east. Pave the strip between buildings with concrete or stone and keep it clear of wood piles and crops. The cook still has a short indoor route to ingredients, but anyone bringing a meal back to the barracks must cross the yard.</p><p>A clear strip two tiles wide interrupts ordinary ember spread. Check both ends for grass that lets a fire travel around it. A burning pawn can still carry flames across. Include both buildings in the Home area and check that a capable firefighter has access and firefighting enabled.</p>"
         },
         {
-          "h": "Key Systems",
-          "list": [
-            "Core rooms",
-            "Freezer",
-            "Barracks",
-            "Storage",
-            "Defense line"
-          ]
+          "h": "Follow one harvest from field to stove",
+          "body": "<ol><li>Give the food store a higher priority than the general stockpile for raw food. Check that it accepts the crop you just harvested and has space. If the haul goes to the barracks, check those settings before moving any walls.</li><li>Once power is available, enclose and roof the store. Fit the cooler with blue facing the food and red exhausting outdoors. Leave both marked tiles unobstructed.</li><li>Allow <strong>200 W</strong> for a cooler while it actively cools. Set a target below 0 °C and check that the room actually stays below freezing after the harvest. Frozen food stops spoiling. If the store stays warm, check power and exhaust first.</li></ol><p><strong>What if you landed beside a mountain?</strong> Build the shelter first if mining a room would leave supplies in the rain. Thick overhead rock can cool a hot room toward 15 °C, which is still too warm to freeze food. Heat can also cross walls and doors. A roof shelters colonists from rain only while they’re under it, so the walk to the fields still matters. Allow time for digging and plan for possible infestations before moving underground.</p>"
         },
         {
-          "h": "Strategy Tips",
-          "body": "<p>Build the smallest reliable version first, then expand once the colony can defend and maintain it. A clean system beats a large system that only works while nothing is on fire.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Expanding before food and power are stable",
-            "Ignoring pawn mood while chasing efficiency",
-            "Letting wealth outpace defenses",
-            "Building with flammable materials in critical areas",
-            "Forgetting fallback plans for unusual raids"
-          ]
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Yes, if you start with the simple version.",
-            "Does DLC change this? Some DLC systems add options or threats, so check related DLC pages.",
-            "Do mods change the advice? Major overhaul mods can change balance and priorities."
-          ]
+          "h": "Defend the door without trapping the haulers",
+          "body": "<p>For a ground attack from the fields, choose a shooting position beside the south corner with a clear view of the approach. A shooter can lean around a wall or fire over an adjacent barricade. Keep the path back to the door clear and choose another covered position on the far side of the shelter.</p><p>If an attacker closes in, fall back before they reach the shooter. A colonist engaged in melee cannot keep firing down the approach. If the attack comes from another direction, use the corner facing that threat instead of crossing open ground to reach your first position.</p>"
         }
       ],
       "related": [
         {
-          "label": "Core rooms",
-          "href": "/guides"
+          "href": "/guides/efficient-freezer-setups/",
+          "label": "Diagnose a warm freezer"
         },
         {
-          "label": "Freezer",
-          "href": "/guides"
+          "href": "/combat/combat-basics/",
+          "label": "Position defenders behind cover"
         },
         {
-          "label": "Barracks",
-          "href": "/guides"
+          "href": "/base-building/fire-safety/",
+          "label": "Plan fire protection"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded RimWorld on PC, base game. Suggested layouts for three colonists in temperate forest with timber and buildable ground.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – wooden shelter, beds and early supplies",
+          "url": "https://rimworldwiki.com/wiki/Quickstart_Guides"
+        },
+        {
+          "label": "RimWorld Wiki – temporary barracks, expansion and hauling routes",
+          "url": "https://rimworldwiki.com/wiki/Colony_Building_Guide"
+        },
+        {
+          "label": "RimWorld Wiki – storage filters and priority",
+          "url": "https://rimworldwiki.com/wiki/Stockpile_zone"
+        },
+        {
+          "label": "RimWorld Wiki – power draw, orientation and ventilation",
+          "url": "https://rimworldwiki.com/wiki/Cooler"
+        },
+        {
+          "label": "RimWorld Wiki – ember spread and firebreak materials",
+          "url": "https://rimworldwiki.com/wiki/Fire"
+        },
+        {
+          "label": "RimWorld Wiki – automatic firefighting and area limits",
+          "url": "https://rimworldwiki.com/wiki/Firefighting"
+        },
+        {
+          "label": "RimWorld Wiki – adjacent cover, firing angles and melee",
+          "url": "https://rimworldwiki.com/wiki/Combat"
+        },
+        {
+          "label": "RimWorld Wiki – shelter from rain",
+          "url": "https://rimworldwiki.com/wiki/Roof"
+        },
+        {
+          "label": "RimWorld Wiki – thick rock and room temperatures",
+          "url": "https://rimworldwiki.com/wiki/Temperature"
+        }
       ]
     },
     {

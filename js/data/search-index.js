@@ -293,10 +293,10 @@
       "tags": "Wind turbines need protected clear space more than they need optimism. Spacing Obstacles Variable output Battery support Fields Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
     },
     {
-      "title": "Geothermal",
+      "title": "Geothermal Power from Geyser to Grid",
       "sub": "Power",
       "href": "/power/geothermal",
-      "tags": "Geothermal is stable power with placement and defense problems. Steam geysers Defensive placement Long conduits Walls Grid value Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Choose a steam geyser your builders can reach safely. A working generator supplies 3,600 W day and night, but you still need a connected grid, repair access and a way for heat to escape. Research Geothermal power. Assign a builder with Construction 8 or higher. Reserve 340 steel and 8 components before wiring. Compare two geysers before you build Build a yard that can vent heat Will another freezer overload the grid? Trace a blackout from the appliance"
     },
     {
       "title": "Chemfuel",
@@ -530,7 +530,7 @@
       "title": "Best Starter Base Designs",
       "sub": "Guides",
       "href": "/guides/best-starter-base-designs",
-      "tags": "Starter bases should be small, fire-safe and easy to defend. Core rooms Freezer Barracks Storage Defense line Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "Start with one roofed barracks beside the fields. Add an attached kitchen for short walks, or leave a firebreak and build a separate food store if the colony is mostly wood. Keep the beds off the hauling route. Reserve an outside wall for cooler exhaust. Leave two clear tiles across a firebreak. Lay out the first night’s shelter Choose where to put the second building Follow one harvest from field to stove Defend the door without trapping the haulers"
     },
     {
       "title": "Best Defensive Layouts",

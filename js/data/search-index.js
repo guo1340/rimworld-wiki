@@ -278,7 +278,7 @@
       "title": "Power Basics",
       "sub": "Power",
       "href": "/power/power-basics",
-      "tags": "Power grids fail when batteries, conduits and load growth are treated casually. Batteries Conduits Short circuits Switches Redundancy Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "When a stove goes dark, check where its cable ends before you build a generator. One bad connection can strand the stove while the rest of the colony has power to spare. Reconnect Six-tile reach Stored energy Hidden conduits Reserve switch Only one appliance is dark The whole network runs short Keep the backup out of a short circuit"
     },
     {
       "title": "Solar Power",
@@ -434,7 +434,7 @@
       "title": "Mechanoid Hive",
       "sub": "Factions",
       "href": "/factions/mechanoid-hive",
-      "tags": "Mechanoids are immune to diplomacy and very interested in testing armor. Mechs Clusters No negotiation EMP Heavy weapons Quick Summary Why It Matters Key Systems Strategy Tips Common Mistakes FAQ"
+      "tags": "If a hive raid catches your haulers outside, check how the attackers arrived and which machines can reach the return path. You cannot negotiate a truce with this faction. Permanent hostility Breach raids Scythers Lancers EMP adaptation Decide whether there is time to regroup Choose a route for the last hauler Give the EMP thrower a specific job When a friendly machine joins the hive"
     },
     {
       "title": "Insects",

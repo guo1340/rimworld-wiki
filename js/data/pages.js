@@ -2403,57 +2403,61 @@
       "category": "power",
       "id": "power-basics",
       "title": "Power Basics",
-      "summary": "Power grids fail when batteries, conduits and load growth are treated casually.",
+      "summary": "When a stove goes dark, check where its cable ends before you build a generator. One bad connection can strand the stove while the rest of the colony has power to spare.",
       "facts": [
-        "Batteries",
-        "Conduits",
-        "Short circuits",
-        "Switches",
-        "Redundancy"
+        "Reconnect",
+        "Six-tile reach",
+        "Stored energy",
+        "Hidden conduits",
+        "Reserve switch"
       ],
       "sections": [
         {
-          "h": "Idle appliances can keep drawing power",
-          "body": "<p>Generators produce watts, and appliances consume them to function. Most appliances still use power when not actively used unless they are manually switched off, though some use less while on stand-by.</p><p><a href=\"https://rimworldwiki.com/wiki/Power\">Source</a></p>"
+          "h": "Only one appliance is dark",
+          "body": "<p>Suppose you built a kitchen beside a powered workshop. The stove and the workbench almost touch, but the cable stops at the bench. Appliances can draw from a line without extending it. Look for a conduit, generator or battery within six tiles of the stove. Use Reconnect to try another connection if a nearby piece of spare conduit leads nowhere.</p><p>If you need a longer line, build each segment against the next all the way back to the source. The six-tile allowance applies to the appliance connection. Leaving even a single empty tile between two straight runs breaks that route.</p>"
         },
         {
-          "h": "Unstored surplus does nothing",
-          "body": "<p>Power exists only inside a power grid and needs something to transport it. Any output that is neither used nor stored is wasted.</p><p><a href=\"https://rimworldwiki.com/wiki/Power\">Source</a></p>"
+          "h": "The whole network runs short",
+          "body": "<p>Compare demand with production while everyone is working. An idle machine can still draw power. Switch off a low-priority load and watch the balance. If that fixes the deficit, decide whether its job can wait or the colony needs another generator.</p><p>A charged battery covers a deficit automatically. It cannot recover until the grid has spare output. With one partly filled battery and a steady 200 W surplus for 12 hours, the grid offers 200 × 12 / 24 = 100 watt-days (Wd). At 50% charging efficiency, only 50 Wd goes into storage before losses. Allow room under the 600 Wd cap and budget for another 5 Wd lost per day while charged.</p>"
         },
         {
-          "h": "Power transporters only link by touch",
-          "body": "<p>Power moves through conduits, waterproof conduits, power switches, batteries, and generators or their equivalents. These transporters connect and carry power only when they are directly adjacent.</p><p><a href=\"https://rimworldwiki.com/wiki/Power\">Source</a></p>"
-        },
-        {
-          "h": "Appliances connect without carrying power",
-          "body": "<p>Appliances are distinct from power transporters. They do not transport power themselves, but they can connect to a power transport without direct adjacency.</p><p><a href=\"https://rimworldwiki.com/wiki/Power\">Source</a></p>"
-        },
-        {
-          "h": "A switch controls its connected lines",
-          "body": "<p>A power switch toggles the power of the conduit lines connected to it. That lets one switch control several appliances at once.</p><p><a href=\"https://rimworldwiki.com/wiki/Power_switch\">Source</a></p>"
-        },
-        {
-          "h": "Powered lines and wet equipment can short circuit",
-          "body": "<p>Power conduits can randomly short circuit whenever they are powered. Many power buildings or appliances can also short circuit while in rain or snow.</p><p><a href=\"https://rimworldwiki.com/wiki/Power\">Source</a></p>"
+          "h": "Keep the backup out of a short circuit",
+          "body": "<p>Roof the battery room. A hidden conduit avoids the random short that can strike ordinary powered conduit, but it cannot protect an exposed battery from rain or snow.</p><p>Try a separate branch with a switch between the main line and a second battery. Charge the reserve, open the switch and check for any path around it. A second cable that reconnects the branch would put the stored energy back at risk. An isolated reserve survives a short on the main grid, though it still loses charge over time.</p>"
         }
       ],
       "related": [
         {
-          "label": "Batteries",
-          "href": "/power"
+          "label": "Plan for an overnight outage",
+          "href": "/power/power-grid-design/"
         },
         {
-          "label": "Conduits",
-          "href": "/power"
-        },
-        {
-          "label": "Short circuits",
-          "href": "/power"
+          "label": "Budget fuel for backup generation",
+          "href": "/power/chemfuel/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "RimWorld on PC, unmodded base game. Example assumes one connected battery with room for the charge.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – Appliance draw and battery efficiency",
+          "url": "https://rimworldwiki.com/wiki/Power"
+        },
+        {
+          "label": "RimWorld Wiki – Conduit reach and short circuits",
+          "url": "https://rimworldwiki.com/wiki/Hidden_conduit"
+        },
+        {
+          "label": "RimWorld Wiki – Backup wiring and Reconnect",
+          "url": "https://rimworldwiki.com/wiki/Power_switch"
+        },
+        {
+          "label": "RimWorld Wiki – Capacity, discharge and exposure",
+          "url": "https://rimworldwiki.com/wiki/Battery"
+        }
       ]
     },
     {
@@ -4161,57 +4165,57 @@
       "category": "factions",
       "id": "mechanoid-hive",
       "title": "Mechanoid Hive",
-      "summary": "Mechanoids are immune to diplomacy and very interested in testing armor.",
+      "summary": "If a hive raid catches your haulers outside, check how the attackers arrived and which machines can reach the return path. You cannot negotiate a truce with this faction.",
       "facts": [
-        "Mechs",
-        "Clusters",
-        "No negotiation",
-        "EMP",
-        "Heavy weapons"
+        "Permanent hostility",
+        "Breach raids",
+        "Scythers",
+        "Lancers",
+        "EMP adaptation"
       ],
       "sections": [
         {
-          "h": "Treat the hive as a permanent enemy",
-          "body": "<p>A Mechanoid Hive is a permanently hostile faction composed entirely of deadly, autonomously intelligent mechanoids.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
+          "h": "Decide whether there is time to regroup",
+          "body": "<p>A breach raid or an attack emerging from water can be moving on you immediately. Pull workers away from the approach first. If an ordinary group is still staging, use that time to gather your defenders and put an EMP thrower in position.</p><p>Waiting for the weather to break is a poor escape plan. Hive machines can keep fighting through extreme temperatures and fire. Hunger and pain will not wear them down, and a solar flare will not switch them off.</p>"
         },
         {
-          "h": "Do not expect listed hazards to stop them",
-          "body": "<p>Hive mechanoids do not eat and are immune to temperature extremes, pain, fire, toxic buildup, autobong smokeleaf clouds, Emi Dynamo, solar flares, and rot stink.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
+          "h": "Choose a route for the last hauler",
+          "body": "<p>Imagine a worker returning across an open yard. A lancer covers the straight path while a scyther is racing toward the sheltered side door. Sending the worker straight home risks a devastating single shot. Going around the corner buys cover from the lancer but could put the worker in melee range.</p><p>If the scyther will reach the door first, concentrate fire there before committing to the detour. If the doorway is already clear, get the worker behind the wall and shift attention to the lancer. The order depends on which machine threatens the crossing.</p>"
         },
         {
-          "h": "Read mech forces by unit role",
-          "body": "<p>Mechanoid forces are specialized by unit type, with units performing their own roles.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
+          "h": "Give the EMP thrower a specific job",
+          "body": "<p>Save an EMP grenade for the machine that could cut off the retreat. Have other shooters ready to hit it during the stun. The grenade itself deals no physical damage, and a stunned mech adapts for a time. Throwing the next grenade immediately at the same target wastes the opening. Check for friendly turrets in the blast area as they can be disabled too.</p>"
         },
         {
-          "h": "Judge smaller mech raids as higher individual threats",
-          "body": "<p>Mech raids generally bring fewer total enemies than human raids, but each mechanoid is generally more dangerous than an individual human raider.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
-        },
-        {
-          "h": "Differentiate immediate mech raids from staged ones",
-          "body": "<p>The hive can attack with standard raids, breach raids, and water emerge raids. Breach and water emerge are immediate attacks, while other Mech Hive raids stage before attacking.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
-        },
-        {
-          "h": "Do not treat hostile mechs as tamable or convertible",
-          "body": "<p>Mechanitors can create allied mechanoids, but hostile ones cannot be tamed or converted. Friendly mechs left uncontrolled for too long may turn feral, join a mech hive, and cannot be re-converted.</p><p><a href=\"https://rimworldwiki.com/wiki/Mechanoid_hive\">Source</a></p>"
+          "h": "When a friendly machine joins the hive",
+          "body": "<p>With Biotech, a mechanitor can make allied mechs. A mech left uncontrolled too long can turn feral and join the enemy. Restore control while that is still possible. Once it belongs to the hostile hive, you cannot tame it or convert it back.</p>"
         }
       ],
       "related": [
         {
-          "label": "Mechs",
-          "href": "/factions"
+          "label": "Prepare for mechanoid combat",
+          "href": "/combat/mechanoids/"
         },
         {
-          "label": "Clusters",
-          "href": "/factions"
-        },
-        {
-          "label": "No negotiation",
-          "href": "/factions"
+          "label": "Plan a mechanitor colony",
+          "href": "/dlc/biotech/"
         }
       ],
       "sources": [
         "communityWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "RimWorld on PC, unmodded hive raids. The friendly mech example requires Biotech and the yard scenario is a tactical illustration.",
+      "references": [
+        {
+          "label": "RimWorld Wiki – Hive hostility, raid patterns and unit roles",
+          "url": "https://rimworldwiki.com/wiki/Mechanoid_hive"
+        },
+        {
+          "label": "RimWorld Wiki – Stun, adaptation and friendly equipment",
+          "url": "https://rimworldwiki.com/wiki/EMP_grenades"
+        }
       ]
     },
     {

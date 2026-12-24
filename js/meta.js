@@ -41,8 +41,8 @@
     let keywords = ['RimWorld wiki', 'RimWorld guide'];
     let ogType = 'website';
     if (info.kind === 'category') {
-      title = info.category.title + ' | ' + S.titleSuffix;
-      description = info.category.id === 'base-building' ? info.category.summary : clip(info.category.summary + ' Practical RimWorld guides with strategy tips, mistakes, FAQ and related links.');
+      title = (info.category.guideTitle || info.category.title) + ' | ' + S.titleSuffix;
+      description = (info.category.guideTitle || info.category.id === 'base-building') ? info.category.summary : clip(info.category.summary + ' Practical RimWorld guides with strategy tips, mistakes, FAQ and related links.');
       keywords = ['RimWorld ' + info.category.title.toLowerCase(), 'RimWorld wiki', 'RimWorld guide'];
     } else if (info.kind === 'detail') {
       title = info.page.title + ' | ' + S.titleSuffix;

@@ -3,6 +3,177 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "fieldGuides": {
+    "combat": {
+      "lastUpdated": "2026-12-24",
+      "scope": "RimWorld 1.7 on PC · Base game without mods",
+      "heading": "Three fighters at one open door",
+      "steps": [
+        [
+          "Check the approach",
+          "Suppose a group of melee raiders is coming down a one-tile corridor toward your storeroom. Pause and find the open door at the end of the corridor. Check that it is the only way into the room from that side."
+        ],
+        [
+          "Keep the threshold clear",
+          "Draft three melee fighters. On the storeroom side, put one directly behind the doorway and one on each side of that fighter, all in a row. Leave the door tile empty. A raider stepping onto it will be next to all three defenders."
+        ],
+        [
+          "Watch the side entrance",
+          "If attackers land inside the room, the doorway no longer separates the two groups. Pick a second rally point on the way out. Move the gunner first if a raider is closing in. Once an enemy engages the gunner in melee, the gunner can’t shoot."
+        ]
+      ],
+      "groups": [
+        [
+          "Adjust to the attack",
+          [
+            [
+              "combat",
+              "raid-types",
+              "Look at where the raiders arrived. A drop pod inside the base can put an attacker behind your front line."
+            ],
+            [
+              "combat",
+              "melee-combat",
+              "If only one fighter reaches the doorway in time, check the two empty positions before you commit to the fight."
+            ],
+            [
+              "combat",
+              "ranged-combat",
+              "Trace the shot from the gunner to the approach. A wall cuts off the shot, but a pawn next to a corner can lean out to fire."
+            ],
+            [
+              "combat",
+              "mechanoids",
+              "If a scyther is closing on a rifle user, choose who can intercept it before the two meet in melee."
+            ]
+          ]
+        ],
+        [
+          "Walk the route before the next raid",
+          [
+            [
+              "combat",
+              "combat-basics",
+              "Draft a defender and send them to the fallback tile. Check whether the route crosses the doorway you intend to hold."
+            ],
+            [
+              "combat",
+              "armor-guide",
+              "Inspect what each fighter has equipped. A flak vest covers the torso and neck but leaves the head exposed."
+            ],
+            [
+              "combat",
+              "weapon-tier-list",
+              "Stand at the firing position and check whether the weapon can reach the first exposed tile on the approach."
+            ],
+            [
+              "combat",
+              "turrets",
+              "Check the nearest corner as well as the far end. An autocannon turret has a minimum range of 8.9 tiles, so it can’t cover a target just six tiles away."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Defense_tactics",
+          "label": "Holding a narrow entrance"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Combat",
+          "label": "Drafting, sight lines and close combat"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Cover",
+          "label": "Leaning around walls"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Events",
+          "label": "Raid arrivals and drop pods"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Scyther",
+          "label": "Scyther melee attacks"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Flak_vest",
+          "label": "Flak vest coverage"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Weapons",
+          "label": "Ranged weapon reach"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Autocannon_turret",
+          "label": "Autocannon firing limits"
+        }
+      ]
+    },
+    "research": {
+      "lastUpdated": "2026-12-24",
+      "scope": "RimWorld 1.7 on PC · Base game without mods",
+      "heading": "When do two lost hours cancel the upgrade?",
+      "steps": [
+        [
+          "Start with a project both benches can run",
+          "Imagine one researcher with eight hours available indoors. Compare the same project in the same room, with no multi-analyzer and all other speed factors held equal. Count only time spent researching. Take one hour at a powered hi-tech bench as one unit of work."
+        ],
+        [
+          "Compare active hours",
+          "The simple bench runs at a factor of 0.75. Eight hours gives 8 × 0.75 = 6 units. A hi-tech bench runs at 1.00 but stops without electricity. Lose two of the eight hours to a blackout and it delivers the same six units."
+        ],
+        [
+          "Use your own shift",
+          "With just one hour lost, the hi-tech bench delivers seven units. With three lost it delivers five. For a different shift, multiply the simple bench’s active hours by 0.75. The powered bench needs to beat that many active hours to come out ahead."
+        ],
+        [
+          "Check the exception",
+          "If the selected project requires a hi-tech bench, the simple bench can’t advance it. During a long outage you could switch to an eligible project at the simple bench. The first project keeps its progress."
+        ]
+      ],
+      "groups": [
+        [
+          "Choose your next step",
+          [
+            [
+              "research",
+              "research-tree",
+              "If a project is locked, trace its prerequisites backward. Once those are complete, check the equipment requirement."
+            ],
+            [
+              "research",
+              "best-research-order",
+              "Write down the next thing the colony needs to build. If two goals compete for time, start with the one you have supplies to use."
+            ],
+            [
+              "research",
+              "research-benches",
+              "Microelectronics unlocks the hi-tech bench. If two colonists can research at once, give each a suitable bench. Both contribute to the same project."
+            ],
+            [
+              "power",
+              "power-grid-design",
+              "If the bench cuts out after sunset, record how long it spends offline while the researcher is available. Use those hours in the comparison above."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Research",
+          "label": "Project requirements, switching and speed factors"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Simple_research_bench",
+          "label": "Simple bench work rate"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Hi-tech_research_bench",
+          "label": "Microelectronics, concurrent work and electricity"
+        }
+      ]
+    }
+  },
   "pages": [
     {
       "category": "getting-started",

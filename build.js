@@ -149,7 +149,7 @@ function writeSitemap(allRoutes) {
     const loc = M.seoFor(r).canonical;
     const info = M.routeInfo(r);
     const dates = info.kind === 'category'
-      ? D.pages.filter(p => p.category === info.category.id).map(p => p.lastUpdated)
+      ? D.pages.filter(p => p.category === info.category.id).map(p => p.lastUpdated).concat(D.fieldGuides[info.category.id]?.lastUpdated)
       : [info.page?.lastUpdated, r === '/' ? D.site.homeUpdated : null];
     const modified = [D.site.lastUpdated, ...dates.filter(Boolean)].sort().pop();
     const depth = r.split('/').filter(Boolean).length;

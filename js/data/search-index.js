@@ -26,13 +26,13 @@
       "title": "Combat",
       "sub": "Category",
       "href": "/combat",
-      "tags": "Cover, melee, ranged combat, raids, mechanoids, armor, weapons and turrets."
+      "tags": "Set up a three-person doorway defense in RimWorld, adjust to a drop inside the base and check firing positions, armor and turret range before the next raid."
     },
     {
       "title": "Research",
       "sub": "Category",
       "href": "/research",
-      "tags": "Research tree, best research order, benches, multi-analyzers and tech progression."
+      "tags": "Compare simple and hi-tech research benches during power cuts, check project requirements and decide what to research next in RimWorld."
     },
     {
       "title": "Power",

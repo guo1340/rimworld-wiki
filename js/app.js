@@ -237,10 +237,36 @@
         </section>`).join('\n      ')}
       ${adSlot('in-article')}`;
   }
+  function renderFieldGuide(c, guide) {
+    main.innerHTML = `${adSlot('banner')}
+      <section class="category-command">
+        <span class="kicker">${esc(guide.scope)}</span>
+        <h1>${esc(c.guideTitle)}</h1>
+        <p>${esc(c.summary)}</p>
+      </section>
+      <section class="building-group">
+        <h2 class="panel-title">${esc(guide.heading)}</h2>
+        <div class="colony-section">
+          ${guide.steps.map(([label, detail]) => `<p><strong>${esc(label)}.</strong> ${esc(detail)}</p>`).join('\n          ')}
+        </div>
+      </section>
+      ${guide.groups.map(([heading, cards]) => `<section class="building-group">
+          <h2 class="panel-title">${esc(heading)}</h2>
+          <div class="blueprint-grid">
+            ${cards.map(([categoryId, id, advice]) => {
+              const p = page(categoryId, id);
+              return `<a class="blueprint-card" href="${esc(routeHref(categoryId, id))}"><h3>${esc(p.title)}</h3><p>${esc(advice)}</p><small>Open guide &rarr;</small></a>`;
+            }).join('')}
+          </div>
+        </section>`).join('\n      ')}
+      ${sourceNotes(guide)}
+      ${adSlot('in-article')}`;
+  }
   function renderCategory(id) {
     const c = category(id);
     if (!c) return render404(id);
     if (id === 'base-building') return renderBuildingPlans(c);
+    if (D.fieldGuides?.[id]) return renderFieldGuide(c, D.fieldGuides[id]);
     main.innerHTML = `${adSlot('banner')}<section class="category-command"><span class="kicker">Architect tab</span><h1>${esc(c.title)}</h1><p>${esc(c.summary)}</p></section><section class="blueprint-grid wide">${pagesIn(id).map((p, i) => `<a class="blueprint-card" href="${esc(routeHref(p.category, p.id))}"><span class="room-code">${esc(c.title.slice(0, 2).toUpperCase())}-${String(i + 1).padStart(2, '0')}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><small>${esc(p.facts.slice(0, 2).join(' / '))}</small></a>`).join('')}</section>${adSlot('in-article')}`;
   }
   function renderDetail(cat, id) {

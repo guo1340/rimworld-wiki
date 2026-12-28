@@ -132,8 +132,21 @@
   ],
   "infoPages": {
     "about": {
-      "title": "About RimWorld Wiki",
-      "body": "<p><strong>RimWorld Wiki</strong> is an unofficial fan-made GameWikiHub archive for practical colony survival guidance: colonists, raids, base design, research, farming, medical systems, DLC, mods and advanced strategy.</p><p>The site is built as a fast static knowledge base with consistent article templates, searchable content, SEO metadata and non-invasive ad placements.</p><h3>Editorial approach</h3><p>Articles are written like advice from a veteran colony player: direct, tactical and focused on preventing avoidable disasters.</p><h3>Unofficial notice</h3><p>This site is not affiliated with, endorsed by, or sponsored by Ludeon Studios.</p>"
+      "title": "About this colony guide",
+      "description": "How GameWikiHub checks RimWorld advice, how to reproduce a winter food estimate and what to send when you spot an error.",
+      "lastUpdated": "2026-12-28",
+      "scope": "GameWikiHub editorial process and calculator example",
+      "references": [
+        {
+          "label": "Ludeon Studios on RimWorld and its expansions",
+          "url": "https://rimworldgame.com/"
+        },
+        {
+          "label": "Ludeon terms for fan content and trademarks",
+          "url": "https://rimworldgame.com/eula/"
+        }
+      ],
+      "body": "<p>GameWikiHub publishes this independent fan guide for RimWorld players. We cover colony planning, food, power, combat, expansions and mods.</p><h3>How we check advice</h3><p>We compare game rules with developer notes and community references. AI tools help draft text and flag claims for review. Check the stated version, active expansions and mods before applying advice to a save.</p><h3>Check a food estimate</h3><p>In the <a href=\"/farming/winter-food-calculator/\">winter food calculator</a>, try three people eating two meals each per day. Set four days to harvest and one extra day in reserve. Enter 24 ready meals and zero raw ingredients.</p><p>Those meals cover the four days until harvest. The reserve adds another six meals, bringing the target to 30. Change the reserve to zero and the shortfall disappears. The eating rate here is a planning assumption.</p><h3>Report a correction</h3><p>Use the email address on the <a href=\"/contact/\">contact page</a>. Include the guide link, your game version and relevant mods. For a calculator issue, include the inputs, expected result and displayed result so we can repeat the check.</p><h3>Unofficial notice</h3><p>Some material here uses trademarks or copyrighted work belonging to Ludeon Studios Inc., which reserves all rights. This independent guide has no official status, sponsorship or endorsement from Ludeon.</p>"
     },
     "privacy-policy": {
       "title": "Privacy Policy",

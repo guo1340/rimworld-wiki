@@ -599,10 +599,10 @@
       "tags": "Use a copy of your colony to distinguish a yellow version warning, a graphics issue and a reproducible mod conflict. 1.7 1.6 fallback Vulkan Mod order"
     },
     {
-      "title": "About RimWorld Wiki",
+      "title": "About this colony guide",
       "sub": "Site Info",
       "href": "/about",
-      "tags": "  RimWorld Wiki  is an unofficial fan-made GameWikiHub archive for practical colony survival guidance: colonists, raids, base design, research, farming, medical systems, DLC, mods and advanced strategy.  The site is built as a fast static knowledge base with consistent article templates, searchable content, SEO metadata and non-invasive ad placements.  Editorial approach  Articles are written like advice from a veteran colony player: direct, tactical and focused on preventing avoidable disasters.  Unofficial notice  This site is not affiliated with, endorsed by, or sponsored by Ludeon Studios. "
+      "tags": "RimWorld Wiki  GameWikiHub publishes this independent fan guide for RimWorld players. We cover colony planning, food, power, combat, expansions and mods.  How we check advice  We compare game rules with developer notes and community references. AI tools help draft text and flag claims for review. Check the stated version, active expansions and mods before applying advice to a save.  Check a food estimate  In the  winter food calculator , try three people eating two meals each per day. Set four days to harvest and one extra day in reserve. Enter 24 ready meals and zero raw ingredients.  Those meals cover the four days until harvest. The reserve adds another six meals, bringing the target to 30. Change the reserve to zero and the shortfall disappears. The eating rate here is a planning assumption.  Report a correction  Use the email address on the  contact page . Include the guide link, your game version and relevant mods. For a calculator issue, include the inputs, expected result and displayed result so we can repeat the check.  Unofficial notice  Some material here uses trademarks or copyrighted work belonging to Ludeon Studios Inc., which reserves all rights. This independent guide has no official status, sponsorship or endorsement from Ludeon. "
     },
     {
       "title": "Privacy Policy",

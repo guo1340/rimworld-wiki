@@ -8,7 +8,7 @@
       "title": "Getting Started",
       "sub": "Category",
       "href": "/getting-started",
-      "tags": "Beginner guide, scenarios, first week survival, wealth management and common mistakes."
+      "tags": "If the last supplies from your Crashlanded pods are still outdoors, check the storage space before assigning another hauler. One shelf can fill sooner than you expect."
     },
     {
       "title": "Colonists",
@@ -50,7 +50,7 @@
       "title": "Medical",
       "sub": "Category",
       "href": "/medical",
-      "tags": "Disease, surgery, prosthetics, drugs, bleeding, pain, consciousness and hospitals."
+      "tags": "If a doctor walks past industrial medicine to pick up herbs, open Assign and check the patient’s medical care setting. Then check what the doctor can reach."
     },
     {
       "title": "Biomes",
@@ -86,7 +86,7 @@
       "title": "Guides",
       "sub": "Category",
       "href": "/guides",
-      "tags": "Starter bases, killboxes, freezers, wealth, weapons, traits, mods, DLC and Randy survival."
+      "tags": "If your freezer fails on hot afternoons, check the power draw when every cooler is running. Another cooler can push a working grid over its limit."
     },
     {
       "title": "Updates",

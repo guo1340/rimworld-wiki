@@ -4,6 +4,346 @@
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
   "fieldGuides": {
+    "getting-started": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Standard Crashlanded start",
+      "heading": "Can one shelf hold the food and medicine?",
+      "steps": [
+        [
+          "Count stacks first",
+          "Take the standard Crashlanded start with three survivors. Before anyone eats or uses medicine, set aside space for 50 packaged survival meals and 30 units of industrial medicine. Count any extra supplies you find separately."
+        ],
+        [
+          "Check the fit",
+          "Packaged meals stack to 10, so you need five stacks. Medicine stacks to 25. The remaining five units start a second stack. Even if you combine everything neatly, that makes seven stacks for a regular shelf that holds six."
+        ],
+        [
+          "Make room without another shelf",
+          "If you already have a shelf, reserve it for the meals. Mark a small stockpile for medicine on a dry floor inside your roofed shelter. Leave room for both medicine stacks. Without a shelf, give both supplies indoor storage. Packaged meals can still deteriorate outdoors."
+        ],
+        [
+          "Find the hold-up",
+          "Use Allow on any forbidden supplies. Check the destination’s Storage tab for the item type, look for empty space and check that somebody can Haul. If another pile keeps getting the goods, compare the two storage priorities."
+        ]
+      ],
+      "groups": [
+        [
+          "Before nightfall",
+          [
+            [
+              "getting-started",
+              "starting-scenarios",
+              "Compare the starting people and equipment if your supplies look different from this example."
+            ],
+            [
+              "getting-started",
+              "beginner-guide",
+              "Set out the sleeping area and storage floor together before spending wood on furniture."
+            ],
+            [
+              "getting-started",
+              "first-week-survival",
+              "Recount the meals after the first night and pick a date for the first harvest."
+            ]
+          ]
+        ],
+        [
+          "Once the supplies are indoors",
+          [
+            [
+              "getting-started",
+              "beginner-mistakes",
+              "If a cook ignores nearby food, look at the stove bill and which ingredients are in reach."
+            ],
+            [
+              "getting-started",
+              "wealth-management",
+              "Open History and check Statistics before selling supplies to reduce raid pressure. Wealth is only one input."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Scenario",
+          "label": "Default Crashlanded crew and supplies"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Packaged_survival_meal",
+          "label": "Meal count and stack limit"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Medicine",
+          "label": "Industrial medicine stack limit"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Shelf",
+          "label": "Regular shelf capacity and storage settings"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Deterioration",
+          "label": "Exposure and item damage"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Stockpile_zone",
+          "label": "Storage filters, priorities and hauling"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Quickstart_Guides",
+          "label": "Allow orders and early shelter"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Bill",
+          "label": "Ingredient radius"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Wealth",
+          "label": "History and Statistics"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Raid_points",
+          "label": "Factors that shape raids"
+        }
+      ]
+    },
+    "guides": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Base game power and ship ending",
+      "heading": "Should you add a fourth cooler?",
+      "steps": [
+        [
+          "Start with the peak",
+          "Suppose a fueled wood-fired generator supplies 1,000 W. The only loads are a 350 W electric stove and three coolers. There’s no battery. With all three cooling at 200 W each, the kitchen and freezer draw 950 W together. That leaves 50 W."
+        ],
+        [
+          "Check the tempting upgrade",
+          "A fourth cooler draws only 20 W in low power mode. With the other three still cooling, the total looks fine at 970 W. As soon as all four need to cool, demand reaches 1,150 W. The generator falls 150 W short."
+        ],
+        [
+          "Choose the next job",
+          "I’d check the exhaust tiles and watch how often the door opens before adding another unit. If four coolers really are needed, add enough generation for that extra load or plan which appliance to switch off. Include lights and other rooms in your own count."
+        ],
+        [
+          "Check the tradeoff",
+          "Switching off the stove would leave four active coolers drawing 800 W and 200 W to spare. That only buys time if someone can feed the colony without that stove. A charged battery can cover a temporary deficit, but it needs surplus power to recharge."
+        ]
+      ],
+      "groups": [
+        [
+          "Keep the base running",
+          [
+            [
+              "guides",
+              "efficient-freezer-setups",
+              "Check the temperature of the food and the cooler’s exhaust before blaming a shortage of power."
+            ],
+            [
+              "guides",
+              "best-starter-base-designs",
+              "Follow a cook from the storeroom to the stove. Decide where a door would save a trip."
+            ],
+            [
+              "guides",
+              "wealth-control-guide",
+              "Compare spending on a structure with keeping the same value in storage. Buildings count at half value for storyteller wealth."
+            ],
+            [
+              "guides",
+              "mid-game-survival",
+              "Try taking one room out of service. Can your colony still cook, treat a casualty and guard the entrance?"
+            ]
+          ]
+        ],
+        [
+          "Prepare for a fight",
+          [
+            [
+              "guides",
+              "best-defensive-layouts",
+              "Trace a second route back to shelter if enemies break through a side wall."
+            ],
+            [
+              "guides",
+              "advanced-killbox-designs",
+              "Mark the first tile an attacker can be seen and check which weapons can reach it."
+            ],
+            [
+              "guides",
+              "best-weapons-tier-list",
+              "Compare the range of the guns you own with the distance you expect to fight at."
+            ],
+            [
+              "guides",
+              "best-traits-tier-list",
+              "Decide whether you want a defender who takes less damage or a faster worker before comparing Tough with Industrious."
+            ]
+          ]
+        ],
+        [
+          "Plan around the next threat",
+          [
+            [
+              "guides",
+              "randy-random-survival",
+              "Leave a backup team ready if another incident arrives while the first group is recovering."
+            ],
+            [
+              "guides",
+              "end-game-colony",
+              "Before starting the ship reactor, plan how to keep the base working through 15 days of raids."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Wood-fired_generator",
+          "label": "Fueled generator output"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Electric_stove",
+          "label": "Electric stove load"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Cooler",
+          "label": "Active and low power draw, exhaust clearance"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Battery",
+          "label": "Charging and deficits"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Stockpile_zone",
+          "label": "Hauling routes"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Wealth",
+          "label": "Building value for storyteller wealth"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Defense_tactics",
+          "label": "Breaches and defenses"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Weapons",
+          "label": "Firing distance"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Traits",
+          "label": "Tough and Industrious"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Randy_Random",
+          "label": "Incident timing"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Ship_reactor",
+          "label": "Reactor startup raids"
+        }
+      ]
+    },
+    "medical": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Base game colonist care",
+      "heading": "Why the doctor keeps using herbal medicine",
+      "steps": [
+        [
+          "Read the patient’s limit",
+          "Imagine you have both herbal and industrial medicine in the hospital. With care limited to herbal medicine or worse, the doctor cannot use the industrial stack for this patient. Allow industrial medicine or worse if you want the doctor to use it while leaving glitterworld medicine in reserve."
+        ],
+        [
+          "Check access",
+          "The doctor tries the best permitted medicine first. If that type can’t be retrieved, a lower tier can still be used. Doctor care without medicine allows tending without spending supplies. No medical care prevents treatment altogether."
+        ],
+        [
+          "Compare the two stacks",
+          "Suppose your doctor’s Medical Tend Quality stat is 80%. Herbal medicine has 60% potency, so multiplying those two factors gives 48%. Industrial medicine has 100% potency, which gives 80%. That’s a difference of 32 percentage points at this step."
+        ],
+        [
+          "Read the actual result",
+          "The bed, self-tending and chance can change the result. Each medicine also has a ceiling on tend quality. Check the treatment in Health before you decide how the patient is doing. If you changed the care limit temporarily, revisit it after the emergency."
+        ]
+      ],
+      "groups": [
+        [
+          "When a patient needs attention",
+          [
+            [
+              "medical",
+              "blood-injury-system",
+              "Check whole-body blood loss and the tooltip for a bleeding colonist before sending someone across the map for supplies."
+            ],
+            [
+              "medical",
+              "disease-guide",
+              "For flu, compare immunity with severity more than once to see whether the gap is growing."
+            ]
+          ]
+        ],
+        [
+          "When planning treatment",
+          [
+            [
+              "medical",
+              "surgery",
+              "Check the surgeon’s condition, the bed and the medicine before starting an operation. The tending example above doesn’t predict surgery success."
+            ],
+            [
+              "medical",
+              "prosthetics",
+              "Check which leg needs replacing and how well the other leg works before assigning an implant."
+            ],
+            [
+              "medical",
+              "drug-guide",
+              "If a colonist takes a drug outside the schedule, check the recreation and addiction permissions in their drug policy."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Assign",
+          "label": "Medical care limits, fallback and drug permissions"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Doctoring",
+          "label": "Care without medicine, no care and self-tending"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Herbal_medicine",
+          "label": "Herbal potency and ceiling"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Medicine",
+          "label": "Industrial potency and ceiling"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Medical_Tend_Quality",
+          "label": "Doctor stat, potency and other treatment factors"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Health",
+          "label": "Patient overview and self-tending"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Injury",
+          "label": "Blood loss tooltip"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Disease",
+          "label": "Severity and immunity"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Medical_Surgery_Success_Chance",
+          "label": "Surgeon, bed and operation factors"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Moving",
+          "label": "Effects of both legs on movement"
+        }
+      ]
+    },
     "biomes": {
       "lastUpdated": "2026-12-30",
       "scope": "RimWorld 1.7 on PC · Base game biomes",

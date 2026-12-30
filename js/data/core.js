@@ -41,7 +41,8 @@
       "id": "getting-started",
       "title": "Getting Started",
       "icon": "rocket",
-      "summary": "Beginner guide, scenarios, first week survival, wealth management and common mistakes."
+      "guideTitle": "Getting started in RimWorld",
+      "summary": "If the last supplies from your Crashlanded pods are still outdoors, check the storage space before assigning another hauler. One shelf can fill sooner than you expect."
     },
     {
       "id": "colonists",
@@ -87,7 +88,8 @@
       "id": "medical",
       "title": "Medical",
       "icon": "medkit",
-      "summary": "Disease, surgery, prosthetics, drugs, bleeding, pain, consciousness and hospitals."
+      "guideTitle": "RimWorld medical care settings",
+      "summary": "If a doctor walks past industrial medicine to pick up herbs, open Assign and check the patient’s medical care setting. Then check what the doctor can reach."
     },
     {
       "id": "biomes",
@@ -126,7 +128,8 @@
       "id": "guides",
       "title": "Guides",
       "icon": "book",
-      "summary": "Starter bases, killboxes, freezers, wealth, weapons, traits, mods, DLC and Randy survival."
+      "guideTitle": "RimWorld colony guides",
+      "summary": "If your freezer fails on hot afternoons, check the power draw when every cooler is running. Another cooler can push a working grid over its limit."
     },
     {
       "id": "updates",

@@ -97,13 +97,15 @@
       "id": "factions",
       "title": "Factions",
       "icon": "flag",
-      "summary": "Empire, pirates, tribals, outlanders, mechanoids, insects, diplomacy and raid styles."
+      "guideTitle": "RimWorld factions and goodwill",
+      "summary": "Before sending a gift, check whether the faction can make peace and whether you need a trading partner or an ally. A goodwill score alone can hide the difference."
     },
     {
       "id": "storyteller-ai",
       "title": "Storyteller AI",
       "icon": "signal",
-      "summary": "Cassandra Classic, Phoebe Chillax, Randy Random, pacing and difficulty differences."
+      "guideTitle": "Choosing a RimWorld storyteller",
+      "summary": "If you keep losing the colony, ask whether the next attack came too soon or a single attack overwhelmed a rested defense. Those problems call for different settings."
     },
     {
       "id": "dlc",

@@ -4,6 +4,160 @@
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
   "fieldGuides": {
+    "factions": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Unmodded factions and a Royalty trade example",
+      "heading": "Why two unions at +50 can answer differently",
+      "steps": [
+        [
+          "Read the relationship first",
+          "Suppose two outlander unions both show +50 goodwill. One has climbed from neutral and the other has fallen from +80. Which one can you call for a trade caravan?"
+        ],
+        [
+          "Follow the first union",
+          "A neutral faction becomes an ally at +75. The first union still needs 25 goodwill. You can trade with a neutral partner, but you cannot request a trader from it through the comms console."
+        ],
+        [
+          "Follow the second union",
+          "The other union already became an ally. Falling from +80 to +50 costs it 30 points, but the alliance lasts until goodwill drops to zero. Try calling this union first. Check the cost and whether the request is available before confirming."
+        ],
+        [
+          "Decide what to give",
+          "For a hostile faction open to diplomacy, aim for zero goodwill to restore neutrality. Check the expected change before sending a gift. The same amount of silver can buy different amounts of goodwill as relations change."
+        ]
+      ],
+      "groups": [
+        [
+          "Before you send a caravan",
+          [
+            [
+              "factions",
+              "outlanders",
+              "Check whether you are dealing with a civil or rough union. A rough union begins hostile but can make peace."
+            ],
+            [
+              "factions",
+              "tribals",
+              "A fierce tribe can change relations. A savage tribe stays hostile. Check the full faction name before loading gifts."
+            ],
+            [
+              "factions",
+              "empire",
+              "With Royalty, the person opening trade with an imperial caravan needs the title of Knight or Dame or higher. Check who is doing the talking."
+            ]
+          ]
+        ],
+        [
+          "If a fight is coming",
+          [
+            [
+              "factions",
+              "pirates",
+              "A pirate gang stays hostile. Save the goods for a partner you can negotiate with."
+            ],
+            [
+              "factions",
+              "mechanoid-hive",
+              "Check where the attackers arrived before sending a rescue team outside."
+            ],
+            [
+              "factions",
+              "insects",
+              "Locate the hives and choose a route out of the room before committing your fighters."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Factions",
+          "label": "Relationship thresholds, gifts and faction types"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Comms_console",
+          "label": "Requests for allied trade caravans"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Empire",
+          "label": "Royalty and imperial trade ranks"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Mechanoid_hive",
+          "label": "Identifying mechanoids"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Insectoids",
+          "label": "Insects and hives"
+        }
+      ]
+    },
+    "storyteller-ai": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Base game without mods",
+      "heading": "Try one change on the next raid",
+      "steps": [
+        [
+          "Check the hospital",
+          "Imagine the first raid leaves two of your four defenders in bed. The second arrives while they are recovering. If the two remaining fighters cannot hold the line, try Phoebe for more time between major threats. Keep difficulty unchanged while you judge the pacing."
+        ],
+        [
+          "Check the size of one attack",
+          "If all four defenders were ready and one raid still overwhelmed them, look at threat scale in the difficulty settings. Changing from Cassandra to Phoebe gives you longer breaks, but both use the same raid points under otherwise identical conditions."
+        ],
+        [
+          "Compare the numbers",
+          "Strive to survive sets threat scale to 100%. Adventure story sets it to 60%. That is a drop of 40 percentage points. A threat with a hypothetical 500 points before this multiplier would have 500 at 100% and 300 at 60%, holding everything else fixed. The difference of 200 points does not tell you how many enemies will show up."
+        ],
+        [
+          "Keep the rest of the game familiar",
+          "A preset changes several settings. Use Custom to change threat scale on its own. You can revisit storyteller and difficulty during a colony. The choice between Commitment and Reload anytime is made when you start."
+        ]
+      ],
+      "groups": [
+        [
+          "Which pattern sounds enjoyable?",
+          [
+            [
+              "storyteller-ai",
+              "cassandra-classic",
+              "Choose recurring pressure if you enjoy making repairs against the clock. Keep a fallback in case another threat arrives in the same active period."
+            ],
+            [
+              "storyteller-ai",
+              "phoebe-chillax",
+              "Choose longer building stretches if you want more time to finish a project. Check your defenses before starting a second one."
+            ],
+            [
+              "storyteller-ai",
+              "randy-random",
+              "Choose uncertainty if a quiet stretch followed by several problems close together sounds appealing. Keep spare supplies after the first crisis."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/AI_Storytellers",
+          "label": "Preset values, custom difficulty and save modes"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Raid_points",
+          "label": "Threat scale in the raid calculation"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Cassandra_Classic",
+          "label": "Cassandra’s recurring major threats"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Phoebe_Chillax",
+          "label": "Longer intervals and raid points"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Randy_Random",
+          "label": "Unpredictable clusters of incidents"
+        }
+      ]
+    },
     "combat": {
       "lastUpdated": "2026-12-24",
       "scope": "RimWorld 1.7 on PC · Base game without mods",
@@ -2415,67 +2569,30 @@
       "category": "research",
       "id": "best-research-order",
       "title": "Best Research Order",
-      "summary": "The best RimWorld research order is not fixed; it is a survival priority list that changes with biome, scenario, pawn skills, map resources, and current threats.",
+      "summary": "Choose Battery for a shortfall after the wind dies, Geothermal power for a steady supply from a geyser, or Microelectronics when your grid can support a better research bench.",
       "facts": [
-        "Batteries when power is unstable",
-        "Microelectronics for trade and comms",
-        "Hospital beds for medical safety",
-        "Geothermal for stable power",
-        "Fabrication for long-term independence"
+        "Electricity researched",
+        "Industrial start",
+        "Battery · 400 points",
+        "Microelectronics · 3,000 points",
+        "Geothermal power · 3,200 points"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>There is no single perfect research order for every RimWorld colony. A desert colony with no wood, a tribal colony without electricity, a mountain base fighting infestations, and a crashlanded colony rushing fabrication all have different needs. The best order solves the problem that will kill you soonest.</p><p>Experienced players usually think in phases: early survival, mid-game stability, industrial independence, and late-game power. Research that looks strong on paper is a trap if it does not solve the colony's current bottleneck.</p>"
+          "h": "A freezer that loses power overnight",
+          "body": "<p>Watch the grid while the wind is blowing. If you see spare generation during the day but your cooler cuts out in a lull, start with <strong>Battery</strong>. Build one under a roof and let it charge from the surplus. A new battery starts empty. If the grid never produces spare power, adding storage alone cannot fix the shortage.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Research is time, and time is danger. Every project delays every other project. If your researcher is chasing luxury furniture while food rots, medicine is weak, and power fails every eclipse, the colony is spending intellectual labor in the wrong place.</p><p>Good research order also controls wealth. Research unlocks expensive buildings and gear; if you build them before defenses and supply chains can support them, you may accelerate raid difficulty without improving survival enough.</p>"
+          "h": "A geyser and eight components",
+          "body": "<p>Suppose you have exactly eight components, enough steel, a builder with Construction 8 and a steam geyser you can reach. A geothermal generator needs 340 steel and eight components. A battery needs 70 steel and two components.</p><p>Building the battery first leaves six components, two short of the generator. Both buildings together take 410 steel and ten components before any wiring. If demand exceeds supply all day, I would save the eight components and research <strong>Geothermal power</strong> first. Researching Battery alone spends no building materials.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>For a typical crashlanded start, prioritize batteries if power is unreliable, then defensive and food-supporting technologies as needed. Microelectronics is a major strategic unlock because it opens comms, orbital trade, better benches, and stronger long-term choices. Hospital beds and sterile improvements become important once injuries and disease threaten skilled pawns.</p><p>Geothermal is excellent when geysers are defensible and components are available. Fabrication is a long-term independence goal, not an emergency button. It matters because components eventually become the spine of advanced colonies.</p>"
+          "h": "A working grid and a busy researcher",
+          "body": "<p>If power is reliable, check the next project you want. When it needs a hi-tech research bench, prioritize <strong>Microelectronics</strong>. That unlocks the bench and the comms console. The bench itself takes ten components as well as other materials and needs power. Keep the simple bench available for eligible work while you collect supplies.</p>"
         },
         {
-          "h": "Strengths",
-          "list": [
-            "A flexible research plan adapts to biome, scenario, and current threats.",
-            "Survival-first research prevents flashy but useless tech rushes.",
-            "Microelectronics and fabrication create strong long-term economic options.",
-            "Medical and power research reduce disaster cascades."
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "list": [
-            "Strict research lists can be wrong for unusual maps or challenge runs.",
-            "Tribal starts need a different timeline because early research is slower.",
-            "Rushing advanced projects can create expensive buildings you cannot maintain.",
-            "Ignoring mood or food tech because it seems boring can cost more than military delays."
-          ]
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community advice on research order is varied, but the pattern is consistent: solve immediate survival first, then unlock trade and infrastructure, then chase advanced production. Players debate batteries versus passive coolers, geothermal timing, and how early to rush microelectronics, but few veterans recommend luxury research while food, medicine, and defense are weak.</p><p>Many players also warn against treating research as a universal checklist. Biome, storyteller, difficulty, and DLC systems change priorities. An ice sheet colony values power and food security differently than a temperate forest colony.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Researching impressive luxury projects while the freezer, hospital, and defenses are unfinished.",
-            "Rushing geothermal without components, construction skill, or a defensible geyser.",
-            "Delaying microelectronics so long that trade and comms stay underdeveloped.",
-            "Ignoring medicine and hospital upgrades until the first plague or bad surgery chain.",
-            "Building every unlocked technology immediately, even when it bloats wealth.",
-            "Using one fixed order for every biome and scenario."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>For most crashlanded colonies, think in this order: stabilize food and power, unlock trade and communication, improve medical reliability, secure stable power, then move toward fabrication and advanced gear. If the map is cold, hot, tribal, mountain-based, or resource-poor, adjust the order around the actual bottleneck.</p><p>My practical rule: research the thing that removes the most dangerous dependency. Batteries remove weather dependence from early power. Microelectronics removes isolation. Hospital beds reduce medical risk. Fabrication reduces component dependence. Geothermal reduces fuel and sunlight dependence.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Use this with <a href=\"/research/research-tree\">Research Tree</a>, <a href=\"/research/research-benches\">Research Benches</a>, <a href=\"/power/power-grid-design\">Power Grid Design</a>, <a href=\"/base-building/hospital-design\">Hospital Design</a>, and <a href=\"/guides/wealth-control-guide\">Wealth Control Guide</a>.</p>"
+          "h": "What does a detour cost?",
+          "body": "<p>With Electricity complete, all three projects can use a simple bench. At the industrial costs shown here, Battery followed by Geothermal power takes 400 + 3,200 = 3,600 research points. Starting directly on Geothermal power gets you its unlock 400 points sooner.</p><p>If your needs change after 150 points of Battery, switch projects. The 150 points stay invested in Battery. They leave 250 to finish it later and do not reduce the cost of Geothermal power.</p>"
         }
       ],
       "related": [
@@ -2504,11 +2621,25 @@
           "href": "/getting-started/beginner-guide"
         }
       ],
-      "sources": [
-        "communityWiki",
-        "officialSite",
-        "steam",
-        "ludeonForum"
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Unmodded industrial start with Electricity and a simple research bench",
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Research",
+          "label": "Industrial project costs, prerequisites and saved progress"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Battery",
+          "label": "Construction, roofing and charging"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Geothermal_generator",
+          "label": "Geyser, materials and construction skill"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Hi-tech_research_bench",
+          "label": "Bench requirements and power"
+        }
       ]
     },
     {

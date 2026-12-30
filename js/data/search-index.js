@@ -62,13 +62,13 @@
       "title": "Factions",
       "sub": "Category",
       "href": "/factions",
-      "tags": "Empire, pirates, tribals, outlanders, mechanoids, insects, diplomacy and raid styles."
+      "tags": "Before sending a gift, check whether the faction can make peace and whether you need a trading partner or an ally. A goodwill score alone can hide the difference."
     },
     {
       "title": "Storyteller AI",
       "sub": "Category",
       "href": "/storyteller-ai",
-      "tags": "Cassandra Classic, Phoebe Chillax, Randy Random, pacing and difficulty differences."
+      "tags": "If you keep losing the colony, ask whether the next attack came too soon or a single attack overwhelmed a rested defense. Those problems call for different settings."
     },
     {
       "title": "DLC",
@@ -266,7 +266,7 @@
       "title": "Best Research Order",
       "sub": "Research",
       "href": "/research/best-research-order",
-      "tags": "The best RimWorld research order is not fixed; it is a survival priority list that changes with biome, scenario, pawn skills, map resources, and current threats. Batteries when power is unstable Microelectronics for trade and comms Hospital beds for medical safety Geothermal for stable power Fabrication for long-term independence Overview Why It Matters Practical Uses Strengths Weaknesses Community Opinions Common Mistakes Recommendations Related Articles"
+      "tags": "Choose Battery for a shortfall after the wind dies, Geothermal power for a steady supply from a geyser, or Microelectronics when your grid can support a better research bench. Electricity researched Industrial start Battery · 400 points Microelectronics · 3,000 points Geothermal power · 3,200 points A freezer that loses power overnight A geyser and eight components A working grid and a busy researcher What does a detour cost?"
     },
     {
       "title": "Research Bench Types",

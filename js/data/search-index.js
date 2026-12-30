@@ -38,7 +38,7 @@
       "title": "Power",
       "sub": "Category",
       "href": "/power",
-      "tags": "Batteries, conduits, solar, wind, geothermal, chemfuel and redundant grid design."
+      "tags": "To see whether your backup is big enough, take the largest generator out of your power budget. Then check which rooms you can afford to keep running."
     },
     {
       "title": "Farming & Food",
@@ -74,13 +74,13 @@
       "title": "DLC",
       "sub": "Category",
       "href": "/dlc",
-      "tags": "Royalty, Ideology, Biotech, Anomaly and how DLC systems reshape colonies."
+      "tags": "Pick an expansion by deciding what you want to do on a quiet day. Running a school, leading a ritual and flying a workshop into orbit call for different DLC."
     },
     {
       "title": "Mods",
       "sub": "Category",
       "href": "/mods",
-      "tags": "Vanilla Expanded, Combat Extended, RimHUD, Hospitality, performance mods and compatibility."
+      "tags": "Before adding a mod to your colony, check its exact release and its required packages. A version warning alone won’t tell you why a game fails to load."
     },
     {
       "title": "Guides",

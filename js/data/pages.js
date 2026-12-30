@@ -4,6 +4,278 @@
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
   "fieldGuides": {
+    "power": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Base game power grid",
+      "heading": "Which generator could you lose?",
+      "steps": [
+        [
+          "Draw the circuit",
+          "Suppose one grid has a 3,600 W geothermal generator and two fueled chemfuel generators at 1,000 W each. Set batteries aside for this comparison. The hospital and freezer together need 1,700 W. The workshop needs another 2,500 W at full load."
+        ],
+        [
+          "Try two failures",
+          "Your generators supply 5,600 W against 4,200 W of demand. Lose one chemfuel unit and you still have 400 W to spare. Lose the geothermal supply instead and you’re short by 2,200 W. That’s the outage I’d plan around."
+        ],
+        [
+          "Give the workshop a switch",
+          "Run the workshop through a single power switch with no other connection back to the generators. Cutting that branch leaves 1,700 W of demand on 2,000 W of supply. Keep the switch accessible because a colonist has to reach it to turn it off."
+        ],
+        [
+          "Check the fuel run",
+          "Both backups running for two full days consume 18 chemfuel between them. Each burns 4.5 per day even when you’re using less than its full output. Check each tank before relying on the 300 W margin."
+        ]
+      ],
+      "groups": [
+        [
+          "Find a fault before buying equipment",
+          [
+            [
+              "power",
+              "power-basics",
+              "If one room goes dark, trace the appliance’s connection. Try Reconnect when more than one power line is within reach."
+            ],
+            [
+              "power",
+              "power-grid-design",
+              "If you have a battery, compare the stored energy with the hours until supply returns."
+            ]
+          ]
+        ],
+        [
+          "Choose a source for the gap",
+          [
+            [
+              "power",
+              "geothermal",
+              "Look for a steam geyser with a route back to the rooms you need most."
+            ],
+            [
+              "power",
+              "chemfuel",
+              "Check who can refuel each generator and how much fuel needs to reach the building."
+            ],
+            [
+              "power",
+              "solar-power",
+              "Compare the time demand peaks with the daylight available. A solar panel alone won’t cover a nighttime gap."
+            ],
+            [
+              "power",
+              "wind-turbines",
+              "If output drops, compare the wind speed with the trees and buildings in the turbine’s clearance area."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Geothermal_generator",
+          "label": "Steam geysers and constant output"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Chemfuel_powered_generator",
+          "label": "Power and fuel consumption under partial load"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Power_switch",
+          "label": "Switch operation and circuit layout"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Power",
+          "label": "Connection paths and Reconnect"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Battery",
+          "label": "Storage and discharge"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Solar_generator",
+          "label": "Daylight and output"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Wind_turbine",
+          "label": "Obstructions and wind speed"
+        }
+      ]
+    },
+    "mods": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Package metadata and a suggested test plan",
+      "heading": "Do RimHUD and Hospitality need two copies of Harmony?",
+      "steps": [
+        [
+          "Match the package IDs",
+          "Use RimHUD v1.18.0 and Zaljerem’s Hospitality (Continued) v1.2.0 as an example. Open About/About.xml in each package. Both list RimWorld 1.7 and both name brrainz.harmony as a dependency. One compatible copy of Harmony covers that shared requirement."
+        ],
+        [
+          "Start with a small list",
+          "Keep a copy of your original save and active mod list. For a fresh test on 1.7, put Harmony before the base game and RimHUD after it. Select a colonist and check whether the extra information appears. Then try Hospitality and its guest beds in a separate test."
+        ],
+        [
+          "Change one thing at a time",
+          "If both work separately, try them together on a new test colony. If only the combined setup fails, record the two versions and load order before adding anything else. That result would narrow the search without telling you which mod caused the problem."
+        ],
+        [
+          "Read the warning in context",
+          "Ludeon says the change to 1.7 can trigger a yellow warning even for a working mod. Check the author’s release notes and the package you actually have. A listed version still leaves the combination with your other mods to test."
+        ]
+      ],
+      "groups": [
+        [
+          "Start with a change you can see",
+          [
+            [
+              "mods",
+              "rimhud",
+              "Try selecting a pawn. Decide whether the integrated information panel or a floating one leaves you more room."
+            ],
+            [
+              "mods",
+              "hospitality",
+              "Check that you have the Continued edition in this example. Set up guest beds before testing a visit."
+            ],
+            [
+              "mods",
+              "best-mods",
+              "Choose one feature to try first, then compare it with the same routine in an unmodded colony."
+            ]
+          ]
+        ],
+        [
+          "Check the exact build",
+          [
+            [
+              "mods",
+              "vanilla-expanded",
+              "Check each module’s required items. Some use the shared Vanilla Expanded Framework."
+            ],
+            [
+              "mods",
+              "combat-extended",
+              "The v1.6.7.4.0 release covered here lists RimWorld 1.6. Check for a build that lists your version before trying it."
+            ],
+            [
+              "mods",
+              "performance-fish",
+              "The linked Performance Fish manifest lists 1.4 and 1.5. Check your copy’s version list, Harmony, Prepatcher and Fishery before planning a performance test."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/",
+          "label": "Ludeon on 1.7 mod warnings"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Jaxe-Dev/RimHUD/v1.18.0/source/+/About/About.xml",
+          "label": "RimHUD v1.18.0 manifest"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Zaljerem/Hospitality/2ba06715c9ab776cca6d09efd1df944d11850421/About/About.xml",
+          "label": "Hospitality (Continued) v1.2.0 manifest"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Zaljerem/Hospitality/2ba06715c9ab776cca6d09efd1df944d11850421/1.7/Languages/English/Keyed/Hospitality.xml",
+          "label": "Guest bed messages in Hospitality"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pardeike/HarmonyRimWorld/dafa35b1e62d618027cc61b8cc4f8f5a1d683768/About/About.xml",
+          "label": "Harmony versions and required load order"
+        },
+        {
+          "url": "https://github.com/Vanilla-Expanded/VanillaExpandedFramework",
+          "label": "Vanilla Expanded Framework documentation"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CombatExtended-Continued/CombatExtended/v1.6.7.4.0/About/About.xml",
+          "label": "Combat Extended v1.6.7.4.0 manifest"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bbradson/Performance-Fish/main/About/About.xml",
+          "label": "Performance Fish version and dependency list"
+        }
+      ]
+    },
+    "dlc": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Five expansions for the base game",
+      "heading": "Two very different reasons to leave home",
+      "steps": [
+        [
+          "Move the workshop",
+          "If you want to take your base with you, I’d start with Odyssey. Build a gravship around a grav engine, fuel it with chemfuel and take rooms with you to the next landing. You can even explore orbital platforms and asteroids."
+        ],
+        [
+          "Bring something home",
+          "If you’d rather build a permanent research compound for captured horrors, look at Anomaly. Decide where you’ll hold an entity and who will study it before seeking out another encounter."
+        ],
+        [
+          "Try the stay-at-home question",
+          "Imagine the colony spends a season in one place with no expeditions. Would you rather make time for children to learn, decide which foods fit a belief system or prepare a throne room for a new title? I’d choose Biotech, Ideology or Royalty respectively."
+        ]
+      ],
+      "groups": [
+        [
+          "Change daily life at the base",
+          [
+            [
+              "dlc",
+              "biotech",
+              "Balance lessons with work and play, explore gene editing or build a mechanoid workforce."
+            ],
+            [
+              "dlc",
+              "ideology",
+              "Choose precepts for the meals your cooks make. Then decide what kinds of rituals bring everyone together."
+            ],
+            [
+              "dlc",
+              "royalty",
+              "Compare the duties of an imperial title with the psychic powers and permits you want to use."
+            ]
+          ]
+        ],
+        [
+          "Plan the next campaign",
+          [
+            [
+              "dlc",
+              "anomaly",
+              "Check how you want horror events to begin, then plan space to capture and study entities."
+            ],
+            [
+              "dlc",
+              "best-dlc-purchase-order",
+              "Use this four-expansion comparison for Royalty, Ideology, Biotech and Anomaly. For a mobile colony, compare Odyssey above before you decide."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldgame.com/odyssey/",
+          "label": "Odyssey · Gravships and orbital exploration"
+        },
+        {
+          "url": "https://rimworldgame.com/anomaly/",
+          "label": "Anomaly · Entity capture and research"
+        },
+        {
+          "url": "https://rimworldgame.com/biotech/",
+          "label": "Biotech · Families, genes and mechanoids"
+        },
+        {
+          "url": "https://rimworldgame.com/ideology/",
+          "label": "Ideology · Beliefs, meals and rituals"
+        },
+        {
+          "url": "https://rimworldgame.com/royalty/",
+          "label": "Royalty · Imperial titles, permits and psychic powers"
+        }
+      ]
+    },
     "getting-started": {
       "lastUpdated": "2026-12-30",
       "scope": "RimWorld 1.7 on PC · Standard Crashlanded start",

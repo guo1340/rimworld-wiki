@@ -75,7 +75,8 @@
       "id": "power",
       "title": "Power",
       "icon": "bolt",
-      "summary": "Batteries, conduits, solar, wind, geothermal, chemfuel and redundant grid design."
+      "guideTitle": "RimWorld power and backup generators",
+      "summary": "To see whether your backup is big enough, take the largest generator out of your power budget. Then check which rooms you can afford to keep running."
     },
     {
       "id": "farming",
@@ -116,13 +117,15 @@
       "id": "dlc",
       "title": "DLC",
       "icon": "stars",
-      "summary": "Royalty, Ideology, Biotech, Anomaly and how DLC systems reshape colonies."
+      "guideTitle": "Choosing RimWorld DLC for your next colony",
+      "summary": "Pick an expansion by deciding what you want to do on a quiet day. Running a school, leading a ritual and flying a workshop into orbit call for different DLC."
     },
     {
       "id": "mods",
       "title": "Mods",
       "icon": "gear",
-      "summary": "Vanilla Expanded, Combat Extended, RimHUD, Hospitality, performance mods and compatibility."
+      "guideTitle": "RimWorld mods and version checks",
+      "summary": "Before adding a mod to your colony, check its exact release and its required packages. A version warning alone won’t tell you why a game fails to load."
     },
     {
       "id": "guides",

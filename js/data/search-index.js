@@ -596,7 +596,7 @@
       "title": "Checking a Modded Colony on RimWorld 1.7",
       "sub": "Updates",
       "href": "/updates/mod-compatibility",
-      "tags": "Use a copy of your colony to distinguish a yellow version warning, a graphics issue and a reproducible mod conflict. 1.7 1.6 fallback Vulkan Mod order"
+      "tags": "Use a copy of your colony to distinguish a yellow version warning, a graphics issue and a reproducible mod conflict. 1.7 1.6 fallback Vulkan Mod order The colony opens but a mod is yellow A panel breaks only with two mods enabled The game stops before the menu Textures disappear even in a fresh game"
     },
     {
       "title": "About this colony guide",

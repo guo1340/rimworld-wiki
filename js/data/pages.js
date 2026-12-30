@@ -7331,16 +7331,20 @@
       ],
       "sections": [
         {
-          "h": "Before opening the colony",
-          "body": "<p>Ludeon’s December 3, 2026 release notes say most mods should continue working on the Waylith Engine. Record which expansions and mods are active, capture their order and save a separate copy of the colony. Keep an untouched original for comparison.</p>"
+          "h": "The colony opens but a mod is yellow",
+          "body": "<p>Start with the feature that worries you. A yellow entry on RimWorld 1.7 can mean the author has yet to mark the mod for this version. In the December 3 release notes, Ludeon says most mods carried over to the Waylith Engine without changes.</p><p>Write down the full build number, active expansions, mod versions and load order. Keep your original save untouched and work on a copy. For a workbench mod, open its bills and queue one job. Save under a new name, reload and check the bill again.</p>"
         },
         {
-          "h": "A yellow warning appears",
-          "body": "<p>The mod may still advertise 1.6 support. Check the author’s notes and test the feature the mod provides. For a custom workbench, open its bills and queue a small job. For an interface mod, open the relevant panel and select several colonists. Save and reload the copy to confirm the change persists.</p>"
+          "h": "A panel breaks only with two mods enabled",
+          "body": "<p>Suppose a colonist panel goes blank with two optional interface mods. For a clean comparison, pick add-ons that can run separately. Keep their required libraries enabled and preserve the order of the remaining entries.</p><p>Try four fresh test colonies with the same setup. Start without either add-on, then try A alone, B alone and both together. Select a colonist and perform the same action each time. For RimHUD, for example, check whether the extra information appears when that mod is active.</p><p>If the panel fails only in the fourth run, report the pair and its order. If it fails with A alone as well, you can demonstrate the problem without B. A failure even in the first run calls for a closer look at the shared setup. Never overwrite the original colony with a required mod missing.</p>"
         },
         {
-          "h": "The game fails before you reach the colony",
-          "body": "<p>If you see a graphics error on an older computer, check Vulkan support first. Ludeon recommends remaining on 1.6 for unsupported hardware. If a clean new colony works, try another new colony with the original mod set. Record the first failure, the game version and what action triggered it. Avoid saving your only colony with a required content mod missing.</p>"
+          "h": "The game stops before the menu",
+          "body": "<p>If the startup message reports missing Vulkan support on an older PC, Ludeon suggests staying on 1.6. Check that message before changing the mod list. The studio describes saves as readable in both directions between 1.6 and 1.7. Check each mod’s own requirements before switching.</p>"
+        },
+        {
+          "h": "Textures disappear even in a fresh game",
+          "body": "<p>Check the final digits of your build. The community archive describes a tentative fix for invisible textures on some hardware in 1.7.5041. If the same texture disappears with no mods active, include that result and your exact build in the report.</p>"
         }
       ],
       "related": [
@@ -7349,11 +7353,19 @@
           "href": "/mods/rimhud/"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-30",
       "releaseSources": [
         {
           "label": "Ludeon Studios · 1.7 release and compatibility",
           "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/"
+        },
+        {
+          "url": "https://github.com/Jaxe-Dev/RimHUD",
+          "label": "RimHUD · author’s description and examples"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Version/1.7.5041",
+          "label": "RimWorld Wiki · build 1.7.5041 and graphics fixes"
         }
       ]
     },

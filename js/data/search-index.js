@@ -92,7 +92,7 @@
       "title": "Updates",
       "sub": "Category",
       "href": "/updates",
-      "tags": "Patch notes, DLC updates, mod compatibility notes and site refreshes."
+      "tags": "If a fix seems to be missing, compare the full build number and the Steam branch first. Two players on 1.7 can be reading different release notes."
     },
     {
       "title": "Beginner Guide",
@@ -488,7 +488,7 @@
       "title": "Best DLC Purchase Order",
       "sub": "DLC",
       "href": "/dlc/best-dlc-purchase-order",
-      "tags": "For most players, the best RimWorld DLC purchase order starts with Biotech for breadth, then Ideology for colony identity, then Royalty or Anomaly depending on whether you want power fantasy or horror pressure. Biotech first for most players Ideology for roleplay depth Royalty for psycasts and Empire play Anomaly for horror-focused runs Buy after learning base game Overview Why It Matters Practical Uses Strengths Weaknesses Community Opinions Common Mistakes Recommendations Related Articles"
+      "tags": "Choose your first RimWorld expansion by the colony you want to build. Compare all five DLCs and decide when a second purchase can wait. Biotech · Families and genes Ideology · Beliefs and rituals Odyssey · Mobile bases Royalty · Titles and psycasts Anomaly · Horror and study Try the one-purchase test A school or a community built around food? An expedition or a permanent court? When I’d put Anomaly first Break a tie with a reason to wait"
     },
     {
       "title": "Vanilla Expanded",
@@ -590,7 +590,7 @@
       "title": "Patch Notes for RimWorld 1.7 and 1.6",
       "sub": "Updates",
       "href": "/updates/patch-notes",
-      "tags": "Keep your colony when moving to 1.7, check yellow mod warnings and tell the new engine apart from changes to bridges in 1.6.4850. 1.7 release Waylith Engine 1.6 saves Mod warnings Heavy bridges"
+      "tags": "Compare RimWorld 1.7 with 1.6 on PC. Check save compatibility, measure your loading time and identify which bridge changes came before Waylith. PC release notes Waylith Engine Save compatibility Load time comparison Heavy bridges December 3, 2026 · Moving a save to 1.7 How much faster did the game load? October 12, 2026 · Why older instructions mention a beta June 8, 2026 · Three bridge changes in 1.6.4850"
     },
     {
       "title": "Checking a Modded Colony on RimWorld 1.7",

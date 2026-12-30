@@ -138,7 +138,8 @@
       "id": "updates",
       "title": "Updates",
       "icon": "radio",
-      "summary": "Patch notes, DLC updates, mod compatibility notes and site refreshes."
+      "guideTitle": "RimWorld updates and build numbers",
+      "summary": "If a fix seems to be missing, compare the full build number and the Steam branch first. Two players on 1.7 can be reading different release notes."
     }
   ],
   "infoPages": {

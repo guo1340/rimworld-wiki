@@ -4,6 +4,68 @@
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
   "fieldGuides": {
+    "updates": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld on PC · Selected Steam builds through December 17, 2026",
+      "heading": "Does the fix apply to my copy?",
+      "steps": [
+        [
+          "Find the announcement",
+          "Ludeon’s October 12, 2026 post invited players to try 1.7 on the unstable Steam branch. Its December 3 post announced the release. Following the October beta instructions is unnecessary just to play 1.7."
+        ],
+        [
+          "Check the last four digits",
+          "Suppose you find advice about a stuck Alt key while looking for help with a blank texture. The community archive puts the attempted Alt fix under 1.7.5036 on the unstable branch. The 1.7.5041 entry lists a separate attempt to fix invisible textures on some hardware and records a Steam stable release."
+        ],
+        [
+          "Read the qualification",
+          "The December 17 entry for 1.7.5041 also reports fixes for Windows Remote Desktop. The texture change is more tentative. If you still see the problem on that build, record your hardware, the exact scene and which textures disappear."
+        ],
+        [
+          "Decide what to test",
+          "If you’re comparing a modded colony with a fresh game, record the mod list as well as the build. Keep your original save intact. A difference between the two games gives you something to investigate, but it won’t identify a particular mod."
+        ]
+      ],
+      "groups": [
+        [
+          "Choose the next check",
+          [
+            [
+              "updates",
+              "patch-notes",
+              "Compare Ludeon’s engine and save notes with older bridge changes. Try the loading-time calculation on your own machine."
+            ],
+            [
+              "updates",
+              "mod-compatibility",
+              "Follow a yellow version warning or a launch failure through a separate test of your mod list."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/",
+          "label": "Ludeon · December release and version warnings"
+        },
+        {
+          "url": "https://ludeon.com/blog/2026/10/announcing-the-waylith-engine-and-update-1-7/",
+          "label": "Ludeon · October beta announcement"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Version_history",
+          "label": "Community archive · PC build dates"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Version/1.7.5036",
+          "label": "Archived notes · 1.7.5036 unstable"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Version/1.7.5041",
+          "label": "Archived notes · 1.7.5041 stable"
+        }
+      ]
+    },
     "power": {
       "lastUpdated": "2026-12-30",
       "scope": "RimWorld 1.7 on PC · Base game power grid",
@@ -248,7 +310,7 @@
             [
               "dlc",
               "best-dlc-purchase-order",
-              "Use this four-expansion comparison for Royalty, Ideology, Biotech and Anomaly. For a mobile colony, compare Odyssey above before you decide."
+              "Compare all five expansions. Choose the first one for the job you want to do, then see whether a second purchase adds anything to that plan."
             ]
           ]
         ]
@@ -5881,67 +5943,34 @@
       "category": "dlc",
       "id": "best-dlc-purchase-order",
       "title": "Best DLC Purchase Order",
-      "summary": "For most players, the best RimWorld DLC purchase order starts with Biotech for breadth, then Ideology for colony identity, then Royalty or Anomaly depending on whether you want power fantasy or horror pressure.",
+      "summary": "Choose your first RimWorld expansion by the colony you want to build. Compare all five DLCs and decide when a second purchase can wait.",
       "facts": [
-        "Biotech first for most players",
-        "Ideology for roleplay depth",
-        "Royalty for psycasts and Empire play",
-        "Anomaly for horror-focused runs",
-        "Buy after learning base game"
+        "Biotech · Families and genes",
+        "Ideology · Beliefs and rituals",
+        "Odyssey · Mobile bases",
+        "Royalty · Titles and psycasts",
+        "Anomaly · Horror and study"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>RimWorld DLC is not just more content. Each expansion changes what kind of colony you are building. Biotech adds children, genes, xenotypes, mechanitors, and a huge amount of pawn-level variety. Ideology changes colony identity and moral rules. Royalty adds the Empire, titles, permits, and psycasts. Anomaly adds horror progression and containment-focused threats.</p><p>If you are brand new, play some base RimWorld first. Once you understand food, raids, research, medicine, and mood, DLC becomes much easier to judge.</p>"
+          "h": "Try the one-purchase test",
+          "body": "<p>Finish this sentence before comparing bundles. “My next colony would be more fun if I could…” Pick the expansion that completes it. Give a second one a place on the list only if you can name a different job for it.</p><p>For example, suppose you want an underground school where the children grow up eating mushrooms. Which part would you miss if you had to drop one? That answer changes the order.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>The wrong first DLC can overwhelm a new player or add systems they do not actually want. Someone who wants more everyday colony variety will usually enjoy Biotech sooner than Anomaly. Someone who wants themed challenge colonies may value Ideology more than Royalty. Someone who wants supernatural combat tools may love Royalty, while a horror fan may put Anomaly higher.</p><p>Good purchase order is about playstyle fit, not release order.</p>"
+          "h": "A school or a community built around food?",
+          "body": "<p>If teaching is the point, I’d start with Biotech. Children can spend time in class, play and learn from adults. You could finish that colony without ever deciding what the community believes about dinner.</p><p>If the rules at dinner matter more, I’d buy Ideology first. A precept can make fungus a favorite food or a meal people resent. Add Biotech later if you want to follow the next generation as it grows up.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Use this page as a decision guide. If you want the most broadly useful first expansion, pick Biotech. If you want colonies to feel culturally distinct, pick Ideology. If you like noble titles, psycasts, and Empire quests, pick Royalty. If you want a separate horror arc with strange entities and containment pressure, pick Anomaly.</p><p>Mod users should also consider compatibility. Many popular mods build heavily around Biotech genes, Ideology memes, and Royalty psycasts. Anomaly support is growing, but its content is more specialized by nature.</p>"
+          "h": "An expedition or a permanent court?",
+          "body": "<p>For a workshop that travels with its crew, I’d start with Odyssey. Plan what fits around the grav engine and save chemfuel for takeoff. A trip to an asteroid gives the workshop a destination. If that is already a full campaign, stop there.</p><p>For a court built around imperial service, start with Royalty. Earn honor through quests, prepare a throne room and decide which imperial permit you want. If psychic powers are the real attraction, consider a tribal colonist’s path through the anima tree before planning the court.</p>"
         },
         {
-          "h": "Strengths",
-          "list": [
-            "Biotech adds the broadest everyday colony variety for most players.",
-            "Ideology greatly improves themed runs and self-imposed challenges.",
-            "Royalty integrates well if you enjoy psycasts, titles, and high-tech combat tools.",
-            "Anomaly is excellent when you specifically want horror, containment, and unnatural threats."
-          ]
+          "h": "When I’d put Anomaly first",
+          "body": "<p>Choose Anomaly first if the colony exists to capture and study dangerous entities. If your plan is a research compound guarded by your own mechanoids, Biotech is my second choice for that workforce. Skip it if ordinary colonists are the guards you wanted all along.</p>"
         },
         {
-          "h": "Weaknesses",
-          "list": [
-            "Biotech adds many systems at once and can distract beginners.",
-            "Ideology can feel restrictive if you dislike managing beliefs and rituals.",
-            "Royalty is narrower than Biotech or Ideology for some players.",
-            "Anomaly can feel separate from normal colony goals if you do not want a horror run."
-          ]
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community recommendations often put Biotech first because it adds the most broadly useful systems and feels integrated into normal RimWorld. Ideology is commonly recommended for players who want roleplay and colony variety, but some warn that it changes the feel of every run. Royalty is often described as fun but narrower, especially if you do not care about the Empire or psycasts. Anomaly is the most polarizing: loved by players who want horror pressure, skipped by players who prefer classic colony simulation.</p><p>The repeated community warning is also important: learn the base game before stacking every DLC and a large mod list.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Buying every DLC before understanding the base game systems.",
-            "Choosing Anomaly first when you do not actually want horror events shaping the run.",
-            "Buying Ideology and then disabling ideology systems because they feel inconvenient.",
-            "Ignoring Biotech because children and genes sound optional, then missing how much variety it adds.",
-            "Assuming release order is the best purchase order.",
-            "Adding DLC and overhaul mods at the same time, then not knowing which system caused a problem."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>My default recommendation is: base game first, then Biotech, then Ideology, then Royalty, then Anomaly. Change that order if your preferences are strong. Choose Ideology before Biotech if themed roleplay is the main appeal. Choose Royalty earlier if you want psycasts and Empire progression. Choose Anomaly earlier only if horror is the reason you are excited to play.</p><p>For budget-conscious players buying one DLC, Biotech is the safest broad recommendation. For players who already have hundreds of hours and want colonies to feel morally and culturally different, Ideology may be the more refreshing second purchase.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Compare the individual pages for <a href=\"/dlc/biotech\">Biotech</a>, <a href=\"/dlc/ideology\">Ideology</a>, <a href=\"/dlc/royalty\">Royalty</a>, and <a href=\"/dlc/anomaly\">Anomaly</a>. New players should also read <a href=\"/getting-started/beginner-guide\">Beginner Guide</a>, <a href=\"/mods/best-mods\">Best Mods</a>, and <a href=\"/updates/mod-compatibility\">Mod Compatibility</a>.</p>"
+          "h": "Break a tie with a reason to wait",
+          "body": "<p>If both choices still sound equally good, describe the first room you would build differently. A classroom points toward Biotech. A room for a captured entity points toward Anomaly. If neither changes your plans yet, I’d keep the base game for another run.</p>"
         }
       ],
       "related": [
@@ -5970,12 +5999,30 @@
           "href": "/getting-started/beginner-guide"
         }
       ],
-      "sources": [
-        "communityWiki",
-        "officialSite",
-        "steam",
-        "ludeonForum"
-      ]
+      "lastUpdated": "2026-12-30",
+      "references": [
+        {
+          "url": "https://rimworldgame.com/odyssey/",
+          "label": "Odyssey · Gravships and orbital exploration"
+        },
+        {
+          "url": "https://rimworldgame.com/anomaly/",
+          "label": "Anomaly · Entity capture and research"
+        },
+        {
+          "url": "https://rimworldgame.com/biotech/",
+          "label": "Biotech · Families, genes and mechanoids"
+        },
+        {
+          "url": "https://rimworldgame.com/ideology/",
+          "label": "Ideology · Beliefs, meals and rituals"
+        },
+        {
+          "url": "https://rimworldgame.com/royalty/",
+          "label": "Royalty · Imperial titles, permits and psychic powers"
+        }
+      ],
+      "scope": "RimWorld 1.7 on PC · Five expansions, one purchase at a time"
     },
     {
       "category": "mods",
@@ -7215,30 +7262,30 @@
       "category": "updates",
       "id": "patch-notes",
       "title": "Patch Notes for RimWorld 1.7 and 1.6",
-      "summary": "Keep your colony when moving to 1.7, check yellow mod warnings and tell the new engine apart from changes to bridges in 1.6.4850.",
+      "summary": "Compare RimWorld 1.7 with 1.6 on PC. Check save compatibility, measure your loading time and identify which bridge changes came before Waylith.",
       "facts": [
-        "1.7 release",
+        "PC release notes",
         "Waylith Engine",
-        "1.6 saves",
-        "Mod warnings",
+        "Save compatibility",
+        "Load time comparison",
         "Heavy bridges"
       ],
       "sections": [
         {
-          "h": "December 3, 2026 · 1.7 is available",
-          "body": "<p>You can bring an existing colony into the Waylith Engine. Ludeon says saves can move in both directions between 1.6 and 1.7. Its October announcement described an unstable build. The December release supersedes those testing instructions, so you can skip the old beta opt-in.</p><p><strong>Keep your first comparison simple.</strong> Save a separate copy, record the exact mod order and load that colony in 1.7. Check a job already in progress, a production bill and a modded building. Save to a new slot and reload. This catches problems that a successful trip to the main menu can hide.</p>"
+          "h": "December 3, 2026 · Moving a save to 1.7",
+          "body": "<p>Ludeon announced the move from Unity to its Waylith Engine. The studio says 1.6 saves can load on 1.7 and 1.7 saves can load on 1.6. Keep a copy before switching, especially if you also plan to change mods.</p><p>Try a familiar job in the copy, save under a new name and load it again. If you see a yellow mod entry, compare the version listed by its author with your game version before deciding to remove it. A version change alone can trigger the warning.</p>"
         },
         {
-          "h": "When the mod list turns yellow",
-          "body": "<p>A yellow entry can mean a mod still lists an older game version. Ludeon expects most mods to work. If your colony loads and the mod behaves normally, check the author’s update notes before removing it. Pulling a mod that supplies buildings or items can create a separate problem.</p><p>If the game itself will not start, look for a graphics compatibility message. Ludeon calls out older machines without Vulkan support and suggests staying on 1.6 in that case. Changing the mod order will not add graphics support.</p>"
+          "h": "How much faster did the game load?",
+          "body": "<p>Ludeon reported a 1,500-mod test in which loading took 6 minutes instead of 14. That saved 8 minutes. Divide 8 by the original 14 to get about 57% less waiting time. The ratio of the old time to the new time is about 2.33. Those figures describe that loading test alone.</p><p>For your own comparison, keep the PC, mod list and start and stop points the same. Time several launches on each version. If your concern is a slow late-game colony, run a separate test with the same save, camera position and game speed. Time how long one in-game hour takes to pass.</p>"
         },
         {
-          "h": "How to compare performance",
-          "body": "<p>Time two different tasks. First measure the wait from launching the game to reaching the menu. Then load the same save at the same camera position and time one in-game hour at the same speed. Repeat each test after a restart. A faster launch and a smoother busy colony answer different questions.</p>"
+          "h": "October 12, 2026 · Why older instructions mention a beta",
+          "body": "<p>The October announcement described testing on the unstable Steam branch. Use the December release notes for the move to 1.7. On an older PC that reports missing Vulkan support, Ludeon suggests continuing with 1.6.</p>"
         },
         {
-          "h": "June 8, 2026 · 1.6.4850 changed bridges",
-          "body": "<p>Heavy bridges gained protection against explosions. Ancient bridges and their heavy variants received zero market value to prevent ruins over water from inflating colony wealth. If an older guide recommends demolishing a ruined crossing to control wealth, check the bridge type before spending a day tearing it out.</p>"
+          "h": "June 8, 2026 · Three bridge changes in 1.6.4850",
+          "body": "<p>If a crossing survives an explosion, first check which bridge you built. Heavy bridges gained immunity to explosion damage. The same update fixed a bug that had kept explosions from destroying ordinary bridges.</p><p>Ancient bridges and ancient heavy bridges received a market value of zero so ruins over water would no longer inflate colony wealth. Check the bridge name before spending time dismantling a ruin for that reason.</p>"
         }
       ],
       "related": [
@@ -7249,9 +7296,13 @@
         {
           "label": "Base layout",
           "href": "/base-building/base-layout-guide/"
+        },
+        {
+          "label": "Check the build number",
+          "href": "/updates/"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-30",
       "releaseSources": [
         {
           "label": "Ludeon Studios · 1.7 release and compatibility",

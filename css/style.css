@@ -498,7 +498,7 @@ code { background: #111; border: 1px solid var(--line); color: var(--orange); pa
   .ad-half-page { display: none; }
 }
 @media (max-width: 355px) {
-  .logo-text small { display: none; }
+  .logo-text { font-size: 17px; }
 }
 @media (scripting: none) {
   .menu-toggle, .search { display: none; }

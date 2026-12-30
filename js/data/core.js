@@ -4,10 +4,10 @@
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
   "site": {
-    "name": "RimWorld Wiki",
-    "shortName": "RimWorld Wiki",
-    "baseUrl": "https://rimworld.gamewikihub.com",
-    "titleSuffix": "RimWorld Wiki",
+    "name": "GameWikiHub Colony Guide",
+    "shortName": "GameWikiHub Colony Guide",
+    "baseUrl": "https://colony.gamewikihub.com",
+    "titleSuffix": "GameWikiHub Colony Guide",
     "defaultDescription": "Plan your first RimWorld colony, estimate winter food, lay out a freezer and identify raids. Find room plans and practical guides for RimWorld 1.7 on PC.",
     "defaultOgImage": "/assets/images/hero/homepage-hero.svg",
     "lastUpdated": "2026-05-24",
@@ -41,14 +41,14 @@
       "id": "getting-started",
       "title": "Getting Started",
       "icon": "rocket",
-      "guideTitle": "Getting started in RimWorld",
+      "guideTitle": "Getting started with a new colony",
       "summary": "If the last supplies from your Crashlanded pods are still outdoors, check the storage space before assigning another hauler. One shelf can fill sooner than you expect."
     },
     {
       "id": "colonists",
       "title": "Colonists",
       "icon": "pawn",
-      "guideTitle": "RimWorld colonists and work priorities",
+      "guideTitle": "Colonists and work priorities",
       "summary": "If the cook keeps walking past a field of ripe crops, check the Work tab before replacing your grower. Two jobs set to the same number still have an order."
     },
     {
@@ -75,70 +75,70 @@
       "id": "power",
       "title": "Power",
       "icon": "bolt",
-      "guideTitle": "RimWorld power and backup generators",
+      "guideTitle": "Power and backup generators",
       "summary": "To see whether your backup is big enough, take the largest generator out of your power budget. Then check which rooms you can afford to keep running."
     },
     {
       "id": "farming",
       "title": "Farming & Food",
       "icon": "leaf",
-      "guideTitle": "RimWorld farming and food supplies",
+      "guideTitle": "Farming and food supplies",
       "summary": "Before expanding a rice field, check how much of the harvest your cook can use. A stove can run out of ingredients while the storeroom still looks full."
     },
     {
       "id": "medical",
       "title": "Medical",
       "icon": "medkit",
-      "guideTitle": "RimWorld medical care settings",
+      "guideTitle": "Medical care settings",
       "summary": "If a doctor walks past industrial medicine to pick up herbs, open Assign and check the patient’s medical care setting. Then check what the doctor can reach."
     },
     {
       "id": "biomes",
       "title": "Biomes",
       "icon": "globe",
-      "guideTitle": "Choosing a RimWorld biome",
+      "guideTitle": "Choosing a biome",
       "summary": "Choosing between two forest tiles? Check how you’ll replace your starting medicine. Even a long growing season can leave a new colony short."
     },
     {
       "id": "factions",
       "title": "Factions",
       "icon": "flag",
-      "guideTitle": "RimWorld factions and goodwill",
+      "guideTitle": "Factions and goodwill",
       "summary": "Before sending a gift, check whether the faction can make peace and whether you need a trading partner or an ally. A goodwill score alone can hide the difference."
     },
     {
       "id": "storyteller-ai",
       "title": "Storyteller AI",
       "icon": "signal",
-      "guideTitle": "Choosing a RimWorld storyteller",
+      "guideTitle": "Choosing a storyteller",
       "summary": "If you keep losing the colony, ask whether the next attack came too soon or a single attack overwhelmed a rested defense. Those problems call for different settings."
     },
     {
       "id": "dlc",
       "title": "DLC",
       "icon": "stars",
-      "guideTitle": "Choosing RimWorld DLC for your next colony",
+      "guideTitle": "Choosing DLC for your next colony",
       "summary": "Pick an expansion by deciding what you want to do on a quiet day. Running a school, leading a ritual and flying a workshop into orbit call for different DLC."
     },
     {
       "id": "mods",
       "title": "Mods",
       "icon": "gear",
-      "guideTitle": "RimWorld mods and version checks",
+      "guideTitle": "Mods and version checks",
       "summary": "Before adding a mod to your colony, check its exact release and its required packages. A version warning alone won’t tell you why a game fails to load."
     },
     {
       "id": "guides",
       "title": "Guides",
       "icon": "book",
-      "guideTitle": "RimWorld colony guides",
+      "guideTitle": "Colony survival guides",
       "summary": "If your freezer fails on hot afternoons, check the power draw when every cooler is running. Another cooler can push a working grid over its limit."
     },
     {
       "id": "updates",
       "title": "Updates",
       "icon": "radio",
-      "guideTitle": "RimWorld updates and build numbers",
+      "guideTitle": "Updates and build numbers",
       "summary": "If a fix seems to be missing, compare the full build number and the Steam branch first. Two players on 1.7 can be reading different release notes."
     }
   ],
@@ -162,7 +162,7 @@
     },
     "privacy-policy": {
       "title": "Privacy Policy",
-      "body": "<p><strong>Effective date:</strong> December 18, 2026</p><p>Reading guides requires no account. If you email us, we receive your address and the information you include so we can respond. Please leave out sensitive details.</p><h3>Automatically processed information</h3><p>Hosting, analytics, security and advertising providers may process technical information such as IP address, browser type, device type, pages visited, referring pages, approximate location and timestamps.</p><h3>Cookies and advertising</h3><p>Pages on this network load Google AdSense code. Google and other vendors use advertising cookies where permitted. These let Google and its partners show ads based on previous visits to this site or other websites. They may also process IP addresses and device identifiers to measure ads and detect fraud.</p><p>You can turn off personalized ads in <a href=\"https://www.google.com/settings/ads\">Google Ads Settings</a>. This does not turn off all ads. See <a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses site data</a> and <a href=\"https://optout.aboutads.info/\">choices for participating third parties</a>.</p><p>See the <a href=\"https://gamewikihub.com/privacy-policy\">GameWikiHub privacy policy</a> for network-wide data practices and privacy choices.</p><p>You can block cookies or clear site data in your browser. Clearing data may remove saved preferences and consent choices for that site.</p><h3>Third-party links</h3><p>External links to official resources, stores, community wikis, documentation or mod sites are governed by those sites&apos; own policies.</p><h3>Contact</h3><p>Questions about this policy can be sent through the contact page.</p>"
+      "body": "<p><strong>Effective date:</strong> December 30, 2026</p> <p>You can read these guides without an account.</p> <h3>When you email us</h3> <p>We receive your email address and the details you send so we can respond to corrections and privacy requests. Our contact address forwards messages to a private QQ Mail inbox. Only the site operator currently has access to that inbox.</p> <p>There is no scheduled deletion. Messages may remain in the inbox indefinitely, subject to the mail provider’s retention practices. Please leave out sensitive details.</p> <h3>Automatically processed information</h3> <p>Hosting, analytics, security and advertising providers may process technical information such as IP address, browser type, device type, pages visited, referring pages, approximate location and timestamps.</p> <h3>Cookies and advertising</h3> <p>Pages on this network load Google AdSense code. Google and other vendors use advertising cookies where permitted. These let Google and its partners show ads based on previous visits to this site or other websites. They may also process IP addresses and device identifiers to measure ads and detect fraud.</p> <p>You can turn off personalized ads in <a href=\"https://www.google.com/settings/ads\">Google Ads Settings</a>. This does not turn off all ads. See <a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses site data</a> and <a href=\"https://optout.aboutads.info/\">choices for participating third parties</a>.</p> <p>See the <a href=\"https://gamewikihub.com/privacy-policy#choices\">GameWikiHub privacy policy</a> for network-wide data practices and privacy choices. To change a choice, return to the site where you made it in the same browser and look for Google’s privacy controls. If they are missing, contact us with the page address and your region.</p> <p>You can block cookies or clear site data in your browser. Clearing data may remove saved preferences and consent choices for that site.</p> <h3>Third-party links</h3> <p>External links to official resources, stores, community wikis, documentation or mod sites are governed by those sites&apos; own policies.</p> <h3>Contact</h3> <p>Questions about this policy can be sent through the <a href=\"/contact/\">contact page</a>.</p>"
     },
     "contact": {
       "title": "Contact",

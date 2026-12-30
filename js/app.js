@@ -168,7 +168,7 @@
         <div class="colony-overlay">
           <div class="hero-terminal">
             <span class="kicker">RimWorld 1.7 on PC</span>
-            <h1>RimWorld colony guides</h1>
+            <h1>GameWikiHub Colony Guide</h1>
             <p>Start with the next decision in your save. Plan your first shelter, keep food cold or check where a raid might break through.</p>
             <div class="hero-actions">
               <a href="/getting-started/beginner-guide/">First shelter</a>
@@ -278,7 +278,7 @@
   function renderInfo(slug) {
     const p = D.infoPages[slug];
     if (!p) return render404(slug);
-    main.innerHTML = `${adSlot('banner')}<article class="colony-page"><header class="page-command"><div><div class="breadcrumb">Comms / ${esc(p.title)}</div><h1>${esc(p.title)}</h1></div></header><div class="article-layout"><section class="colony-section">${normalizeBodyLinks(p.body)}</section><aside class="inspection-panel"><b>Site Files</b><a href="/about/">About</a><a href="/privacy-policy/">Privacy Policy</a><a href="/contact/">Contact</a></aside></div>${slug === 'contact' ? '' : sourceNotes(p)}</article>`;
+    main.innerHTML = `${adSlot('banner')}<article class="colony-page"><header class="page-command"><div><div class="breadcrumb">Comms / ${esc(p.title)}</div><h1>${esc(p.title)}</h1></div></header><div class="article-layout"><section class="colony-section">${normalizeBodyLinks(p.body)}</section><aside class="inspection-panel"><b>Site Files</b><a href="/about/">About</a><a href="/privacy-policy/">Privacy Policy</a><a href="/contact/">Contact</a></aside></div>${slug === 'contact' || slug === 'privacy-policy' ? '' : sourceNotes(p)}</article>`;
   }
   function render404(slug) {
     main.innerHTML = `<section class="colony-page"><header class="page-command"><div><h1>Colony Record Missing</h1><p>No archive entry found for <code>${esc(slug)}</code>.</p><p><a href="/">Return to colony command</a></p></div></header></section>`;

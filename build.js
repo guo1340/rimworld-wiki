@@ -43,7 +43,7 @@ global.document = {
 global.localStorage = { getItem: () => null, setItem() {}, removeItem() {} };
 global.history = { pushState() {} };
 let CURRENT = '/';
-global.location = { get pathname() { return CURRENT; }, origin: 'https://rimworld.gamewikihub.com' };
+global.location = { get pathname() { return CURRENT; }, get origin() { return window.WikiData.site.baseUrl; } };
 global.window = { addEventListener() {}, scrollTo() {}, adsbygoogle: [] };
 global.URL = URL;
 global.setTimeout = () => {};
@@ -78,7 +78,7 @@ function headBlock(route) {
     `<meta name="description" content="${escAttr(seo.description)}" />`,
     `<meta name="keywords" content="${escAttr((seo.keywords || []).join(', '))}" />`,
     `<link rel="canonical" href="${escAttr(seo.canonical)}" />`,
-    `<meta property="og:site_name" content="RimWorld Wiki" />`,
+    `<meta property="og:site_name" content="${escAttr(D.site.name)}" />`,
     `<meta property="og:title" content="${escAttr(seo.ogTitle)}" />`,
     `<meta property="og:description" content="${escAttr(seo.ogDescription)}" />`,
     `<meta property="og:type" content="${escAttr(seo.ogType)}" />`,
@@ -153,7 +153,7 @@ function writeSitemap(allRoutes) {
       : [info.page?.lastUpdated, r === '/' ? D.site.homeUpdated : null];
     const modified = [D.site.lastUpdated, ...dates.filter(Boolean)].sort().pop();
     const depth = r.split('/').filter(Boolean).length;
-    return `  <url><loc>${loc}</loc><lastmod>${r === '/privacy-policy' ? '2026-12-18' : modified}</lastmod><changefreq>${r === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r === '/' ? '1.0' : (depth === 1 ? '0.8' : '0.7')}</priority></url>`;
+    return `  <url><loc>${loc}</loc><lastmod>${r === '/privacy-policy' ? '2026-12-30' : modified}</lastmod><changefreq>${r === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r === '/' ? '1.0' : (depth === 1 ? '0.8' : '0.7')}</priority></url>`;
   }).join('\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`, 'utf8');
 }

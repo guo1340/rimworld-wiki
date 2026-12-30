@@ -3,7 +3,7 @@
 A complete planning and content structure document for building a RimWorld-focused standalone wiki site similar in quality and structure to the Project Zomboid wiki project.
 
 Target domain example:
-`https://rimworld.gamewikihub.com/`
+`https://colony.gamewikihub.com/`
 
 ---
 
@@ -871,7 +871,7 @@ The writing should sound like:
 # 15. Homepage Game Card
 
 ```html
-<a class="game-card" href="https://rimworld.gamewikihub.com/">
+<a class="game-card" href="https://colony.gamewikihub.com/">
   <span class="arrow">↗</span>
   <span class="icon">🚀</span>
   <h3>RimWorld</h3>

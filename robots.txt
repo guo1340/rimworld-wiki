@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rimworld.gamewikihub.com/sitemap.xml
+Sitemap: https://colony.gamewikihub.com/sitemap.xml

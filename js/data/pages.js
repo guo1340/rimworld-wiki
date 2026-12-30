@@ -7261,7 +7261,7 @@
     {
       "category": "updates",
       "id": "patch-notes",
-      "title": "Patch Notes for RimWorld 1.7 and 1.6",
+      "title": "Patch Notes for Versions 1.7 and 1.6",
       "summary": "Compare RimWorld 1.7 with 1.6 on PC. Check save compatibility, measure your loading time and identify which bridge changes came before Waylith.",
       "facts": [
         "PC release notes",
@@ -7321,7 +7321,7 @@
     {
       "category": "updates",
       "id": "mod-compatibility",
-      "title": "Checking a Modded Colony on RimWorld 1.7",
+      "title": "Checking a Modded Colony on Version 1.7",
       "summary": "Use a copy of your colony to distinguish a yellow version warning, a graphics issue and a reproducible mod conflict.",
       "facts": [
         "1.7",

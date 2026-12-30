@@ -36,18 +36,18 @@
   function seoFor(route) {
     const info = routeInfo(route);
     const canonical = S.baseUrl + (info.route.endsWith('/') || info.route.endsWith('.html') ? info.route : info.route + '/');
-    let title = S.shortName + ' - Colony Guides and Winter Food Calculator';
+    let title = S.shortName + ' - Winter Food Calculator and Survival Tips';
     let description = S.defaultDescription;
-    let keywords = ['RimWorld wiki', 'RimWorld guide'];
+    let keywords = [S.name, 'colony planning'];
     let ogType = 'website';
     if (info.kind === 'category') {
       title = (info.category.guideTitle || info.category.title) + ' | ' + S.titleSuffix;
       description = (info.category.guideTitle || info.category.id === 'base-building') ? info.category.summary : clip(info.category.summary + ' Practical RimWorld guides with strategy tips, mistakes, FAQ and related links.');
-      keywords = ['RimWorld ' + info.category.title.toLowerCase(), 'RimWorld wiki', 'RimWorld guide'];
+      keywords = ['RimWorld ' + info.category.title.toLowerCase(), S.name, 'colony planning'];
     } else if (info.kind === 'detail') {
       title = info.page.title + ' | ' + S.titleSuffix;
       description = clip(info.page.summary);
-      keywords = ['RimWorld ' + info.page.title.toLowerCase(), 'RimWorld ' + info.category.title.toLowerCase(), 'RimWorld wiki'];
+      keywords = ['RimWorld ' + info.page.title.toLowerCase(), 'RimWorld ' + info.category.title.toLowerCase(), S.name];
       ogType = 'article';
     } else if (info.kind === 'info') {
       title = info.page.title + ' | ' + S.titleSuffix;

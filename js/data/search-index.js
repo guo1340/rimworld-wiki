@@ -587,13 +587,13 @@
       "tags": "For guns already in your armory, measure the lane first. At 30 tiles the assault rifle can engage and the charge rifle cannot. Move the fight to 25 tiles against armor and I would swap them. Ranked by combat assignment. Compare weapons of the same quality. Keep a melee option for a breached door. S tier for an outdoor firing line S tier against armor inside 27 tiles A tier for corridors, S when the approach is short Give the doorway a separate ranking"
     },
     {
-      "title": "Patch Notes for RimWorld 1.7 and 1.6",
+      "title": "Patch Notes for Versions 1.7 and 1.6",
       "sub": "Updates",
       "href": "/updates/patch-notes",
       "tags": "Compare RimWorld 1.7 with 1.6 on PC. Check save compatibility, measure your loading time and identify which bridge changes came before Waylith. PC release notes Waylith Engine Save compatibility Load time comparison Heavy bridges December 3, 2026 · Moving a save to 1.7 How much faster did the game load? October 12, 2026 · Why older instructions mention a beta June 8, 2026 · Three bridge changes in 1.6.4850"
     },
     {
-      "title": "Checking a Modded Colony on RimWorld 1.7",
+      "title": "Checking a Modded Colony on Version 1.7",
       "sub": "Updates",
       "href": "/updates/mod-compatibility",
       "tags": "Use a copy of your colony to distinguish a yellow version warning, a graphics issue and a reproducible mod conflict. 1.7 1.6 fallback Vulkan Mod order The colony opens but a mod is yellow A panel breaks only with two mods enabled The game stops before the menu Textures disappear even in a fresh game"

@@ -4,6 +4,290 @@
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
   "fieldGuides": {
+    "biomes": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Base game biomes",
+      "heading": "Which forest would you pick with Plants 7?",
+      "steps": [
+        [
+          "Compare the wild plants",
+          "Suppose your best grower has Plants 7 and you brought very little medicine. I’d pick temperate forest. Wild healroot can grow there. In a tropical rainforest it doesn’t grow wild, and disease is more common. Once you land, look for plants you can actually harvest before counting on them."
+        ],
+        [
+          "Check the crew",
+          "Sowing healroot takes Plants 8. Adding a second grower at level 7 won’t let either one sow it. If you prefer the rainforest, take someone who meets the requirement and bring medicine for the wait."
+        ],
+        [
+          "Count the growing days",
+          "Even with a qualified grower, allow about 13 days for healroot to mature on ordinary soil or just over 9 days on rich soil. Those estimates assume ideal light and temperature during growth. A ten-day supply might last to the first rich-soil harvest if you sow immediately. On ordinary soil it falls about three days short."
+        ],
+        [
+          "Leave room for delays",
+          "Check when the plants actually went in. Losing a day before sowing leaves only nine days of supplies. Even the rich patch now looks risky."
+        ]
+      ],
+      "groups": [
+        [
+          "Where medicine comes from",
+          [
+            [
+              "biomes",
+              "temperate-forest",
+              "Look for a fertile clearing and wild healroot. Keep your first food crop close enough to harvest in time."
+            ],
+            [
+              "biomes",
+              "jungle",
+              "If you choose tropical rainforest, decide how to divide a limited supply of preventive medicine before anyone gets sick."
+            ]
+          ]
+        ],
+        [
+          "Where shelter comes first",
+          [
+            [
+              "biomes",
+              "desert",
+              "Check how much soil you can farm before choosing a building site. On a hot tile, plan how to cool the first room."
+            ],
+            [
+              "biomes",
+              "tundra",
+              "Compare the growing season with the time until your next harvest. Check the wood supply before relying on fires for heat."
+            ],
+            [
+              "biomes",
+              "ice-sheet",
+              "Look for a steam geyser and a site for an indoor farm. Take food for the wait while you set up heat and light."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Temperate_forest",
+          "label": "Fertile clearings, disease frequency and wild healroot"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Tropical_rainforest",
+          "label": "Disease exposure and absence of wild healroot"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Healroot",
+          "label": "Sowing skill and maturity by soil type"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Plants",
+          "label": "Daily growth hours and fertility"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Desert",
+          "label": "Limited soil and climate variation"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Tundra",
+          "label": "Short seasons and scarce wood"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Ice_sheet",
+          "label": "Steam vents and indoor crops"
+        }
+      ]
+    },
+    "colonists": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Unmodded Work tab",
+      "heading": "Who gets the harvest in before dark?",
+      "steps": [
+        [
+          "Read one row",
+          "Imagine Ari can cook and harvest. Both jobs are ready, no other duties compete and Ari is free to work. With Manual priorities enabled, set Cook and Grow to 2. Cook comes first because it sits to the left of Grow."
+        ],
+        [
+          "Break the tie",
+          "For a harvest that can’t wait, leave Grow at 2 and move Cook to 3. Smaller numbers take precedence, with 1 highest and 4 lowest. A blank disables that job. When Ari next picks between those two jobs, Grow wins."
+        ],
+        [
+          "Cover the stove",
+          "Suppose Bea can cook too. Leave Cook at 2 for Bea while Ari harvests the crop. If Bea needs bed rest, you’re back to one available worker for two jobs. Check the meal supply before letting the harvest occupy Ari all day."
+        ],
+        [
+          "Test one order",
+          "Select Ari and right-click the ripe crop. If the harvest order is missing, check that Grow is enabled and Ari is capable of the work. A direct order can handle one urgent task. Restore the usual priorities once the field is clear."
+        ]
+      ],
+      "groups": [
+        [
+          "Before assigning a specialist",
+          [
+            [
+              "colonists",
+              "skills",
+              "Check whether the job needs a minimum skill before giving it to a trainee."
+            ],
+            [
+              "colonists",
+              "passions",
+              "Use the flames in Bio to compare learning potential when two workers already qualify."
+            ],
+            [
+              "colonists",
+              "traits",
+              "Hard worker and Neurotic both improve work speed. Compare their mental break thresholds before assigning long shifts."
+            ]
+          ]
+        ],
+        [
+          "When a reliable worker struggles",
+          [
+            [
+              "colonists",
+              "health-system",
+              "Check the Health tab for pain and injuries before asking someone to take on a second job."
+            ],
+            [
+              "colonists",
+              "mood-system",
+              "Open Needs and see how close the mood bar is to a break threshold."
+            ],
+            [
+              "colonists",
+              "relationships",
+              "Check both Social tabs after a fight. Compare each colonist’s opinion of the other."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Work",
+          "label": "Manual priorities, job order and direct commands"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Skills",
+          "label": "Work restrictions and passion icons"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Healroot",
+          "label": "An example of a sowing requirement"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Traits",
+          "label": "Work speed and break threshold effects"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Health",
+          "label": "Injuries and pain"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Mood",
+          "label": "Needs and mental break thresholds"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Social",
+          "label": "Individual opinions and fights"
+        }
+      ]
+    },
+    "farming": {
+      "lastUpdated": "2026-12-30",
+      "scope": "RimWorld 1.7 on PC · Base game cooking with rice",
+      "heading": "Why 56 rice might give you only three meals",
+      "steps": [
+        [
+          "Set the kitchen target",
+          "Suppose you want eight simple meals on the shelf. You already have three. With rice as the only ingredient, each meal needs 0.5 nutrition. Each unit supplies 0.05, so five more meals take 50 rice."
+        ],
+        [
+          "Check the bill",
+          "Imagine 36 rice sit beside the stove and 20 more sit outside the bill’s ingredient radius. Hover over the restricted bill to see its reach. If your cook makes one simple meal at a time, the nearby stack covers three meals and leaves six rice. You now have six meals in all."
+        ],
+        [
+          "Move just enough",
+          "Two more meals need 20 rice. With six left by the stove, you only need to move 14 closer. Alternatively, widen the radius to include the other stack. Either way, you can reach eight meals and keep six rice if nobody eats during the count."
+        ],
+        [
+          "Decide whether to sow",
+          "If you find only 49 rice across both stacks, moving food won’t fix it. You’re one rice short of the fifth new meal if rice is all you use. Check for another usable ingredient or a finished meal first, then plan the next harvest."
+        ]
+      ],
+      "groups": [
+        [
+          "Before the next harvest",
+          [
+            [
+              "farming",
+              "crop-guide",
+              "Compare how soon you need food with how much time the growers can spend sowing and harvesting."
+            ],
+            [
+              "farming",
+              "soil-fertility",
+              "Use the rich patch to shorten the wait for a crop. Fertility changes growth speed without increasing the yield per mature plant."
+            ],
+            [
+              "farming",
+              "animal-farming",
+              "Check the pen marker’s grazing and consumption estimates before setting aside more land for food crops."
+            ]
+          ]
+        ],
+        [
+          "After the harvest",
+          [
+            [
+              "farming",
+              "food-types",
+              "Compare how many simple or fine meals you can make from your actual mix of ingredients."
+            ],
+            [
+              "farming",
+              "food-preservation",
+              "If the freezer warms up, sort the food by time left before it spoils."
+            ],
+            [
+              "farming",
+              "winter-food-calculator",
+              "Enter the ready meals and the remaining raw supply separately. Leave out rice you already counted as cooked."
+            ]
+          ]
+        ]
+      ],
+      "references": [
+        {
+          "url": "https://rimworldwiki.com/wiki/Simple_meal",
+          "label": "Ingredient cost of a simple meal"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Rice",
+          "label": "Nutrition per unit of rice"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Bill",
+          "label": "Ingredient radius, highlighting and skipped bills"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Rice_plant",
+          "label": "Harvest time and labor"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Plants",
+          "label": "How soil affects growth and yield"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Pen_marker",
+          "label": "Estimating grazing and consumption"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Fine_meal",
+          "label": "Choosing ingredients for fine meals"
+        },
+        {
+          "url": "https://rimworldwiki.com/wiki/Food",
+          "label": "Storage and spoilage"
+        }
+      ]
+    },
     "factions": {
       "lastUpdated": "2026-12-30",
       "scope": "RimWorld 1.7 on PC · Unmodded factions and a Royalty trade example",

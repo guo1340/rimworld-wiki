@@ -14,7 +14,7 @@
       "title": "Colonists",
       "sub": "Category",
       "href": "/colonists",
-      "tags": "Skills, traits, health, mood, relationships, passions, bionics and pawn management."
+      "tags": "If the cook keeps walking past a field of ripe crops, check the Work tab before replacing your grower. Two jobs set to the same number still have an order."
     },
     {
       "title": "Base Building",
@@ -44,7 +44,7 @@
       "title": "Farming & Food",
       "sub": "Category",
       "href": "/farming",
-      "tags": "Crops, soil fertility, hydroponics, animals, meals, nutrient paste and food preservation."
+      "tags": "Before expanding a rice field, check how much of the harvest your cook can use. A stove can run out of ingredients while the storeroom still looks full."
     },
     {
       "title": "Medical",
@@ -56,7 +56,7 @@
       "title": "Biomes",
       "sub": "Category",
       "href": "/biomes",
-      "tags": "Temperate forest, desert, ice sheet, jungle, tundra and biome-specific survival."
+      "tags": "Choosing between two forest tiles? Check how you’ll replace your starting medicine. Even a long growing season can leave a new colony short."
     },
     {
       "title": "Factions",

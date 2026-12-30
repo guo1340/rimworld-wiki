@@ -47,7 +47,8 @@
       "id": "colonists",
       "title": "Colonists",
       "icon": "pawn",
-      "summary": "Skills, traits, health, mood, relationships, passions, bionics and pawn management."
+      "guideTitle": "RimWorld colonists and work priorities",
+      "summary": "If the cook keeps walking past a field of ripe crops, check the Work tab before replacing your grower. Two jobs set to the same number still have an order."
     },
     {
       "id": "base-building",
@@ -79,7 +80,8 @@
       "id": "farming",
       "title": "Farming & Food",
       "icon": "leaf",
-      "summary": "Crops, soil fertility, hydroponics, animals, meals, nutrient paste and food preservation."
+      "guideTitle": "RimWorld farming and food supplies",
+      "summary": "Before expanding a rice field, check how much of the harvest your cook can use. A stove can run out of ingredients while the storeroom still looks full."
     },
     {
       "id": "medical",
@@ -91,7 +93,8 @@
       "id": "biomes",
       "title": "Biomes",
       "icon": "globe",
-      "summary": "Temperate forest, desert, ice sheet, jungle, tundra and biome-specific survival."
+      "guideTitle": "Choosing a RimWorld biome",
+      "summary": "Choosing between two forest tiles? Check how you’ll replace your starting medicine. Even a long growing season can leave a new colony short."
     },
     {
       "id": "factions",

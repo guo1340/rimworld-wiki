@@ -218,7 +218,7 @@
           </div>
         </div>
       </section>
-      <nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="rimworld" href="https://gamewikihub.com/news/#rimworld">RimWorld news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>
+      <nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="rimworld" href="https://gamewikihub.com/news/#rimworld">RimWorld news on GameWikiHub</a><a href="https://gamewikihub.com/news/feed.xml" type="application/rss+xml">All games RSS</a><a href="/updates/patch-notes/">Patch guide</a></nav>
       <section class="colony-plan" aria-labelledby="pantry-title">
         <h2 id="pantry-title">Can the colony eat if the cook gets sick?</h2>
         <p>Count only ready meals that will stay edible. Leave out caravan supplies and meals your people cannot eat. This quick check budgets two meals per person per day. Adjust that estimate in the full planner.</p>

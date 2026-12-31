@@ -11,7 +11,7 @@
     "defaultDescription": "Plan your first RimWorld colony, estimate winter food, lay out a freezer and identify raids. Find room plans and practical guides for RimWorld 1.7 on PC.",
     "defaultOgImage": "/assets/images/hero/homepage-hero.svg",
     "lastUpdated": "2026-05-24",
-    "homeUpdated": "2026-12-18",
+    "homeUpdated": "2026-12-31",
     "buildStatus": "Core + DLC strategy guidance; verify exact values against your installed version and mod list."
   },
   "sourceRegistry": {
@@ -53,6 +53,7 @@
     },
     {
       "id": "base-building",
+      "lastUpdated": "2026-12-31",
       "title": "Base Building",
       "icon": "base",
       "summary": "Plan a RimWorld base around the routes your colonists use. Compare bedrooms, freezer storage, hospitals, prison cells, defense and firebreaks."

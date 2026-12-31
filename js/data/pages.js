@@ -7442,7 +7442,7 @@
           "url": "https://rimworldwiki.com/wiki/Corn_plant"
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-31",
       "datePublished": "2026-12-17",
       "scope": "RimWorld 1.7 · Unmodded simple meals and outdoor crops"
     }

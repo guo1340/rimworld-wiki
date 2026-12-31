@@ -93,17 +93,19 @@ function headBlock(route) {
 function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
-    html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
+    html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n    <script defer src="/js/winter-food.js?v=20261231"></script>\n  </head>');
   }
+  const decisionPage = route === '/' || route === '/base-building';
+  if (decisionPage) html = html.replace('</head>', '  <link rel="stylesheet" href="/css/colony-plans.css" />\n  </head>');
   const planner = route === '/farming/winter-food-calculator';
   if (planner) {
-    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/winter-food.css" />\n    <script defer src="/js/winter-food.js"></script>\n  </head>');
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/winter-food.css" />\n    <script defer src="/js/winter-food.js?v=20261231"></script>\n  </head>');
   }
   const fields = route === '/farming/crop-guide';
   if (fields) {
     html = html.replace('</head>', '  <link rel="stylesheet" href="/css/field-plan.css" />\n    <script defer src="/js/field-plan.js"></script>\n  </head>');
   }
-  if (planner || fields || M.routeInfo(route).kind === 'info') {
+  if (decisionPage || planner || fields || M.routeInfo(route).kind === 'info') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   html = html.replace(/<!-- rww:head -->[\s\S]*?<!-- \/rww:head -->/, '<!-- rww:head -->\n' + headBlock(route) + '\n    <!-- /rww:head -->');
@@ -149,7 +151,7 @@ function writeSitemap(allRoutes) {
     const loc = M.seoFor(r).canonical;
     const info = M.routeInfo(r);
     const dates = info.kind === 'category'
-      ? D.pages.filter(p => p.category === info.category.id).map(p => p.lastUpdated).concat(D.fieldGuides[info.category.id]?.lastUpdated)
+      ? D.pages.filter(p => p.category === info.category.id).map(p => p.lastUpdated).concat(D.fieldGuides[info.category.id]?.lastUpdated, info.category.lastUpdated)
       : [info.page?.lastUpdated, r === '/' ? D.site.homeUpdated : null];
     const modified = [D.site.lastUpdated, ...dates.filter(Boolean)].sort().pop();
     const depth = r.split('/').filter(Boolean).length;

@@ -27,7 +27,7 @@
     <link rel="stylesheet" href="/css/style.css" />
     <noscript><style>body.is-loading #main > :not(.main-loading-buffer){visibility:visible}.main-loading-buffer{display:none!important}</style></noscript>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23151515'/%3E%3Crect x='16' y='16' width='68' height='68' fill='%23282927' stroke='%23d07a2c' stroke-width='6'/%3E%3Cpath d='M28 42h44M42 28v44M28 58h44' stroke='%23c2a36d' stroke-width='5' stroke-linecap='square'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%236d9ab0'/%3E%3C/svg%3E" />
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/css/colony-plans.css" />
   </head>
   <body class="is-loading">
     <header class="site">
@@ -72,12 +72,22 @@
             <small>Architect menu online - storyteller feed syncing - records unpacking</small>
           </div>
         </div>
-        <div class="ad-slot ad-banner" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;width:100%;height:90px;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453"  data-full-width-responsive="true"></ins></div>
-      <section class="category-command">
+        <section class="category-command">
         <span class="kicker">RimWorld 1.7 on PC</span>
         <h1>Base Building</h1>
         <p>Before drawing walls, mark the route that gets the most traffic. For a kitchen, start at the stove and trace the trip to the food shelf. Leave the aisle clear and put the freezer entrance close to the cook.</p>
         <p>Already have a cold room? If the food is warm, <a href="/guides/efficient-freezer-setups/">check the cooler</a>. If supplies run out before the next harvest, <a href="/farming/winter-food-calculator/">estimate the shortfall</a>.</p>
+      </section>
+      <section class="colony-plan" aria-labelledby="door-title">
+        <h2 id="door-title">Move the door or move the shelf?</h2>
+        <p>Mark the cook’s standing tile (C) and the pickup tile beside the food shelf (F). In these two plans, a wall separates them. Each dot marks a step along the aisle. Count the door (D) and the destination, but skip the starting tile.</p>
+        <div class="tile-pair">
+          <figure><figcaption>Offset door · 10 steps</figcaption><div class="tile-plan" aria-hidden="true"><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-w"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-C">C</span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-w"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-F">F</span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-p">•</span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-w"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-p">•</span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-p">•</span><span class="tile-p">•</span><span class="tile-p">•</span><span class="tile-D">D</span><span class="tile-p">•</span><span class="tile-p">•</span><span class="tile-p">•</span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-w"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span></div></figure>
+          <figure><figcaption>Aligned door · 6 steps</figcaption><div class="tile-plan" aria-hidden="true"><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-w"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-C">C</span><span class="tile-p">•</span><span class="tile-p">•</span><span class="tile-D">D</span><span class="tile-p">•</span><span class="tile-p">•</span><span class="tile-F">F</span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-w"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-w"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-w"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span><span class="tile-e"></span></div></figure>
+        </div>
+        <p>The two work tiles are six columns apart. A doorway two rows below them adds two steps down and two back up. Align it with both work tiles and a round trip falls from 20 steps to 12. Six ingredient runs save 48 steps.</p>
+        <p>Try moving the shelf first if rebuilding would open a cold room. Mark the new pickup tile and count again. If you still have to turn twice to reach the doorway, try a new door position on paper before changing the wall.</p>
+        <p>This sketch counts horizontal and vertical moves only. Diagonal travel, <a href="https://rimworldwiki.com/wiki/Door">door opening time</a> and <a href="https://rimworldwiki.com/wiki/Temperature">heat exchange</a> can change the tradeoff. Watch one real cooking bill before committing materials.</p>
       </section>
       <section class="building-group">
           <h2 class="panel-title">Shelter and sleep</h2>
@@ -103,7 +113,6 @@
             <a class="blueprint-card" href="/base-building/killboxes/"><h3>Build a 9 × 12 Starter Killbox</h3><p>Trace the approach to four firing positions and check the retreat route.</p><small>9 tiles wide / 12 rows deep</small></a><a class="blueprint-card" href="/base-building/fire-safety/"><h3>Fire Safety for Fields and Storerooms</h3><p>Measure a field firebreak and compare the trigger and spray distances of a firefoam popper.</p><small>Firebreak width · 2 tiles / Concrete · 1 steel per tile</small></a>
           </div>
         </section>
-      <div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
       </main>
       <aside class="right" id="rightNav"><div class="panel-title">Colony planning</div>
       <a class="alert-card red" href="/getting-started/first-week-survival/">Plan the first seven days</a>

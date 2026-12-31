@@ -28,6 +28,7 @@
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
   function loadAds() {
+    if (route() === '/' || route() === '/base-building') return;
     if (!window.adsbygoogle) return;
     document.querySelectorAll('.adsbygoogle:not([data-adsbygoogle-status])').forEach(() => {
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
@@ -161,7 +162,7 @@
       ['efficient-freezer-setups', 'Freezer warming up?', 'Trace the cooler exhaust and door traffic.'],
       ['hospital-design', 'Wounded after a raid?', 'Set up a ward and leave space for a monitor.'],
       ['power-grid-design', 'Short on power?', 'Estimate how long the batteries can cover the gap.'],
-      ['best-mods', 'Picking your first mod?', 'Compare injury warnings with guest management.']
+      ['best-mods', 'Picking your first mod?', 'Compare a detailed character display with guest management.']
     ];
     main.innerHTML = `<section class="colony-hero task-hero">
         <img src="/assets/images/hero/homepage-hero.svg" alt="" />
@@ -180,8 +181,26 @@
         </div>
       </section>
       <nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="rimworld" href="https://gamewikihub.com/news/#rimworld">RimWorld news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>
-      ${adSlot('banner')}
-      <a class="planner-link" href="/farming/winter-food-calculator/"><b>Winter food calculator</b><span>Enter your meals, raw food and days until harvest. Estimate the shortage and how many tiles to plant.</span><strong>Plan supplies &rarr;</strong></a>
+      <section class="colony-plan" aria-labelledby="pantry-title">
+        <h2 id="pantry-title">Can the colony eat if the cook gets sick?</h2>
+        <p>Count only ready meals that will stay edible. Leave out caravan supplies and meals your people cannot eat. This quick check budgets two meals per person per day. Adjust that estimate in the full planner.</p>
+        <form id="pantry" hidden>
+          <div class="pantry-fields">
+            <label>People<input name="people" type="number" min="1" max="1000" required value="3"></label>
+            <label>Days without cooking<input name="days" type="number" min="0" max="600" required value="5"></label>
+            <label>Ready meals<input name="ready" type="number" min="0" max="10000000" required value="22"></label>
+          </div>
+          <p id="pantry-answer" role="status"></p>
+          <div class="pantry-actions">
+            <a id="pantry-next" href="/farming/winter-food-calculator/">Use these numbers in the winter food calculator &rarr;</a>
+            <button type="reset">Reset example</button>
+          </div>
+        </form>
+        <h3>Can 80 rice cover the last eight meals?</h3>
+        <p>Three people need 30 meals for five days at this rate. With 22 ready, you can feed all three for three full days with four meals left. The fifth day ends eight meals short.</p>
+        <p>If you still have time to cook, turn 80 rice into eight <a href="https://rimworldwiki.com/wiki/Simple_meal">simple meals</a> before the break. That closes the gap exactly. If cooking has already stopped, count those 80 rice separately and look for eight ready meals instead.</p>
+        <p>For a longer winter, use the <a href="/farming/winter-food-calculator/">winter food calculator</a>. Replace the break length with days until food reaches storage, then add a reserve and any ingredients you can cook.</p>
+      </section>
       <section class="home-tasks" aria-labelledby="task-heading">
         <h2 id="task-heading" class="panel-title">What needs attention?</h2>
         <div class="blueprint-grid">
@@ -196,10 +215,14 @@
         <div class="blueprint-grid">
           ${D.categories.map(c => `<a class="blueprint-card" href="${esc(categoryHref(c.id))}"><h3>${esc(c.title)}</h3><p>${esc(topics[c.id] || c.summary)}</p><small>${pagesIn(c.id).length} pages &rarr;</small></a>`).join('')}
         </div>
-      </section>
-      ${adSlot('in-article')}`;
+      </section>`;
   }
 
+  // Each pair illustrates a measured route, independent of the game's pathfinding.
+  function kitchenRoute(name, rows) {
+    return `<figure><figcaption>${name}</figcaption><div class="tile-plan" aria-hidden="true">${rows.join('').split('').map(cell =>
+      `<span class="tile-${cell}">${({C:'C', F:'F', D:'D', p:'•'})[cell] || ''}</span>`).join('')}</div></figure>`;
+  }
   function renderBuildingPlans(c) {
     const groups = [
       ['Shelter and sleep', [
@@ -219,12 +242,22 @@
         ['fire-safety', 'Measure a field firebreak and compare the trigger and spray distances of a firefoam popper.']
       ]]
     ];
-    main.innerHTML = `${adSlot('banner')}
-      <section class="category-command">
+    main.innerHTML = `<section class="category-command">
         <span class="kicker">RimWorld 1.7 on PC</span>
         <h1>${esc(c.title)}</h1>
         <p>Before drawing walls, mark the route that gets the most traffic. For a kitchen, start at the stove and trace the trip to the food shelf. Leave the aisle clear and put the freezer entrance close to the cook.</p>
         <p>Already have a cold room? If the food is warm, <a href="/guides/efficient-freezer-setups/">check the cooler</a>. If supplies run out before the next harvest, <a href="/farming/winter-food-calculator/">estimate the shortfall</a>.</p>
+      </section>
+      <section class="colony-plan" aria-labelledby="door-title">
+        <h2 id="door-title">Move the door or move the shelf?</h2>
+        <p>Mark the cook’s standing tile (C) and the pickup tile beside the food shelf (F). In these two plans, a wall separates them. Each dot marks a step along the aisle. Count the door (D) and the destination, but skip the starting tile.</p>
+        <div class="tile-pair">
+          ${kitchenRoute('Offset door · 10 steps', ['eeeeweeee','eCeeweeFe','epeeweepe','epppDpppe','eeeeweeee'])}
+          ${kitchenRoute('Aligned door · 6 steps', ['eeeeweeee','eCppDppFe','eeeeweeee','eeeeweeee','eeeeweeee'])}
+        </div>
+        <p>The two work tiles are six columns apart. A doorway two rows below them adds two steps down and two back up. Align it with both work tiles and a round trip falls from 20 steps to 12. Six ingredient runs save 48 steps.</p>
+        <p>Try moving the shelf first if rebuilding would open a cold room. Mark the new pickup tile and count again. If you still have to turn twice to reach the doorway, try a new door position on paper before changing the wall.</p>
+        <p>This sketch counts horizontal and vertical moves only. Diagonal travel, <a href="https://rimworldwiki.com/wiki/Door">door opening time</a> and <a href="https://rimworldwiki.com/wiki/Temperature">heat exchange</a> can change the tradeoff. Watch one real cooking bill before committing materials.</p>
       </section>
       ${groups.map(([heading, cards]) => `<section class="building-group">
           <h2 class="panel-title">${esc(heading)}</h2>
@@ -234,8 +267,7 @@
               return `<a class="blueprint-card" href="${esc(routeHref(c.id, id))}"><h3>${esc(p.title)}</h3><p>${esc(advice)}</p><small>${esc(p.facts.slice(0, 2).join(' / '))}</small></a>`;
             }).join('')}
           </div>
-        </section>`).join('\n      ')}
-      ${adSlot('in-article')}`;
+        </section>`).join('\n      ')}`;
   }
   function renderFieldGuide(c, guide) {
     main.innerHTML = `${adSlot('banner')}

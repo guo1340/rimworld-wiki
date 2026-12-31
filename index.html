@@ -27,8 +27,9 @@
     <link rel="stylesheet" href="/css/style.css" />
     <noscript><style>body.is-loading #main > :not(.main-loading-buffer){visibility:visible}.main-loading-buffer{display:none!important}</style></noscript>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23151515'/%3E%3Crect x='16' y='16' width='68' height='68' fill='%23282927' stroke='%23d07a2c' stroke-width='6'/%3E%3Cpath d='M28 42h44M42 28v44M28 58h44' stroke='%23c2a36d' stroke-width='5' stroke-linecap='square'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%236d9ab0'/%3E%3C/svg%3E" />
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428" crossorigin="anonymous"></script>
     <script defer src="/js/hub-news.js"></script>
+    <script defer src="/js/winter-food.js?v=20261231"></script>
+    <link rel="stylesheet" href="/css/colony-plans.css" />
   </head>
   <body class="is-loading">
     <header class="site">
@@ -90,12 +91,30 @@
         </div>
       </section>
       <nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="rimworld" href="https://gamewikihub.com/news/#rimworld">RimWorld news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>
-      <div class="ad-slot ad-banner" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;width:100%;height:90px;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453"  data-full-width-responsive="true"></ins></div>
-      <a class="planner-link" href="/farming/winter-food-calculator/"><b>Winter food calculator</b><span>Enter your meals, raw food and days until harvest. Estimate the shortage and how many tiles to plant.</span><strong>Plan supplies &rarr;</strong></a>
+      <section class="colony-plan" aria-labelledby="pantry-title">
+        <h2 id="pantry-title">Can the colony eat if the cook gets sick?</h2>
+        <p>Count only ready meals that will stay edible. Leave out caravan supplies and meals your people cannot eat. This quick check budgets two meals per person per day. Adjust that estimate in the full planner.</p>
+        <form id="pantry" hidden>
+          <div class="pantry-fields">
+            <label>People<input name="people" type="number" min="1" max="1000" required value="3"></label>
+            <label>Days without cooking<input name="days" type="number" min="0" max="600" required value="5"></label>
+            <label>Ready meals<input name="ready" type="number" min="0" max="10000000" required value="22"></label>
+          </div>
+          <p id="pantry-answer" role="status"></p>
+          <div class="pantry-actions">
+            <a id="pantry-next" href="/farming/winter-food-calculator/">Use these numbers in the winter food calculator &rarr;</a>
+            <button type="reset">Reset example</button>
+          </div>
+        </form>
+        <h3>Can 80 rice cover the last eight meals?</h3>
+        <p>Three people need 30 meals for five days at this rate. With 22 ready, you can feed all three for three full days with four meals left. The fifth day ends eight meals short.</p>
+        <p>If you still have time to cook, turn 80 rice into eight <a href="https://rimworldwiki.com/wiki/Simple_meal">simple meals</a> before the break. That closes the gap exactly. If cooking has already stopped, count those 80 rice separately and look for eight ready meals instead.</p>
+        <p>For a longer winter, use the <a href="/farming/winter-food-calculator/">winter food calculator</a>. Replace the break length with days until food reaches storage, then add a reserve and any ingredients you can cook.</p>
+      </section>
       <section class="home-tasks" aria-labelledby="task-heading">
         <h2 id="task-heading" class="panel-title">What needs attention?</h2>
         <div class="blueprint-grid">
-          <a class="blueprint-card" href="/getting-started/first-week-survival/"><span class="room-code">Getting Started</span><h3>Just landed?</h3><p>Assign jobs and plan for a late first harvest.</p><small>Open guide &rarr;</small></a><a class="blueprint-card" href="/base-building/storage-systems/"><span class="room-code">Base Building</span><h3>Rice still outside?</h3><p>Check shelf space and hauling priorities.</p><small>Open guide &rarr;</small></a><a class="blueprint-card" href="/guides/efficient-freezer-setups/"><span class="room-code">Guides</span><h3>Freezer warming up?</h3><p>Trace the cooler exhaust and door traffic.</p><small>Open guide &rarr;</small></a><a class="blueprint-card" href="/base-building/hospital-design/"><span class="room-code">Base Building</span><h3>Wounded after a raid?</h3><p>Set up a ward and leave space for a monitor.</p><small>Open guide &rarr;</small></a><a class="blueprint-card" href="/power/power-grid-design/"><span class="room-code">Power</span><h3>Short on power?</h3><p>Estimate how long the batteries can cover the gap.</p><small>Open guide &rarr;</small></a><a class="blueprint-card" href="/mods/best-mods/"><span class="room-code">Mods</span><h3>Picking your first mod?</h3><p>Compare injury warnings with guest management.</p><small>Open guide &rarr;</small></a>
+          <a class="blueprint-card" href="/getting-started/first-week-survival/"><span class="room-code">Getting Started</span><h3>Just landed?</h3><p>Assign jobs and plan for a late first harvest.</p><small>Open guide &rarr;</small></a><a class="blueprint-card" href="/base-building/storage-systems/"><span class="room-code">Base Building</span><h3>Rice still outside?</h3><p>Check shelf space and hauling priorities.</p><small>Open guide &rarr;</small></a><a class="blueprint-card" href="/guides/efficient-freezer-setups/"><span class="room-code">Guides</span><h3>Freezer warming up?</h3><p>Trace the cooler exhaust and door traffic.</p><small>Open guide &rarr;</small></a><a class="blueprint-card" href="/base-building/hospital-design/"><span class="room-code">Base Building</span><h3>Wounded after a raid?</h3><p>Set up a ward and leave space for a monitor.</p><small>Open guide &rarr;</small></a><a class="blueprint-card" href="/power/power-grid-design/"><span class="room-code">Power</span><h3>Short on power?</h3><p>Estimate how long the batteries can cover the gap.</p><small>Open guide &rarr;</small></a><a class="blueprint-card" href="/mods/best-mods/"><span class="room-code">Mods</span><h3>Picking your first mod?</h3><p>Compare a detailed character display with guest management.</p><small>Open guide &rarr;</small></a>
         </div>
       </section>
       <section class="home-topics" aria-labelledby="topic-heading">
@@ -104,7 +123,6 @@
           <a class="blueprint-card" href="/getting-started/"><h3>Getting Started</h3><p>Choose a scenario, plan the first week and check your colony’s wealth.</p><small>5 pages &rarr;</small></a><a class="blueprint-card" href="/colonists/"><h3>Colonists</h3><p>Look up skills, passions, traits, mood and relationships.</p><small>6 pages &rarr;</small></a><a class="blueprint-card" href="/base-building/"><h3>Base Building</h3><p>Compare room layouts, storage capacity and building costs.</p><small>8 pages &rarr;</small></a><a class="blueprint-card" href="/combat/"><h3>Combat</h3><p>Identify a raid and review cover, weapons and armor.</p><small>8 pages &rarr;</small></a><a class="blueprint-card" href="/research/"><h3>Research</h3><p>Find the research tree and compare benches.</p><small>3 pages &rarr;</small></a><a class="blueprint-card" href="/power/"><h3>Power</h3><p>Plan battery capacity and compare electricity sources.</p><small>6 pages &rarr;</small></a><a class="blueprint-card" href="/farming/"><h3>Farming &amp; Food</h3><p>Choose crops for your soil and count meals for winter.</p><small>6 pages &rarr;</small></a><a class="blueprint-card" href="/medical/"><h3>Medical</h3><p>Find guides to disease, injuries and surgery.</p><small>5 pages &rarr;</small></a><a class="blueprint-card" href="/biomes/"><h3>Biomes</h3><p>Plan for the tundra, desert, ice sheet or temperate forest.</p><small>5 pages &rarr;</small></a><a class="blueprint-card" href="/factions/"><h3>Factions</h3><p>Look up pirates, outlanders and the Empire.</p><small>6 pages &rarr;</small></a><a class="blueprint-card" href="/storyteller-ai/"><h3>Storyteller AI</h3><p>Compare Cassandra Classic, Phoebe Chillax and Randy Random.</p><small>3 pages &rarr;</small></a><a class="blueprint-card" href="/dlc/"><h3>DLC</h3><p>Browse Royalty, Ideology, Biotech and Anomaly.</p><small>5 pages &rarr;</small></a><a class="blueprint-card" href="/mods/"><h3>Mods</h3><p>Check RimHUD and Hospitality (Continued) before installing.</p><small>6 pages &rarr;</small></a><a class="blueprint-card" href="/guides/"><h3>Guides</h3><p>Troubleshoot a freezer or rethink a defensive layout.</p><small>10 pages &rarr;</small></a><a class="blueprint-card" href="/updates/"><h3>Updates</h3><p>Read patch notes and check mod compatibility.</p><small>2 pages &rarr;</small></a>
         </div>
       </section>
-      <div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
       </main>
       <aside class="right" id="rightNav"><div class="panel-title">Colony planning</div>
       <a class="alert-card red" href="/getting-started/first-week-survival/">Plan the first seven days</a>

@@ -1,0 +1,35 @@
+.colony-plan {
+  padding: clamp(14px, 2vw, 26px);
+  margin: 16px 0;
+  background: var(--panel);
+  border: 1px solid var(--line2);
+  border-top: 3px solid var(--orange);
+}
+.colony-plan h2, .colony-plan h3 { font-family: var(--font-head); margin: 0; line-height: 1.2; }
+.colony-plan h2 { font-size: clamp(23px, 3vw, 32px); }
+.colony-plan h3 { font-size: 20px; margin-top: 20px; }
+.colony-plan p { color: var(--text); line-height: 1.6; margin: 10px 0; max-width: 75ch; }
+.colony-plan a { color: #ffc38a; text-decoration: underline; text-underline-offset: 3px; }
+.colony-plan [hidden] { display: none; }
+#pantry { padding: 14px; background: var(--bg); border: 1px solid var(--line); }
+.pantry-fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 145px), 1fr)); gap: 12px; }
+.pantry-fields label { display: flex; flex-direction: column; justify-content: space-between; gap: 5px; color: var(--muted); font-size: 14px; }
+#pantry input, #pantry button {
+  background: var(--panel2); border: 1px solid var(--line2); font: inherit;
+  color: var(--text); padding: 8px 10px; min-height: 44px; font-size: 16px;
+}
+#pantry input { width: 100%; min-width: 0; color-scheme: dark; }
+#pantry button { cursor: pointer; }
+#pantry input[aria-invalid=true] { border-color: #f99; }
+#pantry-answer { color: #fed6a4; font-size: 19px; font-weight: 700; }
+.pantry-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+.pantry-actions a { max-width: 34ch; line-height: 1.45; }
+.tile-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 222px), 1fr)); gap: 16px; margin: 16px 0; }
+.tile-pair figure { margin: 0; min-width: 0; }
+.tile-pair figcaption { font-weight: 700; margin-bottom: 8px; }
+.tile-plan { display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px; background: #171814; padding: 4px; max-width: 380px; }
+.tile-plan span { display: grid; place-items: center; aspect-ratio: 1; line-height: 1; background: #353831; font-weight: 700; }
+.tile-plan .tile-w { background: repeating-linear-gradient(135deg, #817668 0 4px, #63594d 4px 8px); }
+.tile-plan .tile-p { background: #60412b; color: #ffd29f; }
+.tile-plan .tile-D { background: #f1b469; color: #1c1812; }
+.tile-plan :is(.tile-C,.tile-F) { background: #b3d3de; color: #151515; }

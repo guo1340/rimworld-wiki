@@ -4,3 +4,4 @@
 /.dev.vars*
 /.github/
 /templates/base.html
+/templates/404.html

@@ -105,7 +105,7 @@ function buildPage(template, route) {
   if (fields) {
     html = html.replace('</head>', '  <link rel="stylesheet" href="/css/field-plan.css" />\n    <script defer src="/js/field-plan.js"></script>\n  </head>');
   }
-  if (decisionPage || planner || fields || M.routeInfo(route).kind === 'info') {
+  if (route === '/factions/pirates' || decisionPage || planner || fields || M.routeInfo(route).kind === 'info') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   html = html.replace(/<!-- rww:head -->[\s\S]*?<!-- \/rww:head -->/, '<!-- rww:head -->\n' + headBlock(route) + '\n    <!-- /rww:head -->');
@@ -130,7 +130,8 @@ function applyChrome(html, chrome) {
     .replace('{{footer}}', readPartial('footer'))
     .replace('{{sidebarLeft}}', renderPartial('sidebar-left', chrome))
     .replace('{{sidebarRight}}', renderPartial('sidebar-right', chrome))
-    .replace('{{main}}', chrome.main || '');
+    .replace('{{main}}', chrome.main || '')
+    .replace(/\n +\n(?= +<section class="category-command">)/, '\n\n');
 }
 function normalizeInternalLinks(html) {
   return html.replace(/href="(\/[^"#?]*)"/g, (match, href) => {

@@ -23,7 +23,9 @@
   const normalizeBodyLinks = (html) => String(html || '').replace(/href="(\/[^"#?.]*[^"#?\/])"/g, (m, href) => `href="${hrefFor(href)}"`);
 
   function adSlot(kind) {
-    if (route() === '/farming/crop-guide' || route() === '/farming/winter-food-calculator' || D.infoPages[route().split('/')[1]]) return '';
+    // Keep the home feature break and the separate end-of-article slot.
+    if (kind === 'banner' && route() !== '/') return '';
+    if (route() === '/factions/pirates' || route() === '/farming/crop-guide' || route() === '/farming/winter-food-calculator' || D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }

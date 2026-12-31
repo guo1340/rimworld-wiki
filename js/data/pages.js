@@ -5256,8 +5256,12 @@
       ],
       "sections": [
         {
-          "h": "Read the raiders, not the technology label",
+          "h": "Read the equipment before choosing cover",
           "body": "<p>Pirates have a spacer technology rating, but their equipment can resemble industrial outlanders. Inspect the approaching group for guns, close fighters and incendiary launchers. A shooter with a short-range weapon presents a different threat from someone who can set the entrance on fire.</p>"
+        },
+        {
+          "h": "One entrance, two different raids",
+          "body": "<p>Picture a wooden stockroom beside your main gate. A second path leads from the fields to a side door. Pause and select the approaching pirates one at a time. Start with the equipment you can actually see.</p><ul><li><strong>You spot a launcher that starts fires.</strong> Bring the field worker through the side door if the path is clear. Choose a firing position away from the stockroom. If the gate catches fire, can the last defender leave without crossing the burning tiles?</li><li><strong>You see a shotgun and a melee weapon instead.</strong> Check the blind corner beside the gate. A shooter holding that corner might meet the melee attacker first. Pull the shooter back until a second defender can see the approach.</li></ul><p>Compare the two plans before unpausing. In the first, mark the escape path. In the second, mark where the approaching fighter comes into view. Recheck if another group enters from a different direction.</p>"
         },
         {
           "h": "Pick a position that survives the first exchange",
@@ -5286,7 +5290,7 @@
         "communityWiki",
         "officialSite"
       ],
-      "lastUpdated": "2026-12-21",
+      "lastUpdated": "2026-12-31",
       "scope": "Unmodded PC game, ordinary pirate gangs and standard recruitment. Special factions and DLC conversion methods excluded.",
       "references": [
         {

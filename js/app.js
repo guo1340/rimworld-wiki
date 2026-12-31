@@ -31,10 +31,46 @@
   }
   function loadAds() {
     if (route() === '/' || route() === '/base-building') return;
-    if (!window.adsbygoogle) return;
-    document.querySelectorAll('.adsbygoogle:not([data-adsbygoogle-status])').forEach(() => {
-      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
-    });
+    if (window.__GW_PRERENDER__) return;
+    const script = document.querySelector('script[src*="/pagead/js/adsbygoogle.js"]');
+    if (!script) return;
+
+    // The asynchronous library and the initial loading screen can finish in either order.
+    function start() {
+      const pending = new Map();
+      for (const unit of document.querySelectorAll('.ad-slot > ins.adsbygoogle:not([data-adsbygoogle-status])')) {
+        pending.set(unit.parentElement, unit);
+        // A push selects the next unit in DOM order. Do not let a hidden
+        // sidebar take the request intended for an article.
+        unit.remove();
+      }
+      if (!pending.size) return;
+      const observer = window.ResizeObserver ? new ResizeObserver(requestVisible) : null;
+      const reveal = new MutationObserver(requestVisible);
+      function requestVisible() {
+        if (document.documentElement.classList.contains('loading') || document.body.classList.contains('is-loading')) return;
+        for (const [box, unit] of pending) {
+          if (!box.isConnected || !box.clientWidth || getComputedStyle(box).visibility !== 'visible') continue;
+          pending.delete(box);
+          if (observer) observer.unobserve(box);
+          box.appendChild(unit);
+          try { window.adsbygoogle.push({}); } catch (e) { /* Ads unavailable. */ }
+        }
+        if (!pending.size) {
+          reveal.disconnect();
+          window.removeEventListener('resize', requestVisible);
+        }
+      }
+      if (observer) pending.forEach((unit, box) => observer.observe(box));
+      else window.addEventListener('resize', requestVisible);
+      for (const node of [document.documentElement, document.body]) {
+        reveal.observe(node, { attributes: true, attributeFilter: ['class'] });
+      }
+      requestVisible();
+    }
+
+    if (window.adsbygoogle) start();
+    else script.addEventListener('load', start, { once: true });
   }
   function revealMainContent() {
     const body = document.body;
@@ -329,7 +365,7 @@
     else if (seg.length === 2) renderDetail(seg[0], seg[1]);
     else render404(r);
     applySeo(r);
-    setTimeout(loadAds, 100);
+    setTimeout(loadAds, 0);
     revealMainContent();
   }
   function go(path) {
@@ -413,7 +449,7 @@
   if (window.__GW_PRERENDER__) {
     navigate();
   } else {
-    setTimeout(loadAds, 100);
+    setTimeout(loadAds, 0);
     revealMainContent();
   }
 })();

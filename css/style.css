@@ -458,6 +458,8 @@ aside.right .alert-card {
 .source-notes a:hover { color: var(--orange); }
 .src-meta { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 6px 0; font-size: 12px; }
 .ad-slot {
+  width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -467,11 +469,13 @@ aside.right .alert-card {
   background: rgba(17,17,17,.7);
   border: 1px dashed rgba(183,155,104,.32);
 }
+/* Give each unit a measurable width and room to grow after the initial request. */
+.ad-slot > ins.adsbygoogle { width: 100%; flex: none; }
 .ad-label { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: 1.6px; }
-.ad-banner { min-height: 90px; max-height: 90px; overflow: hidden; }
-.ad-rectangle { min-height: 250px; max-height: 250px; overflow: hidden; }
-.ad-half-page { min-height: 600px; max-height: 600px; overflow: hidden; }
-.ad-in-article { min-height: 280px; max-height: 280px; overflow: hidden; }
+.ad-banner { min-height: 90px; }
+.ad-rectangle { min-height: 250px; }
+.ad-half-page { min-height: 600px; }
+.ad-in-article { min-height: 280px; }
 footer.site { border-top: 2px solid var(--orange); background: #111; color: var(--muted); text-align: center; padding: 34px 20px; }
 .footer-tagline { color: var(--orange); font: 800 27px var(--font-head); }
 .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 8px 0; }

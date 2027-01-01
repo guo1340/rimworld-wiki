@@ -94,6 +94,14 @@ function headBlock(route) {
 function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
+    // The landing page already contains the article and navigation. Only the
+    // interactive controls need to wait for app.js to finish initializing.
+    html = html.replace('</head>', `  <style>
+      body.is-loading #main > :not(.main-loading-buffer) { visibility: visible; }
+      body.is-loading .main-loading-buffer { display: none; }
+      body.is-loading header.site :is(.search, .menu-toggle) { visibility: hidden; }
+    </style>
+  </head>`);
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n    <script defer src="/js/winter-food.js?v=20261231"></script>\n  </head>');
   }
   const decisionPage = route === '/' || route === '/base-building';

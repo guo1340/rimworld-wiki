@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-gwh-static>
   <head>
     <meta charset="UTF-8" />
     <base href="/" />
@@ -29,8 +29,18 @@
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23151515'/%3E%3Crect x='16' y='16' width='68' height='68' fill='%23282927' stroke='%23d07a2c' stroke-width='6'/%3E%3Cpath d='M28 42h44M42 28v44M28 58h44' stroke='%23c2a36d' stroke-width='5' stroke-linecap='square'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%236d9ab0'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="/css/field-plan.css" />
     <script defer src="/js/field-plan.js"></script>
-  </head>
-  <body class="is-loading">
+  <style id="gwh-static">
+    html[data-gwh-static] .main-loading-buffer { display: none !important; }
+    body.is-loading #main > :not(.main-loading-buffer) { visibility: visible; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(header .search, #menuToggle) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>
+</head>
+  <body>
     <header class="site">
   <a class="logo" href="/">
     <span class="logo-mark" aria-hidden="true">CG</span>
@@ -111,7 +121,7 @@
   </details>
 </section>
 <div class="article-layout"><div><section class="colony-section"><h3><span>01</span>How long can you wait for food?</h3><p>Count the meals your colonists can eat today and divide by roughly two per ordinary adult per day. Three people with 24 meals have about four days. Even rice on ordinary soil takes about five and a half days under good conditions, starting when the seed goes in. Get another food source moving today. A larger field cannot bring tomorrow’s harvest forward.</p><p>Select a growing zone and check its growing period. Use the shorter of two windows when choosing a first crop. How long until the pantry empties? How long until the weather usually turns? If either window is too short for rice, look for ripe wild berries, a hunt your colony can handle or food for sale.</p></section><section class="colony-section"><h3><span>02</span>What one planting buys you</h3><p>These estimates for unmodded RimWorld 1.7 assume 100% soil fertility, ideal temperature and light during growing hours, nightly plant rest and full harvest yield. Sowing, hauling and cooking take extra time.</p><table><thead><tr><th scope="col">Crop</th><th scope="col">Days to mature</th><th scope="col">Units per plant</th></tr></thead><tbody><tr><th scope="row">Rice</th><td>5.54</td><td>6</td></tr><tr><th scope="row">Potatoes</th><td>10.71</td><td>11</td></tr><tr><th scope="row">Corn</th><td>20.86</td><td>22</td></tr></tbody></table><p>With 12 good days left, rice leaves time for a late start. Potatoes have little margin on ordinary soil and take about 12.17 days on stony ground. Corn needs longer even on rich soil. The <a href="/farming/soil-fertility/">soil comparison</a> shows how to use a mixed field.</p></section><section class="colony-section"><h3><span>03</span>Size the first rice field for three adults</h3><p>Suppose the cook makes simple meals from rice alone. Six meals a day cost 60 rice. A six-day supply takes 360 rice, or 60 mature plants at six rice each. A 6 × 10 plot meets that target only if every harvest succeeds. It also leaves almost no time for the next planting.</p><p>Try two 5 × 8 plots instead. Together they can yield 480 rice, enough for 48 simple meals, or eight days at this rate. Losing a quarter of that harvest leaves the original six days. You still need to feed everyone until the first crop comes in. Check the actual yield after hauling and resize the next planting if your difficulty or growers reduce it.</p></section><section class="colony-section"><h3><span>04</span>Switch part of the field to corn</h3><p>Once the pantry can cover a longer wait, leave one rice plot in production and give the next available block to corn. Each 40-tile corn harvest can supply 880 units, compared with 240 for the same area of rice. Corn takes nearly four times as long. Its advantage is fewer trips to sow and harvest, valuable when the grower also builds or treats patients.</p><p>If the harvest lands just before winter, include spring’s first growing cycle in the <a href="/farming/winter-food-calculator/">winter food calculator</a>. The first day warm enough to plant is still a hungry day.</p></section><section class="colony-section"><h3><span>05</span>Keep one field working if blight hits</h3><p>Where space allows, leave four empty tiles between the nearest plants of separate blocks. That limits spread from plant to plant, although the initial event can still hit more than one block. Select an infected plant, use <strong>Cut all blight</strong>, and give someone Plant Cut work. Check again after they finish. Later infections can escape the original order.</p></section><div class="related-orders"><a href="/farming/winter-food-calculator/">Winter food calculator</a><a href="/farming/soil-fertility/">Soil fertility and growth rates</a><a href="/farming/food-types/">Meal choices and cooking bills</a><a href="/getting-started/first-week-survival/">First week survival</a><a href="/farming/animal-farming/">How Many Animals Can Your Pen Feed?</a></div><aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>RimWorld 1.7 · Unmodded game</span><span>Updated <time datetime="2026-12-18">2026-12-18</time></span></div><ul><li><a href="https://ludeon.com/blog/2026/12/update-1-7-is-out-now/">Ludeon Studios · RimWorld 1.7 release and compatibility</a></li><li><a href="https://rimworldwiki.com/wiki/Rice_plant">Rice plant · RimWorld Wiki</a></li><li><a href="https://rimworldwiki.com/wiki/Potato_plant">Potato plant · RimWorld Wiki</a></li><li><a href="https://rimworldwiki.com/wiki/Corn_plant">Corn plant · RimWorld Wiki</a></li><li><a href="https://rimworldwiki.com/wiki/Growing_zone">Growing zone · RimWorld Wiki</a></li><li><a href="https://rimworldwiki.com/wiki/Food">Food · RimWorld Wiki</a></li><li><a href="https://rimworldwiki.com/wiki/Simple_meal">Simple meal · RimWorld Wiki</a></li><li><a href="https://rimworldwiki.com/wiki/Blight">Blight · RimWorld Wiki</a></li></ul><a href="/contact/">Report a correction</a></aside></div><aside class="article-rail"><div class="work-priority"><b>Quick Facts</b><div><span>01</span>Rice · first harvest</div><div><span>02</span>Potatoes · stony soil</div><div><span>03</span>Corn · fewer jobs</div><div><span>04</span>Allow time to haul</div></div><div class="inspection-panel"><b>Inspection</b><a href="/farming/">Category: Farming &amp; Food</a><a href="/farming/winter-food-calculator/">Winter food calculator</a><a href="/farming/soil-fertility/">Soil fertility and growth rates</a><a href="/farming/food-types/">Meal choices and cooking bills</a><a href="/getting-started/first-week-survival/">First week survival</a><a href="/farming/animal-farming/">How Many Animals Can Your Pen Feed?</a></div></aside></div></article>
-      </main>
+      <nav class="gwh-collection" aria-label="Related guide collection"><a href="https://gamewikihub.com/guide-planner#read=colony,colony.farming.winter-food-calculator,colony.farming.crop-guide">Winter food in Guide Planner <span aria-hidden="true">→</span></a><p>Count ready meals first. Compare winter demand with the harvest you can plan for.</p></nav></main>
       <aside class="right" id="rightNav"><div class="panel-title">Colony planning</div>
       <a class="alert-card red" href="/getting-started/first-week-survival/">Plan the first seven days</a>
       <a class="alert-card orange" href="/farming/winter-food-calculator/">Check winter food supplies</a>
@@ -144,6 +154,6 @@
 
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>
-    <script src="/js/app.js"></script>
+    <script src="/js/app.js?v=static-20270102"></script>
   </body>
 </html>
